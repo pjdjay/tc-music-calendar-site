@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -118,7 +118,7 @@
    "source": "https://www.greenroommn.com/events#/events/194940"
   },
   {
-   "id": "0be687cad24e",
+   "id": "6faf20392865",
    "headliner": "We Belong To Each Other: Sarah Morris",
    "openers": [
     "the Sometimes Guys",
@@ -131,8 +131,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "17:00",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "price": "$15 adv / $22 door",
    "is_free": false,
    "age": "18+",
@@ -177,12 +175,12 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "end_date": "2027-01-06",
    "source": "https://whitesquirrelbar.com/event/david-berman-tribute/"
   },
   {
-   "id": "821623a1ccf8",
+   "id": "e25e8dbcc100",
    "headliner": "Red Eye Ruby",
    "openers": [
     "Sawtooth Witch",
@@ -195,8 +193,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -93,7 +93,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027"
@@ -119,7 +119,7 @@
    "venue": "7th St Entry",
    "venue_slug": "7th-st-entry",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue",
@@ -156,7 +156,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub",

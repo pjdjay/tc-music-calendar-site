@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-18",
- "count": 14,
+ "count": 15,
  "shows": [
   {
    "id": "1cf907a7a4bd",
@@ -141,6 +141,24 @@
    "tickets": "https://www.axs.com/events/1638931/wolves-in-the-throne-room-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-wolves-in-the-throne-room/",
    "spotify": "https://open.spotify.com/artist/5lqyPWmAivV75tII5Vxpet"
+  },
+  {
+   "id": "03578060e40e",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Andrew Sa"
+   ],
+   "date": "2027-01-18",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656990/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk3/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   },
   {
    "id": "f4a6b550a0da",

@@ -1,13 +1,26 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-14",
- "count": 14,
+ "count": 15,
  "shows": [
+  {
+   "id": "2659ea0f2d47",
+   "headliner": "Jake La Botz",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "17:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://thedublinerpub.com/show/jake-la-botz/?lre_date=2027-01-14",
+   "spotify": "https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX"
+  },
   {
    "id": "11e8cf134396",
    "headliner": "Fuzzy Math",

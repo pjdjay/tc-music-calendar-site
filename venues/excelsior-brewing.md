@@ -1,6 +1,6 @@
 # Excelsior Brewing (Excelsior): upcoming shows
 
-7 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+6 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -13,7 +13,6 @@
 
 ## Saturday, January 9, 2027
 
-- **Warrior Dog Rescue Adoption Event** · 13:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 - **Fresh Wax w/ John Klick** · 17:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events) [spotify](https://open.spotify.com/artist/02fFsYbfsLeys3lPhtf1wv)
 
 ## Friday, January 15, 2027

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-25",
- "count": 11,
+ "count": 12,
  "shows": [
   {
    "id": "a2c11ab9b598",
@@ -85,6 +85,24 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
+   "id": "2118a20dba91",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Tommy Goodroad"
+   ],
+   "date": "2027-01-25",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656992/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk4/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
+  },
+  {
    "id": "c7569696969a",
    "headliner": "Colin Hay",
    "openers": [
@@ -97,7 +115,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-2",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"

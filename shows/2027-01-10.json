@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-10",
- "count": 17,
+ "count": 18,
  "shows": [
   {
    "id": "debb1a6d0a39",
@@ -17,8 +17,22 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/duo-pleyel-richard-egarr-and-alexandra-nepomnyashchaya-piano/"
+  },
+  {
+   "id": "3c9c14368b3e",
+   "headliner": "Nick 'The Feelin'",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/nick-the-feelin-4"
   },
   {
    "id": "da99ec8a2a7e",
@@ -34,20 +48,6 @@
    "spotify": "https://open.spotify.com/artist/5OUCWbHRd9HwFBUF7dfl2g"
   },
   {
-   "id": "01c1fb228c6b",
-   "headliner": "Dr. Sketchy’s Anti-Art School",
-   "openers": [],
-   "date": "2027-01-10",
-   "start_time": "14:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
-   "source": "https://331club.com/"
-  },
-  {
    "id": "91ddf863f235",
    "headliner": "The Inland Seas",
    "openers": [],
@@ -61,7 +61,19 @@
    "spotify": "https://open.spotify.com/artist/7DYvoC8iHrJXLIp6wyqHa5"
   },
   {
-   "id": "84f86efea754",
+   "id": "890415eaec52",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-2/"
+  },
+  {
+   "id": "44b74ef1abc3",
    "headliner": "Charanga Tropical Sunday Salsa Matinee",
    "openers": [],
    "date": "2027-01-10",
@@ -69,10 +81,8 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "16:00",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Sunday",
    "price": "$15",
    "is_free": false,
    "age": "21+",
@@ -180,7 +190,7 @@
    "source": "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-2"
   },
   {
-   "id": "30b9a17809e1",
+   "id": "fe24ce764405",
    "headliner": "Emmy Woods and friends",
    "openers": [],
    "date": "2027-01-10",
@@ -189,8 +199,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
    "source": "https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb"
   },
   {
@@ -204,7 +212,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub",

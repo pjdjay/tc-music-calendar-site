@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -40,7 +40,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$15.40",
    "is_free": false,
    "source": "https://www.jambase.com/show/antje-duvekot-the-cedar-20270116",
@@ -57,7 +57,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.jambase.com/show/alela-diane-the-cedar-20270122",
    "spotify": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
   },
@@ -75,7 +75,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "tickets": "https://www.etix.com/ticket/p/91295465/on-a-winters-night-featuring-cliff-eberhardtjohn-gorkalucy-kaplanskypatty-larkin-minneapolis-the-cedar",
    "source": "https://www.thecedar.org/events/on-a-winters-night"
@@ -93,7 +93,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-1",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
@@ -111,7 +111,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-2",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"

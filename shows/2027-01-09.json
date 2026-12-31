@@ -1,13 +1,28 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-09",
- "count": 29,
+ "count": 31,
  "shows": [
+  {
+   "id": "51aabb1d8c41",
+   "headliner": "Cornbread Harris & Friends",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/cornbread-harris-5",
+   "spotify": "https://open.spotify.com/artist/0u1z6fvcSqBwbjFlQrAAOZ"
+  },
   {
    "id": "e49ba9932f6b",
    "headliner": "The Falderals",
@@ -25,18 +40,6 @@
    "spotify": "https://open.spotify.com/artist/0covrL0P8EKMHBtYk3Vejj"
   },
   {
-   "id": "dcbf42a05b20",
-   "headliner": "Warrior Dog Rescue Adoption Event",
-   "openers": [],
-   "date": "2027-01-09",
-   "start_time": "13:00",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
    "id": "bdd8be534d64",
    "headliner": "Early Evening Jazz: Callum Schultz / Harry Scott",
    "openers": [],
@@ -45,7 +48,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027"
@@ -79,6 +82,20 @@
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/38129104/the-shabby-road-orchestra-minneapolis-dakota",
    "source": "https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/1/"
+  },
+  {
+   "id": "df6a0ce4648f",
+   "headliner": "Matthew Griswold",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/matthew-griswold"
   },
   {
    "id": "2a3a44250872",
@@ -118,11 +135,25 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$25",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027",
    "spotify": "https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD"
+  },
+  {
+   "id": "7ac8b7e71b72",
+   "headliner": "Minnesota Orchestra: Mozart, Haydn and Shostakovich",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "5783e4e086d4",
@@ -290,7 +321,7 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "reggae/ska",
    "doors_time": "18:00",
    "price": "$20 adv / $25 door",
    "is_free": false,
@@ -309,7 +340,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub",
@@ -366,6 +397,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "21:00",
+   "hidden_category": "dj_night",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-djay-mando/"

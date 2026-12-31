@@ -1,12 +1,12 @@
 # 331 Club (Minneapolis): upcoming shows
 
-41 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+43 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
 
 - **Harold’s House Party on KFAI w/ Mumblin’ Drew’s Old Fangled Orchestrators** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **Lenz and Frenz** · 21:30 · unknown · monthly on Wednesday · residency · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
+- **Lenz and Frenz** · 21:30 · unknown · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
 
 ## Thursday, December 31, 2026
 
@@ -33,7 +33,7 @@
 ## Tuesday, January 5, 2027
 
 - **Worker’s Playtime w/ Steve Brantseg** · 18:00 · unknown · [info](https://331club.com/)
-- **Red Eye Ruby w/ Sawtooth Witch, Caley Factoria, l and Friends** · 21:00 · unknown · every Tuesday · residency · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+- **Red Eye Ruby w/ Sawtooth Witch, Caley Factoria, l and Friends** · 21:00 · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
 
 ## Wednesday, January 6, 2027
 
@@ -53,8 +53,7 @@
 
 ## Sunday, January 10, 2027
 
-- **Dr. Sketchy’s Anti-Art School** · 14:00 · unknown · every second Sunday · residency · [info](https://331club.com/)
-- **Emmy Woods and friends** · 19:00 · unknown · every second Sunday · residency · [info](https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb)
+- **Emmy Woods and friends** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb)
 
 ## Monday, January 11, 2027
 
@@ -64,6 +63,7 @@
 ## Tuesday, January 12, 2027
 
 - **Worker’s Playtime w/ Mikkel’s Birthday Show** · 18:00 · unknown · [info](https://331club.com/)
+- **Red Eye Ruby w/ Amanda Standalone, Roshambo** · 21:00 · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
 
 ## Wednesday, January 13, 2027
 
@@ -96,6 +96,7 @@
 ## Tuesday, January 19, 2027
 
 - **Worker’s Playtime w/ Jeff Ray** · 18:00 · unknown · [info](https://www.instagram.com/jeffraymusic1?knvt=MW1oNDhtZjdlZWhzdQ==)
+- **Red Eye Ruby w/ Spaceheaters, Jay McKinney’s Wild West Road Show** · 21:00 · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
 
 ## Wednesday, January 20, 2027
 
@@ -127,5 +128,6 @@
 ## Tuesday, January 26, 2027
 
 - **9:00pmWorker’s Playtime w/ mike munson** · 18:00 · unknown · [info](https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg==)
+- **Red Eye Ruby w/ Twin Citizen, Smokin’ Joe** · 21:00 · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

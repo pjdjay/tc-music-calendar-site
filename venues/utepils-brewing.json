@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Utepils Brewing",
  "city": "Minneapolis",
- "count": 6,
+ "count": 4,
  "shows": [
   {
    "id": "acbd480fb576",
@@ -20,30 +20,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/"
-  },
-  {
-   "id": "a4ce92e24e3b",
-   "headliner": "Potters Pasties",
-   "openers": [],
-   "date": "2026-12-31",
-   "start_time": "16:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://utepilsbrewing.com/series/potters-pasties/"
-  },
-  {
-   "id": "6fbe5e45c039",
-   "headliner": "Twin Cities Tabletop & Board Game Festival",
-   "openers": [],
-   "date": "2027-01-01",
-   "start_time": "12:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/"
   },
   {
    "id": "41c45aa34e95",

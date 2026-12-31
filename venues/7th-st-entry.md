@@ -46,7 +46,7 @@
 
 ## Thursday, January 21, 2027
 
-- **Jon Spencer** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-jon-spencer/) [spotify](https://open.spotify.com/artist/5q6Nhg9lGUeSjODDdctHvN)
+- **Jon Spencer** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-jon-spencer/) [spotify](https://open.spotify.com/artist/5q6Nhg9lGUeSjODDdctHvN)
 
 ## Friday, January 22, 2027
 

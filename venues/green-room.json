@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -103,6 +103,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "22:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877",
    "source": "https://www.greenroommn.com/events#/events/208329"
@@ -140,6 +141,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "21:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1",
    "source": "https://www.greenroommn.com/events#/events/203557"

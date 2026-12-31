@@ -10,7 +10,7 @@
 
 ## Friday, January 15, 2027
 
-- **FEVER Candlelight Vivaldi’s Four Seasons w/ Uptown Lobby dining available** · 18:30 · unknown · [tickets](https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595) [info](https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595)
+- **FEVER Candlelight Vivaldi’s Four Seasons w/ Uptown Lobby dining available** · 18:30 · classical · [tickets](https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595) [info](https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595)
 - **Candlelight: Tribute to Fleetwood Mac - Lobby Dining Available** · 20:45 · classical · [tickets](https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-2005669063159) [info](https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-2005669063159)
 
 ## Saturday, January 23, 2027

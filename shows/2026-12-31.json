@@ -1,13 +1,26 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2026-12-31",
- "count": 36,
+ "count": 37,
  "shows": [
+  {
+   "id": "37a7c7d47b27",
+   "headliner": "Boléro: A New Year's Celebration",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-01-01",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/a-new-years-celebration"
+  },
   {
    "id": "56ccd8a1eb27",
    "headliner": "New Year’s Eve: Party Under the Stars",
@@ -46,18 +59,6 @@
    "source": "https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events"
   },
   {
-   "id": "57524e1dc364",
-   "headliner": "Taproom Open 12:00-6:00",
-   "openers": [],
-   "date": "2026-12-31",
-   "start_time": "12:00",
-   "venue": "56 Brewing",
-   "venue_slug": "56-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://56brewing.com/event/taproom-open-1200-600-2/"
-  },
-  {
    "id": "acbd480fb576",
    "headliner": "Utepils Brewing's European New Year's Eve",
    "openers": [],
@@ -68,18 +69,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/"
-  },
-  {
-   "id": "a4ce92e24e3b",
-   "headliner": "Potters Pasties",
-   "openers": [],
-   "date": "2026-12-31",
-   "start_time": "16:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://utepilsbrewing.com/series/potters-pasties/"
   },
   {
    "id": "65a89002759a",
@@ -140,7 +129,7 @@
    "source": "https://whitesquirrelbar.com/event/fever-pitch/"
   },
   {
-   "id": "c13b285adc76",
+   "id": "d03a1b7721f1",
    "headliner": "Jake La Botz",
    "openers": [],
    "date": "2026-12-31",
@@ -149,10 +138,22 @@
    "venue_slug": "dubliner-pub",
    "city": "St. Paul",
    "genre": "jazz/blues",
-   "hidden_category": "residency",
-   "recurrence": "every other Thursday",
    "source": "https://thedublinerpub.com/show/jake-la-botz/?lre_date=2026-12-31",
    "spotify": "https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX"
+  },
+  {
+   "id": "4e8c46fe9fd9",
+   "headliner": "Joe Dunn & Demitrious Rallis",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/2026/12/31/joedunndemitriousrallis"
   },
   {
    "id": "f8dffb7e0f92",
@@ -200,6 +201,18 @@
    "tickets": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "source": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "spotify": "https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj"
+  },
+  {
+   "id": "67a8f516e246",
+   "headliner": "The Finn Band",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "19:00",
+   "venue": "Hopkins Legion",
+   "venue_slug": "hopkins-legion",
+   "city": "Hopkins",
+   "genre": "unknown",
+   "source": "https://www.legion320.org/event-details/the-finn-band-1"
   },
   {
    "id": "c5e1059f85df",
@@ -251,7 +264,7 @@
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_"
   },
@@ -381,7 +394,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "20:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub",

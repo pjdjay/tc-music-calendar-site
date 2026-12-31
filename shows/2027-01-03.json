@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -8,6 +8,20 @@
  "date": "2027-01-03",
  "count": 16,
  "shows": [
+  {
+   "id": "469582cb8319",
+   "headliner": "Sarah Morris",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/2018/sarah-morris-1"
+  },
   {
    "id": "c96e0c828d49",
    "headliner": "Charlie Parr",
@@ -19,21 +33,9 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
-  },
-  {
-   "id": "6d113d028eda",
-   "headliner": "Taproom Hours: 12pm-5pm",
-   "openers": [],
-   "date": "2027-01-03",
-   "start_time": "12:00",
-   "venue": "10K Brewing",
-   "venue_slug": "10k-brewing",
-   "city": "Anoka",
-   "genre": "unknown",
-   "source": "https://10kbrew.com/event/taproom-hours-12pm-5pm/"
   },
   {
    "id": "7309d400c05c",
@@ -65,7 +67,7 @@
    "spotify": "https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu"
   },
   {
-   "id": "e01b28975835",
+   "id": "837dc507f6a1",
    "headliner": "Zachary Scot Johnson Residency",
    "openers": [],
    "date": "2027-01-03",
@@ -74,8 +76,6 @@
    "venue_slug": "10k-brewing",
    "city": "Anoka",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Sunday",
    "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/"
   },
   {
@@ -194,7 +194,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub",

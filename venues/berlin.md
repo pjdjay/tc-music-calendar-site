@@ -15,7 +15,7 @@
 
 ## Saturday, January 2, 2027
 
-- **Early Evening Jazz: Patrick Adkins / Charlie Bruber / Ben Ehrlich** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027)
+- **Early Evening Jazz: Patrick Adkins / Charlie Bruber / Ben Ehrlich** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027)
 - **Gold · Harris · Wozniak · Johnson** · 19:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/gold-harris-wozniak-johnson)
 - **Late Night Lounge: Luzia Fuschia** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027)
 
@@ -34,14 +34,14 @@
 
 ## Friday, January 8, 2027
 
-- **Early Evening Jazz: Adam Linz / Benny Weinbeck** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-linz-weinbeck-jan-2027)
-- **New Jazz Underground** · 18:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-8-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
+- **Early Evening Jazz: Adam Linz / Benny Weinbeck** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-linz-weinbeck-jan-2027)
+- **New Jazz Underground** · 18:30 · jazz/blues · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-8-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
 - **Late Night Lounge: Medium Zach** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/medium-zach-jan-2027)
 
 ## Saturday, January 9, 2027
 
-- **Early Evening Jazz: Callum Schultz / Harry Scott** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027)
-- **New Jazz Underground** · 18:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
+- **Early Evening Jazz: Callum Schultz / Harry Scott** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027)
+- **New Jazz Underground** · 18:30 · jazz/blues · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
 - **Late Night Lounge: Zoom** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/zoom-jan-2027)
 
 ## Sunday, January 10, 2027
@@ -54,7 +54,7 @@
 
 ## Friday, January 15, 2027
 
-- **Matty Harris Quartet** · 19:30 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027)
+- **Matty Harris Quartet** · 19:30 · jazz/blues · $15 · [info](https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027)
 
 ## Saturday, January 16, 2027
 
@@ -71,7 +71,7 @@
 
 ## Thursday, January 21, 2027
 
-- **Kevin Gamble Quartet** · 19:00 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027)
+- **Kevin Gamble Quartet** · 19:00 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027)
 
 ## Friday, January 22, 2027
 

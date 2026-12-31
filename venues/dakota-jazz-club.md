@@ -1,6 +1,6 @@
 # Dakota Jazz Club (Minneapolis): upcoming shows
 
-34 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+33 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -32,8 +32,7 @@
 
 ## Wednesday, January 6, 2027
 
-- **Our House - The Music of Crosby, Stills, Nash, & Young** · 19:00 · unknown · $35.77 · [tickets](https://www.etix.com/ticket/p/74755306) [info](https://www.jambase.com/show/our-house-the-music-of-crosby-stills-nash-young-dakota-20270106)
-- **Our House: Tribute to Crosby, Stills, Nash & Young** · 19:00 · country/folk/Americana · $35.77+ · [info](https://www.dakotacooks.com/event/our-house-tribute-to-crosby-stills-nash-young-jan6-2027/)
+- **Our House: Tribute to Crosby, Stills, Nash & Young** · 19:00 · country/folk/Americana · $35.77+ · [tickets](https://www.etix.com/ticket/p/74755306) [info](https://www.dakotacooks.com/event/our-house-tribute-to-crosby-stills-nash-young-jan6-2027/)
 
 ## Thursday, January 7, 2027
 

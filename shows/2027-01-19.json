@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-19",
- "count": 6,
+ "count": 8,
  "shows": [
   {
    "id": "a9f1c33386b6",
@@ -87,6 +87,26 @@
    "spotify": "https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5"
   },
   {
+   "id": "94b9e94f5ed5",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-19",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270119",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/"
+  },
+  {
    "id": "290d21218515",
    "headliner": "Basement Heros",
    "openers": [],
@@ -98,6 +118,22 @@
    "genre": "unknown",
    "end_date": "2027-01-20",
    "source": "https://whitesquirrelbar.com/event/basement-heros/"
+  },
+  {
+   "id": "1dc99a4a752e",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Spaceheaters",
+    "Jay McKinney’s Wild West Road Show"
+   ],
+   "date": "2027-01-19",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -23,6 +23,24 @@
    "tickets": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
    "source": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
    "spotify": "https://open.spotify.com/artist/4ERtgeBbWRkFzIz6LaFCeY"
+  },
+  {
+   "id": "246c725a4106",
+   "headliner": "Minnesota Orchestra: Rachmaninoff's The Bells",
+   "openers": [
+    "Susie Park",
+    "Felicia Moore",
+    "John Matthew Myers"
+   ],
+   "date": "2027-03-13",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94S",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94S",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "1abd94d1ad2d",
@@ -49,28 +67,12 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1663115/caroline-rose-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-03-caroline-rose/",
    "spotify": "https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw"
-  },
-  {
-   "id": "2b30823e4e65",
-   "headliner": "The Man In Black: A Tribute To Johnny Cash",
-   "openers": [],
-   "date": "2027-03-13",
-   "start_time": "20:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "19:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1607997/the-man-in-black-a-tribute-to-johnny-cash-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-03-the-man-in-black-johnny-cash-tribute/",
-   "spotify": "https://open.spotify.com/artist/3QGgZsoDp1k9AsZx6oo7Ap"
   },
   {
    "id": "b869aed5ae73",
@@ -82,8 +84,10 @@
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
    "genre": "country/folk/Americana",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd"
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1607997/the-man-in-black-a-tribute-to-johnny-cash-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-man-in-black-johnny-cash-tribute/"
   },
   {
    "id": "0caf74a0550d",

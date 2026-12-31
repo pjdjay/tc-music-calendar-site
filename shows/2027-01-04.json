@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -85,7 +85,7 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "a08009033834",
+   "id": "7b7ac262775b",
    "headliner": "The Cactus Blossoms",
    "openers": [
     "Rich Mattson",
@@ -96,10 +96,8 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "18:30",
-   "hidden_category": "residency",
-   "recurrence": "every Monday",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/",
@@ -144,7 +142,7 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "metal/punk",
    "end_date": "2027-01-05",
    "source": "https://whitesquirrelbar.com/event/metal-mondays-7/"
   }

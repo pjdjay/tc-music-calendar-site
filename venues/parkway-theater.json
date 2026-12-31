@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Parkway Theater",
  "city": "Minneapolis",
- "count": 37,
+ "count": 33,
  "shows": [
   {
    "id": "0c1ba1a75a66",
@@ -107,21 +107,6 @@
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
   },
   {
-   "id": "cf3d3528d401",
-   "headliner": "Jeff Allen // Love & Laughter",
-   "openers": [],
-   "date": "2027-01-17",
-   "start_time": "17:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$69.08 Advance",
-   "is_free": false,
-   "source": "https://theparkwaytheater.com/all-events/jeff-allen-2026",
-   "spotify": "https://open.spotify.com/artist/3NPE1pYJCowNSYfVgECNrt"
-  },
-  {
    "id": "7293d26f5458",
    "headliner": "Kung Fu Hippies present An Evening of The Grateful Dead",
    "openers": [
@@ -209,20 +194,6 @@
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
   },
   {
-   "id": "11c5d8bb3b05",
-   "headliner": "Jason Carter",
-   "openers": [],
-   "date": "2027-01-31",
-   "start_time": "19:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://theparkwaytheater.com/all-events/carter-cleveland",
-   "source": "https://www.jambase.com/show/jason-carter-the-parkway-theater-20270131",
-   "spotify": "https://open.spotify.com/artist/3qg6YysLbvZgzhzKcTAf4r"
-  },
-  {
    "id": "6e7dedf1ed54",
    "headliner": "Carter",
    "openers": [
@@ -269,7 +240,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/T089d80fd64b",
@@ -323,22 +294,6 @@
    "source": "https://theparkwaytheater.com/all-events/dark-horse-revue-27"
   },
   {
-   "id": "e0ff273de060",
-   "headliner": "Dustin Nickerson",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "20:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$25 Advance / $30 At The Door",
-   "is_free": false,
-   "tickets": "https://link.dice.fm/hfc9c23bca5a",
-   "source": "https://theparkwaytheater.com/all-events/dustin-nickerson-27",
-   "spotify": "https://open.spotify.com/artist/0bwuYu2QmNu8icwD5a3HgH"
-  },
-  {
    "id": "1fb88f0b0bd3",
    "headliner": "Solas",
    "openers": [
@@ -352,7 +307,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/z078efaa7ad6",
@@ -446,7 +401,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$25 Advance / $30 At The Door",
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/60300811/josh-rouse-band-museums-and-women-tour-minneapolis-the-parkway-theater-minneapolismn",
@@ -495,7 +450,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/o1f41f97d956",
@@ -511,7 +466,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$20 Advance / $25 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/be414d221e8b",
@@ -583,21 +538,6 @@
    "source": "https://theparkwaytheater.com/all-events/matty-chymbor"
   },
   {
-   "id": "a5ef9c29eb22",
-   "headliner": "Adam Conover",
-   "openers": [],
-   "date": "2027-03-20",
-   "start_time": null,
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$30 Advance / $35 At The Door",
-   "is_free": false,
-   "tickets": "https://link.dice.fm/s7f096eaef61",
-   "source": "https://theparkwaytheater.com/all-events/adam-conover-27"
-  },
-  {
    "id": "9ebee2d23d72",
    "headliner": "Trey Hensley",
    "openers": [],
@@ -606,7 +546,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/75594604/trey-hensley-cant-outrun-the-blues-tour-minneapolis-the-parkway-theater-minneapolismn",

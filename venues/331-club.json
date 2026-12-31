@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "331 Club",
  "city": "Minneapolis",
- "count": 41,
+ "count": 43,
  "shows": [
   {
    "id": "b561d4e642e7",
@@ -24,7 +24,7 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
-   "id": "84ed0ee7d089",
+   "id": "02d3df37d90d",
    "headliner": "Lenz and Frenz",
    "openers": [],
    "date": "2026-12-30",
@@ -33,8 +33,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Wednesday",
    "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
   },
   {
@@ -148,7 +146,7 @@
    "source": "https://331club.com/"
   },
   {
-   "id": "821623a1ccf8",
+   "id": "e25e8dbcc100",
    "headliner": "Red Eye Ruby",
    "openers": [
     "Sawtooth Witch",
@@ -161,8 +159,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
@@ -226,21 +222,7 @@
    "source": "https://www.facebook.com/share/1HhHJ8Z31M/?mibextid=wwXIfr"
   },
   {
-   "id": "01c1fb228c6b",
-   "headliner": "Dr. Sketchy’s Anti-Art School",
-   "openers": [],
-   "date": "2027-01-10",
-   "start_time": "14:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "30b9a17809e1",
+   "id": "fe24ce764405",
    "headliner": "Emmy Woods and friends",
    "openers": [],
    "date": "2027-01-10",
@@ -249,8 +231,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
    "source": "https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb"
   },
   {
@@ -292,6 +272,22 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://331club.com/"
+  },
+  {
+   "id": "3130101ce5ec",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Amanda Standalone",
+    "Roshambo"
+   ],
+   "date": "2027-01-12",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
    "id": "cfef96311144",
@@ -439,6 +435,22 @@
    "source": "https://www.instagram.com/jeffraymusic1?knvt=MW1oNDhtZjdlZWhzdQ=="
   },
   {
+   "id": "1dc99a4a752e",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Spaceheaters",
+    "Jay McKinney’s Wild West Road Show"
+   ],
+   "date": "2027-01-19",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
+  },
+  {
    "id": "48c7bcf9077a",
    "headliner": "Harold’s House Party on KFAI",
    "openers": [
@@ -571,6 +583,22 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg=="
+  },
+  {
+   "id": "334aab32e666",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Twin Citizen",
+    "Smokin’ Joe"
+   ],
+   "date": "2027-01-26",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   }
  ]
 }

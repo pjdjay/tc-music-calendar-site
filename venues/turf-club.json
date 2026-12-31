@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Turf Club",
  "city": "St. Paul",
- "count": 18,
+ "count": 21,
  "shows": [
   {
    "id": "4a43aa243b48",
@@ -21,7 +21,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
@@ -40,7 +40,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "20:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub",
@@ -55,7 +55,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1657015/triple-threat-tribute-night-tickets?skin=turfclub",
@@ -72,7 +72,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
@@ -88,7 +88,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub",
@@ -96,7 +96,7 @@
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
-   "id": "a08009033834",
+   "id": "7b7ac262775b",
    "headliner": "The Cactus Blossoms",
    "openers": [
     "Rich Mattson",
@@ -107,10 +107,8 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "18:30",
-   "hidden_category": "residency",
-   "recurrence": "every Monday",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/",
@@ -128,7 +126,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "20:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub",
@@ -164,7 +162,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub",
@@ -181,12 +179,30 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk2/",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "6040e0e2e939",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "New Old-Time Duo"
+   ],
+   "date": "2027-01-11",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656988/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk2/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   },
   {
    "id": "b72e0a842871",
@@ -235,7 +251,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub",
@@ -253,12 +269,30 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk3/",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "03578060e40e",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Andrew Sa"
+   ],
+   "date": "2027-01-18",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656990/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk3/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   },
   {
    "id": "ec3778fbaa93",
@@ -269,7 +303,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub",
@@ -320,12 +354,30 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk4/",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "2118a20dba91",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Tommy Goodroad"
+   ],
+   "date": "2027-01-25",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656992/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk4/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   }
  ]
 }

@@ -1,26 +1,13 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-03-14",
- "count": 5,
+ "count": 4,
  "shows": [
-  {
-   "id": "4c3a46bf0f61",
-   "headliner": "Nate Jackson",
-   "openers": [],
-   "date": "2027-03-14",
-   "start_time": "19:00",
-   "venue": "State Theatre",
-   "venue_slug": "state-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43523280-nate-jackson-at-state-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/3jW6htLMwsZugpMze9B9Kp"
-  },
   {
    "id": "d2a0b584cab7",
    "headliner": "The Plot In You",
@@ -86,7 +73,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue",

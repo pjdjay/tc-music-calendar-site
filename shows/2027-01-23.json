@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-23",
- "count": 31,
+ "count": 34,
  "shows": [
   {
    "id": "55436916e160",
@@ -17,8 +17,22 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/andrew-brady-bassoon/"
+  },
+  {
+   "id": "05f25a9e4758",
+   "headliner": "Jeff Ray & The Stakes",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/jeff-ray-the-stakes-4"
   },
   {
    "id": "43f0347e4264",
@@ -82,6 +96,20 @@
    "spotify": "https://open.spotify.com/artist/0wl81iJhXtnk9PCWuEjlnF"
   },
   {
+   "id": "2e9aa06da63f",
+   "headliner": "Bobby J's West Bank Social Club",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/bobby-j-west-bank-social-club"
+  },
+  {
    "id": "0011b11d8347",
    "headliner": "Jesse Irwin",
    "openers": [
@@ -122,11 +150,27 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:30",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-best-new-bands-of-2026/"
+  },
+  {
+   "id": "021054ae9ae9",
+   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "openers": [
+    "Sergey Khachatryan"
+   ],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "8ba5d656f9d4",
@@ -399,7 +443,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "tickets": "https://www.etix.com/ticket/p/91295465/on-a-winters-night-featuring-cliff-eberhardtjohn-gorkalucy-kaplanskypatty-larkin-minneapolis-the-cedar",
    "source": "https://www.thecedar.org/events/on-a-winters-night"

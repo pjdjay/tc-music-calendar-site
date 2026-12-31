@@ -1,26 +1,13 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-03-05",
- "count": 8,
+ "count": 7,
  "shows": [
-  {
-   "id": "d8fe499fd112",
-   "headliner": "Usama Siddiquee",
-   "openers": [],
-   "date": "2027-03-05",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee",
-   "source": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee"
-  },
   {
    "id": "84291f4879ba",
    "headliner": "Terrapin Flyer",
@@ -46,7 +33,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "18:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1665547/ashe-tickets?skin=palacetheatre",
@@ -82,7 +69,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "18:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1728473/lennon-stella-tickets?skin=fineline",
@@ -92,15 +79,18 @@
   {
    "id": "38834cb13690",
    "headliner": "Guster",
-   "openers": [],
+   "openers": [
+    "the Minnesota Orchestra"
+   ],
    "date": "2027-03-05",
    "start_time": "20:00",
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
    "genre": "rock/indie",
+   "end_date": "2027-03-06",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70-7N",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70-7N",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/live/guster-with-the-minnesota-orchestra",
    "spotify": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc"
   },
   {

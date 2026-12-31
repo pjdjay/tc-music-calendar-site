@@ -1,6 +1,6 @@
 # Icehouse (Minneapolis): upcoming shows
 
-26 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+28 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -13,8 +13,7 @@
 
 ## Saturday, January 2, 2027
 
-- **Tree & Co w/ Witness (Mpls), Willow Waters** · 18:00 · unknown · [info](https://www.songkick.com/concerts/43565794-tree-and-co-at-icehouse?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT)
-- **Tree & Co’s Single Release Show, Joined by Willow Waters and Witness** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102) [info](https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/)
+- **Tree & Co w/ Witness (Mpls), Willow Waters** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102) [info](https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/) [spotify](https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT)
 
 ## Monday, January 4, 2027
 
@@ -22,7 +21,7 @@
 
 ## Tuesday, January 5, 2027
 
-- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · every Tuesday · residency · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-05?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270105) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live/)
+- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-05?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270105) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live/)
 
 ## Wednesday, January 6, 2027
 
@@ -35,20 +34,24 @@
 ## Friday, January 8, 2027
 
 - **Circles: Dean Magraw w/ Suwal Singh ft. Fairooz Nazifa, Jordan Sarkis, Rob Lehmann** · 18:00 · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/9JiYWEKh8rMTiIOeQY7c/dates/LDveDoEcvieDVTACleux?utm_source=icehousempls.com&utm_medium=website&utm_campaign=dean-magraw-20270108) [info](https://www.icehousempls.com/shows/circles-dean-magraw-suwal-singh-ft-fairooz-nazifa-jordan-sarkis-rob-lehmann/)
-- **Lowdown Brass Band w/ Brandyn Lee Tulloch** · 20:30 · unknown · $18 adv / $23 door · 21+ · [tickets](https://tix.gobo.show/events/event/bzijbPjxjnMM3l0nYvQF/dates/2exG32UXmaBj0TQvadYt?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lowdown-brass-band-20261218) [info](https://www.icehousempls.com/shows/lowdown-brass-band/) [spotify](https://open.spotify.com/artist/0DccOPSJ5LcC4HDiDZl17u)
+- **Lowdown Brass Band w/ Brandyn Lee Tulloch** · 20:30 · jazz/blues · $18 adv / $23 door · 21+ · [tickets](https://tix.gobo.show/events/event/bzijbPjxjnMM3l0nYvQF/dates/2exG32UXmaBj0TQvadYt?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lowdown-brass-band-20261218) [info](https://www.icehousempls.com/shows/lowdown-brass-band/) [spotify](https://open.spotify.com/artist/0DccOPSJ5LcC4HDiDZl17u)
 
 ## Saturday, January 9, 2027
 
-- **Mpls Meltdown: International Reggae AllStars** · 20:00 · unknown · $20 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/AKU35xvxGDjvX2iQmm8Y/dates/OdS8iirPElEyZc3rOHpN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=international-reggae-all-stars-20261209) [info](https://www.icehousempls.com/shows/mpls-meltdown/)
+- **Mpls Meltdown: International Reggae AllStars** · 20:00 · reggae/ska · $20 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/AKU35xvxGDjvX2iQmm8Y/dates/OdS8iirPElEyZc3rOHpN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=international-reggae-all-stars-20261209) [info](https://www.icehousempls.com/shows/mpls-meltdown/)
 
 ## Sunday, January 10, 2027
 
-- **Charanga Tropical Sunday Salsa Matinee** · 17:00 · unknown · $15 · 21+ · monthly on Sunday · residency · [tickets](https://tix.gobo.show/events/event/VAAcACJDjeqQAbxdu0hv/dates/o4EkeHJvCYNM4jkCdwXF?utm_source=icehousempls.com&utm_medium=website&utm_campaign=charanga-tropical-20270110) [info](https://www.icehousempls.com/shows/charanga-tropical-sunday-salsa-matinee/)
+- **Charanga Tropical Sunday Salsa Matinee** · 17:00 · Latin · $15 · 21+ · [tickets](https://tix.gobo.show/events/event/VAAcACJDjeqQAbxdu0hv/dates/o4EkeHJvCYNM4jkCdwXF?utm_source=icehousempls.com&utm_medium=website&utm_campaign=charanga-tropical-20270110) [info](https://www.icehousempls.com/shows/charanga-tropical-sunday-salsa-matinee/)
 - **Afrodisia** · 21:00 · unknown · $10 adv / $15 door · 21+ · every other Sunday · residency · [tickets](https://tix.gobo.show/events/event/ICPOKlLRAXe6fhWa2l3w/dates/T33WTBZMrfN2nsbmt6zw?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-20270110) [info](https://www.icehousempls.com/shows/every-sunday-night-obi-original-and-the-black-atlantics-2/) [spotify](https://open.spotify.com/artist/7C5rI47FzjSP8kYSStjE3X)
 
 ## Monday, January 11, 2027
 
 - **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/3JGe1zN7D0HZ3Vh2sJKg?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270111) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-35/)
+
+## Tuesday, January 12, 2027
+
+- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-12?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270112) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-2/)
 
 ## Wednesday, January 13, 2027
 
@@ -74,6 +77,10 @@
 
 - **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/79ry7cMEx6xrRAD74x2e?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270118) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-29/)
 
+## Tuesday, January 19, 2027
+
+- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270119) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/)
+
 ## Wednesday, January 20, 2027
 
 - **Making Music w/ Chris Osgood** · 19:00 · unknown · No cover · 18+ · [info](https://www.icehousempls.com/shows/making-music-with-chris-osgood/) [spotify](https://open.spotify.com/artist/3klr4JMA6ZmVTDD3QlUURd)
@@ -97,5 +104,9 @@
 ## Monday, January 25, 2027
 
 - **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/BqevIkb2hZ7DxaAWkq6b?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270125) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-32/)
+
+## Tuesday, January 26, 2027
+
+- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

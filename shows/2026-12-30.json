@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -155,7 +155,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
@@ -227,7 +227,7 @@
    "source": "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/"
   },
   {
-   "id": "84ed0ee7d089",
+   "id": "02d3df37d90d",
    "headliner": "Lenz and Frenz",
    "openers": [],
    "date": "2026-12-30",
@@ -236,8 +236,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Wednesday",
    "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
   }
  ]

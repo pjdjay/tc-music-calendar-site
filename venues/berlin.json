@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -82,7 +82,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027"
@@ -184,7 +184,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-linz-weinbeck-jan-2027"
@@ -198,7 +198,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$25",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-8-2027",
@@ -229,7 +229,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027"
@@ -243,7 +243,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$25",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027",
@@ -302,7 +302,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$15",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027"
@@ -377,7 +377,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027"

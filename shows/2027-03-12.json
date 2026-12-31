@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -19,8 +19,21 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/linz-symphony-tabea-zimmermann/"
+  },
+  {
+   "id": "99fda6f5e79b",
+   "headliner": "Rachmaninoff's The Bells",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-03-13",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/rachmaninoff-and-tchaikovsky"
   },
   {
    "id": "d433901f3296",
@@ -36,19 +49,6 @@
    "is_free": false,
    "tickets": "https://link.dice.fm/O478009fa90e",
    "source": "https://theparkwaytheater.com/all-events/tony-dabas"
-  },
-  {
-   "id": "ba3856013036",
-   "headliner": "Chris Fleming",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "19:00",
-   "venue": "Pantages Theatre",
-   "venue_slug": "pantages-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43407625-chris-fleming-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/0Tv92hB86uTWkIjKKKWi2W"
   },
   {
    "id": "40eb357cda34",
@@ -118,7 +118,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:30",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1669641/greensky-bluegrass-tickets?skin=palacetheatre",
@@ -142,6 +142,24 @@
    "spotify": "https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0"
   },
   {
+   "id": "97a08670a7a0",
+   "headliner": "Minnesota Orchestra: Rachmaninoff's The Bells",
+   "openers": [
+    "Susie Park",
+    "Felicia Moore",
+    "John Matthew Myers"
+   ],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94s",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94s",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "164086f5aeda",
    "headliner": "The Strike",
    "openers": [],
@@ -150,7 +168,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue",
@@ -171,21 +189,6 @@
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1752374/the-brothers-allmanac-10th-anniversary-and-steeling-dan-25th-anniversa-tickets?skin=fitzgeraldtheater",
    "source": "https://first-avenue.com/event/2027-03-the-brothers-allmanac-and-steeling-dan/"
-  },
-  {
-   "id": "a30aa32fd44c",
-   "headliner": "Jay Jurden",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "18:30",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "status": "postponed",
-   "tickets": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "source": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "spotify": "https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f"
   }
  ]
 }

@@ -1,13 +1,28 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-17",
- "count": 15,
+ "count": 17,
  "shows": [
+  {
+   "id": "c0eb8347161d",
+   "headliner": "Mary Cutrufello",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/mary-cutrufello-3",
+   "spotify": "https://open.spotify.com/artist/6GKZGVZ77o8sx6E1oeFv3a"
+  },
   {
    "id": "ca90bdb5ca22",
    "headliner": "Dive Bar Orchestra",
@@ -25,6 +40,20 @@
    "source": "https://whitesquirrelbar.com/event/dive-bar-orchestra/"
   },
   {
+   "id": "7ef8282cc669",
+   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "14:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFY",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFY",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "ad4f636537f9",
    "headliner": "Robert Wilkinson",
    "openers": [],
@@ -38,19 +67,16 @@
    "spotify": "https://open.spotify.com/artist/3EsE6uFEqJlhl8X3Zh7T1o"
   },
   {
-   "id": "cf3d3528d401",
-   "headliner": "Jeff Allen // Love & Laughter",
+   "id": "4cf39cd662ca",
+   "headliner": "Zachary Scot Johnson Residency",
    "openers": [],
    "date": "2027-01-17",
-   "start_time": "17:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
    "genre": "unknown",
-   "price": "$69.08 Advance",
-   "is_free": false,
-   "source": "https://theparkwaytheater.com/all-events/jeff-allen-2026",
-   "spotify": "https://open.spotify.com/artist/3NPE1pYJCowNSYfVgECNrt"
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-3/"
   },
   {
    "id": "e34edef17908",
@@ -165,7 +191,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub",

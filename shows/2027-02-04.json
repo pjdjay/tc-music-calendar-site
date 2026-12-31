@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -19,7 +19,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/T089d80fd64b",

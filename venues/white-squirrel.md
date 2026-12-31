@@ -1,6 +1,6 @@
 # White Squirrel (St. Paul): upcoming shows
 
-59 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+60 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -33,12 +33,12 @@
 ## Monday, January 4, 2027
 
 - **McCawley, Hurricane, and Otto w/ Tony Houle** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/mccawley-hurricane-and-otto/)
-- **Metal Monday: Garf w.Telekinetic Overdrive, Microdeth** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/metal-mondays-7/)
+- **Metal Monday: Garf w.Telekinetic Overdrive, Microdeth** · 21:00 · metal/punk · [info](https://whitesquirrelbar.com/event/metal-mondays-7/)
 
 ## Tuesday, January 5, 2027
 
 - **Thomas Sticha** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/thomas-sticha/) [spotify](https://open.spotify.com/artist/0l16reYqmLwCXePRrQKpf4)
-- **David Berman Tribute** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/david-berman-tribute/)
+- **David Berman Tribute** · 21:00 · rock/indie · [info](https://whitesquirrelbar.com/event/david-berman-tribute/)
 
 ## Wednesday, January 6, 2027
 
@@ -73,7 +73,7 @@
 
 ## Tuesday, January 12, 2027
 
-- **DL4** · 18:00 · unknown · every other Tuesday · residency · [info](https://whitesquirrelbar.com/event/dl4-2/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
+- **DL4** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/dl4-2/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
 - **The Bite** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/the-bite/)
 
 ## Wednesday, January 13, 2027
@@ -144,6 +144,7 @@
 
 ## Tuesday, January 26, 2027
 
+- **DL4** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/dl4-5/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
 - **All The Above w/ Economic Headwinds, Sleepy Eye** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/all-the-above/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

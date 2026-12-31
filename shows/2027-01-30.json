@@ -1,25 +1,13 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-30",
- "count": 10,
+ "count": 9,
  "shows": [
-  {
-   "id": "55f7f02e63d1",
-   "headliner": "Saintly City Cat Club Annual Championship Cat Show",
-   "openers": [],
-   "date": "2027-01-30",
-   "start_time": "09:00",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/saintly-city-cat-club-annual-championship-cat-show-7"
-  },
   {
    "id": "a6d0c825d19a",
    "headliner": "Candlelight: Coldplay vs. Imagine Dragons",
@@ -78,7 +66,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "world/other",
    "doors_time": "18:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1722464/zauk-tickets?skin=fitzgeraldtheater",

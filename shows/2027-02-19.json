@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-02-19",
- "count": 10,
+ "count": 9,
  "shows": [
   {
    "id": "4bf8202a745c",
@@ -21,6 +21,18 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://ordway.org/events/franks-sandbox-mei-ann-chen/"
+  },
+  {
+   "id": "9a4c80703cb6",
+   "headliner": "Lunar New Year Concert",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/holiday/lunar-new-year-concert"
   },
   {
    "id": "f66c6dd2f855",
@@ -62,22 +74,6 @@
    "spotify": "https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT"
   },
   {
-   "id": "8884164fa9d0",
-   "headliner": "Whitney Cummings",
-   "openers": [],
-   "date": "2027-02-19",
-   "start_time": "19:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1704262/whitney-cummings-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-02-whitney-cummings/",
-   "spotify": "https://open.spotify.com/artist/5nrXNyP5XC1DIgN1CPycmy"
-  },
-  {
    "id": "b81b5a23e286",
    "headliner": "Buffalo Traffic Jam",
    "openers": [
@@ -94,18 +90,6 @@
    "tickets": "https://www.axs.com/events/1659853/buffalo-traffic-jam-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-02-buffalo-traffic-jam/",
    "spotify": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
-  },
-  {
-   "id": "b9b0ce0fde18",
-   "headliner": "Legally Blonde",
-   "openers": [],
-   "date": "2027-02-19",
-   "start_time": "19:30",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ordway.org/events/legally-blonde/"
   },
   {
    "id": "d9824a464cfa",
@@ -139,17 +123,18 @@
    "source": "https://theparkwaytheater.com/all-events/dark-horse-revue-27"
   },
   {
-   "id": "8dee805ded0d",
-   "headliner": "The Price Is Right Live!",
+   "id": "d767db4311d6",
+   "headliner": "Minnesota Orchestra: Lunar New Year Concert",
    "openers": [],
    "date": "2027-02-19",
    "start_time": "20:00",
-   "venue": "Mystic Lake Showroom",
-   "venue_slug": "mystic-lake-showroom",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "end_date": "2027-02-21",
-   "source": "https://mysticlake.com/shows-and-events/the-price-is-right-live/"
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9j0",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9j0",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "000ebb7c8cca",

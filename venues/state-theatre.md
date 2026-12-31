@@ -1,6 +1,6 @@
 # State Theatre (Minneapolis): upcoming shows
 
-5 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+3 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Saturday, January 16, 2027
@@ -10,14 +10,6 @@
 ## Tuesday, February 23, 2027
 
 - **Sonic** · 19:30 · unknown · [info](https://www.songkick.com/festivals/3804816-sonic-live-in-concert/id/43293750-sonic-live-in-concert-2027?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/77NlgotgHiVpi79fpChUZc)
-
-## Saturday, March 6, 2027
-
-- **Jeff Arcuri** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43293269-jeff-arcuri-at-state-theatre?utm_medium=organic&utm_source=microformat)
-
-## Sunday, March 14, 2027
-
-- **Nate Jackson** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43523280-nate-jackson-at-state-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/3jW6htLMwsZugpMze9B9Kp)
 
 ## Sunday, March 21, 2027
 

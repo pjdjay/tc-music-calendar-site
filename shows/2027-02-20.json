@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-02-20",
- "count": 11,
+ "count": 8,
  "shows": [
   {
    "id": "8d3f47c9b776",
@@ -93,34 +93,6 @@
    "spotify": "https://open.spotify.com/artist/7ndzHjxbErIwvwnEUewMWe"
   },
   {
-   "id": "76ce080108d1",
-   "headliner": "Leslie Jones",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "19:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1688933/leslie-jones-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-02-leslie-jones/",
-   "spotify": "https://open.spotify.com/artist/1HI4icFXjRwDcQnUpnLVPJ"
-  },
-  {
-   "id": "d84f818efc11",
-   "headliner": "Letterkenny Live",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "19:30",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/letterkenny-live"
-  },
-  {
    "id": "d746668fbc4e",
    "headliner": "Bo Staloch",
    "openers": [
@@ -137,22 +109,6 @@
    "tickets": "https://www.axs.com/events/1615889/bo-staloch-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-02-bo-staloch/",
    "spotify": "https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh"
-  },
-  {
-   "id": "e0ff273de060",
-   "headliner": "Dustin Nickerson",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "20:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$25 Advance / $30 At The Door",
-   "is_free": false,
-   "tickets": "https://link.dice.fm/hfc9c23bca5a",
-   "source": "https://theparkwaytheater.com/all-events/dustin-nickerson-27",
-   "spotify": "https://open.spotify.com/artist/0bwuYu2QmNu8icwD5a3HgH"
   },
   {
    "id": "a277da71b696",

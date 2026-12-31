@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -25,15 +25,17 @@
   {
    "id": "5e4ad0f038ac",
    "headliner": "Samara Joy",
-   "openers": [],
+   "openers": [
+    "the Minnesota Orchestra"
+   ],
    "date": "2027-02-27",
    "start_time": "19:00",
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/live/samara-joy",
    "spotify": "https://open.spotify.com/artist/5LkbTSqXfMBjFSGi9LOGjq"
   },
   {
@@ -78,7 +80,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1746792/hippo-campus-tickets?skin=palacetheatre",

@@ -1,6 +1,6 @@
 # 10K Brewing (Anoka): upcoming shows
 
-11 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+13 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Friday, January 1, 2027
@@ -13,8 +13,7 @@
 
 ## Sunday, January 3, 2027
 
-- **Taproom Hours: 12pm-5pm** · 12:00 · unknown · [info](https://10kbrew.com/event/taproom-hours-12pm-5pm/)
-- **Zachary Scot Johnson Residency** · 15:00 · unknown · every Sunday · residency · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/)
+- **Zachary Scot Johnson Residency** · 15:00 · unknown · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/)
 
 ## Tuesday, January 5, 2027
 
@@ -28,6 +27,10 @@
 
 - **Luke Bakken** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-luke-bakken-11/) [spotify](https://open.spotify.com/artist/44Qrb8B5bjJ6ASuP613Zx5)
 
+## Sunday, January 10, 2027
+
+- **Zachary Scot Johnson Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-2/)
+
 ## Friday, January 15, 2027
 
 - **Kid Dakota** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-kid-dakota-3/) [spotify](https://open.spotify.com/artist/3JcR6CNZ9T6YSBoJngBQ7p)
@@ -36,6 +39,10 @@
 
 - **Porchlight Trio** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-porchlight-trio-2/)
 
+## Sunday, January 17, 2027
+
+- **Zachary Scot Johnson Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-3/)
+
 ## Friday, January 22, 2027
 
 - **Colton Warren** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-colton-warren-6/) [spotify](https://open.spotify.com/artist/6yfT2hvhdehQdSMOZz8ewf)
@@ -43,5 +50,9 @@
 ## Saturday, January 23, 2027
 
 - **Severio Mancieri** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-severio-mancieri-5/)
+
+## Sunday, January 24, 2027
+
+- **Zachary Scot Johnson Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-4/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

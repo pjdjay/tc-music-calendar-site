@@ -1,13 +1,26 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-22",
- "count": 25,
+ "count": 26,
  "shows": [
+  {
+   "id": "9ea05df9efcc",
+   "headliner": "Tchaikovsky Violin Concerto",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-01-23",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/tchaikovsky-violin-concerto"
+  },
   {
    "id": "29dc8b8197bb",
    "headliner": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs, Farewell",
@@ -34,18 +47,6 @@
    "city": "St. Paul",
    "genre": "jazz/blues",
    "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/1/"
-  },
-  {
-   "id": "4d13c1ca8efc",
-   "headliner": "MCCA State Cheerleading Competition",
-   "openers": [],
-   "date": "2027-01-22",
-   "start_time": "18:00",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/mcca-state-cheerleading-competition-4"
   },
   {
    "id": "e0152bfe94db",
@@ -197,6 +198,22 @@
    "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/2/"
   },
   {
+   "id": "10b75769176f",
+   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "openers": [
+    "Sergey Khachatryan"
+   ],
+   "date": "2027-01-22",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "f57aeb91b23f",
    "headliner": "@",
    "openers": [
@@ -225,7 +242,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.jambase.com/show/alela-diane-the-cedar-20270122",
    "spotify": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
   },
@@ -309,6 +326,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "21:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1",
    "source": "https://www.greenroommn.com/events#/events/203557"

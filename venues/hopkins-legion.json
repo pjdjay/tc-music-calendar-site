@@ -1,0 +1,25 @@
+{
+ "generated_at": "2026-12-31T04:16:56+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "venue": "Hopkins Legion",
+ "city": "Hopkins",
+ "count": 1,
+ "shows": [
+  {
+   "id": "67a8f516e246",
+   "headliner": "The Finn Band",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "19:00",
+   "venue": "Hopkins Legion",
+   "venue_slug": "hopkins-legion",
+   "city": "Hopkins",
+   "genre": "unknown",
+   "source": "https://www.legion320.org/event-details/the-finn-band-1"
+  }
+ ]
+}

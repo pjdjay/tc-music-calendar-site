@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Mystic Lake Showroom",
  "city": "Prior Lake",
- "count": 9,
+ "count": 7,
  "shows": [
   {
    "id": "56ccd8a1eb27",
@@ -78,20 +78,6 @@
    "source": "https://mysticlake.com/shows-and-events/ladies-weekend/"
   },
   {
-   "id": "27501399eb1e",
-   "headliner": "Giggly Squad",
-   "openers": [],
-   "date": "2027-02-11",
-   "start_time": "20:00",
-   "venue": "Mystic Lake Showroom",
-   "venue_slug": "mystic-lake-showroom",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "end_date": "2027-02-12",
-   "source": "https://mysticlake.com/shows-and-events/giggly-squad/",
-   "spotify": "https://open.spotify.com/artist/1CcxOM8anDUb1Tk9fzpjm4"
-  },
-  {
    "id": "ca0f4065a463",
    "headliner": "Trombone Shorty & Orleans Avenue",
    "openers": [],
@@ -100,22 +86,9 @@
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "tickets": "https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY",
    "source": "https://mysticlake.com/shows-and-events/trombone-shorty/"
-  },
-  {
-   "id": "8dee805ded0d",
-   "headliner": "The Price Is Right Live!",
-   "openers": [],
-   "date": "2027-02-19",
-   "start_time": "20:00",
-   "venue": "Mystic Lake Showroom",
-   "venue_slug": "mystic-lake-showroom",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "end_date": "2027-02-21",
-   "source": "https://mysticlake.com/shows-and-events/the-price-is-right-live/"
   },
   {
    "id": "b8ec2ee878a5",
@@ -126,7 +99,7 @@
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "tickets": "https://www.ticketmaster.com/event/06006556C20BC772?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TOWEROFPOWERWAR",
    "source": "https://mysticlake.com/shows-and-events/tower-of-power-and-war/",
    "spotify": "https://open.spotify.com/artist/0JCxGVxsISZzJHJPUOtceB"

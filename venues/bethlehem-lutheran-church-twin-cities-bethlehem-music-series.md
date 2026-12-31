@@ -5,6 +5,6 @@
 
 ## Sunday, February 14, 2027
 
-- **Voces8** · time TBA · unknown · [info](https://www.bethlehemmusicseries.org/upcoming-events/) [spotify](https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc)
+- **Voces8** · time TBA · classical · [info](https://www.bethlehemmusicseries.org/upcoming-events/) [spotify](https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

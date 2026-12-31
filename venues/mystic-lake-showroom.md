@@ -1,6 +1,6 @@
 # Mystic Lake Showroom (Prior Lake): upcoming shows
 
-9 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+7 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026
@@ -22,18 +22,13 @@
 ## Thursday, February 11, 2027
 
 - **Ladies Weekend** · time TBA · unknown · [info](https://mysticlake.com/shows-and-events/ladies-weekend/)
-- **Giggly Squad** · 20:00 · unknown · [info](https://mysticlake.com/shows-and-events/giggly-squad/) [spotify](https://open.spotify.com/artist/1CcxOM8anDUb1Tk9fzpjm4)
 
 ## Saturday, February 13, 2027
 
-- **Trombone Shorty & Orleans Avenue** · 20:00 · unknown · [tickets](https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY) [info](https://mysticlake.com/shows-and-events/trombone-shorty/)
-
-## Friday, February 19, 2027
-
-- **The Price Is Right Live!** · 20:00 · unknown · [info](https://mysticlake.com/shows-and-events/the-price-is-right-live/)
+- **Trombone Shorty & Orleans Avenue** · 20:00 · jazz/blues · [tickets](https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY) [info](https://mysticlake.com/shows-and-events/trombone-shorty/)
 
 ## Friday, February 26, 2027
 
-- **Tower of Power** · 20:00 · unknown · [tickets](https://www.ticketmaster.com/event/06006556C20BC772?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TOWEROFPOWERWAR) [info](https://mysticlake.com/shows-and-events/tower-of-power-and-war/) [spotify](https://open.spotify.com/artist/0JCxGVxsISZzJHJPUOtceB)
+- **Tower of Power** · 20:00 · hip-hop/R&B · [tickets](https://www.ticketmaster.com/event/06006556C20BC772?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TOWEROFPOWERWAR) [info](https://mysticlake.com/shows-and-events/tower-of-power-and-war/) [spotify](https://open.spotify.com/artist/0JCxGVxsISZzJHJPUOtceB)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

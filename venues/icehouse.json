@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Icehouse",
  "city": "Minneapolis",
- "count": 26,
+ "count": 28,
  "shows": [
   {
    "id": "479346c94b2d",
@@ -50,19 +50,6 @@
     "Willow Waters"
    ],
    "date": "2027-01-02",
-   "start_time": "18:00",
-   "venue": "Icehouse",
-   "venue_slug": "icehouse",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43565794-tree-and-co-at-icehouse?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
-  },
-  {
-   "id": "b2f731654a80",
-   "headliner": "Tree & Co’s Single Release Show, Joined by Willow Waters and Witness",
-   "openers": [],
-   "date": "2027-01-02",
    "start_time": "20:00",
    "venue": "Icehouse",
    "venue_slug": "icehouse",
@@ -73,7 +60,8 @@
    "is_free": false,
    "age": "18+",
    "tickets": "https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102",
-   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/"
+   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/",
+   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
   },
   {
    "id": "585c8b75df9d",
@@ -93,7 +81,7 @@
    "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-28/"
   },
   {
-   "id": "0be687cad24e",
+   "id": "6faf20392865",
    "headliner": "We Belong To Each Other: Sarah Morris",
    "openers": [
     "the Sometimes Guys",
@@ -106,8 +94,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "17:00",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "price": "$15 adv / $22 door",
    "is_free": false,
    "age": "18+",
@@ -184,7 +170,7 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "doors_time": "20:00",
    "price": "$18 adv / $23 door",
    "is_free": false,
@@ -202,7 +188,7 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "reggae/ska",
    "doors_time": "18:00",
    "price": "$20 adv / $25 door",
    "is_free": false,
@@ -211,7 +197,7 @@
    "source": "https://www.icehousempls.com/shows/mpls-meltdown/"
   },
   {
-   "id": "84f86efea754",
+   "id": "44b74ef1abc3",
    "headliner": "Charanga Tropical Sunday Salsa Matinee",
    "openers": [],
    "date": "2027-01-10",
@@ -219,10 +205,8 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "16:00",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Sunday",
    "price": "$15",
    "is_free": false,
    "age": "21+",
@@ -265,6 +249,26 @@
    "age": "18+",
    "tickets": "https://tix.gobo.show/events/event/tt-43268/dates/3JGe1zN7D0HZ3Vh2sJKg?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270111",
    "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-35/"
+  },
+  {
+   "id": "14ef12c37be1",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-12?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270112",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-2/"
   },
   {
    "id": "a5812a267352",
@@ -374,6 +378,26 @@
    "age": "18+",
    "tickets": "https://tix.gobo.show/events/event/tt-43268/dates/79ry7cMEx6xrRAD74x2e?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270118",
    "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-29/"
+  },
+  {
+   "id": "94b9e94f5ed5",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-19",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270119",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/"
   },
   {
    "id": "9d6df3e04009",
@@ -488,6 +512,26 @@
    "age": "18+",
    "tickets": "https://tix.gobo.show/events/event/tt-43268/dates/BqevIkb2hZ7DxaAWkq6b?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270125",
    "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-32/"
+  },
+  {
+   "id": "cfc17d51faba",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-26",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/"
   }
  ]
 }

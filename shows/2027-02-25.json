@@ -1,13 +1,42 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-02-25",
- "count": 5,
+ "count": 7,
  "shows": [
+  {
+   "id": "a23a48551bdd",
+   "headliner": "Ravel Piano Concerto in G",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-02-26",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/ravel-piano-concerto-in-g"
+  },
+  {
+   "id": "d668f0ce1331",
+   "headliner": "Minnesota Orchestra: Ravel Piano Concerto in G",
+   "openers": [
+    "Alice Sara Ott"
+   ],
+   "date": "2027-02-25",
+   "start_time": "11:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94b",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94b",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
   {
    "id": "0668685de160",
    "headliner": "Tate Butts",
@@ -69,7 +98,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "end_date": "2027-02-26",
    "source": "https://www.songkick.com/festivals/35296-blues/id/43462494-blues-festival-2027?utm_medium=organic&utm_source=microformat"
   },
@@ -82,7 +111,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "doors_time": "19:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1590993/the-high-kings-tickets?skin=fitzgeraldtheater",

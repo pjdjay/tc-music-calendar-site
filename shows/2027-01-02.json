@@ -1,13 +1,27 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-02",
- "count": 25,
+ "count": 26,
  "shows": [
+  {
+   "id": "3510df51d4b6",
+   "headliner": "Nikki Matteson & Rich Rue",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/nikki-and-rich-4-92fd9"
+  },
   {
    "id": "37efa77030e0",
    "headliner": "Xstream Cuisine",
@@ -70,26 +84,24 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027"
   },
   {
-   "id": "c04aa1e8a6b1",
-   "headliner": "Tree & Co",
-   "openers": [
-    "Witness (Mpls)",
-    "Willow Waters"
-   ],
+   "id": "c2c0ff800e87",
+   "headliner": "The Working Stiffs",
+   "openers": [],
    "date": "2027-01-02",
    "start_time": "18:00",
-   "venue": "Icehouse",
-   "venue_slug": "icehouse",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43565794-tree-and-co-at-icehouse?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/the-working-stiffs-5"
   },
   {
    "id": "ef25d39496a3",
@@ -273,16 +285,19 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1657015/triple-threat-tribute-night-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-triple-threat-tribute/"
   },
   {
-   "id": "b2f731654a80",
-   "headliner": "Tree & Co’s Single Release Show, Joined by Willow Waters and Witness",
-   "openers": [],
+   "id": "c04aa1e8a6b1",
+   "headliner": "Tree & Co",
+   "openers": [
+    "Witness (Mpls)",
+    "Willow Waters"
+   ],
    "date": "2027-01-02",
    "start_time": "20:00",
    "venue": "Icehouse",
@@ -294,7 +309,8 @@
    "is_free": false,
    "age": "18+",
    "tickets": "https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102",
-   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/"
+   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/",
+   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
   },
   {
    "id": "2b24c18d07b6",

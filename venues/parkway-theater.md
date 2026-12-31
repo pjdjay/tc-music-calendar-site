@@ -1,6 +1,6 @@
 # Parkway Theater (Minneapolis): upcoming shows
 
-37 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+33 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Sunday, January 3, 2027
@@ -27,10 +27,6 @@
 
 - **Lissie w/ Sounding Arrow** · 19:30 · rock/indie · $39 Advance / $44 At The Door · [tickets](https://www.etix.com/ticket/p/55406493/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/lissie-2027-2) [spotify](https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt)
 
-## Sunday, January 17, 2027
-
-- **Jeff Allen // Love & Laughter** · 17:00 · unknown · $69.08 Advance · [info](https://theparkwaytheater.com/all-events/jeff-allen-2026) [spotify](https://open.spotify.com/artist/3NPE1pYJCowNSYfVgECNrt)
-
 ## Friday, January 22, 2027
 
 - **Kung Fu Hippies present An Evening of The Grateful Dead w/ Jason Dixon Line** · 19:30 · unknown · $20 Advance / $25 At The Door · [tickets](https://www.etix.com/ticket/p/74375257/kung-fu-hippies-present-an-evening-of-the-grateful-dead-with-special-guest-jason-dixon-line-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/kung-fu-hippies-2027)
@@ -53,7 +49,6 @@
 
 ## Sunday, January 31, 2027
 
-- **Jason Carter** · 19:00 · unknown · [tickets](https://theparkwaytheater.com/all-events/carter-cleveland) [info](https://www.jambase.com/show/jason-carter-the-parkway-theater-20270131) [spotify](https://open.spotify.com/artist/3qg6YysLbvZgzhzKcTAf4r)
 - **Carter w/ Cleveland** · 19:30 · unknown · $59 Advance / $69 At The Door · [tickets](https://www.etix.com/ticket/p/36161555/carter-cleveland-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/carter-cleveland)
 
 ## Monday, February 1, 2027
@@ -62,7 +57,7 @@
 
 ## Thursday, February 4, 2027
 
-- **Strangelove w/ Transmission’s DJ Jake Rudh** · 19:30 · unknown · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/T089d80fd64b) [info](https://theparkwaytheater.com/all-events/depeche-mode-40) [spotify](https://open.spotify.com/artist/7BOuqF4YlViXdq5In1SVwJ)
+- **Strangelove w/ Transmission’s DJ Jake Rudh** · 19:30 · rock/indie · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/T089d80fd64b) [info](https://theparkwaytheater.com/all-events/depeche-mode-40) [spotify](https://open.spotify.com/artist/7BOuqF4YlViXdq5In1SVwJ)
 
 ## Friday, February 12, 2027
 
@@ -76,13 +71,9 @@
 
 - **The Dark Horse Revue // 24th Annual Tribute to the Music of George Harrison** · 19:30 · unknown · $40 Advance / $45 At The Door · [tickets](https://www.etix.com/ticket/p/83275873/the-dark-horse-review-24th-annual-tribute-to-the-music-of-george-harrison-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/dark-horse-revue-27)
 
-## Saturday, February 20, 2027
-
-- **Dustin Nickerson** · 20:00 · unknown · $25 Advance / $30 At The Door · [tickets](https://link.dice.fm/hfc9c23bca5a) [info](https://theparkwaytheater.com/all-events/dustin-nickerson-27) [spotify](https://open.spotify.com/artist/0bwuYu2QmNu8icwD5a3HgH)
-
 ## Sunday, February 21, 2027
 
-- **Solas w/ Moira Smiley, Winifred Horan, Seamus Egan, Alan G. Murray** · 19:00 · unknown · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/z078efaa7ad6) [info](https://theparkwaytheater.com/all-events/solas-shamrock-city) [spotify](https://open.spotify.com/artist/2CGGUtRYybRjQmuUwXugeP)
+- **Solas w/ Moira Smiley, Winifred Horan, Seamus Egan, Alan G. Murray** · 19:00 · Celtic/Irish · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/z078efaa7ad6) [info](https://theparkwaytheater.com/all-events/solas-shamrock-city) [spotify](https://open.spotify.com/artist/2CGGUtRYybRjQmuUwXugeP)
 
 ## Wednesday, February 24, 2027
 
@@ -106,7 +97,7 @@
 
 ## Thursday, March 4, 2027
 
-- **Josh Rouse** · 19:30 · unknown · $25 Advance / $30 At The Door · [tickets](https://www.etix.com/ticket/p/60300811/josh-rouse-band-museums-and-women-tour-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/josh-rouse-2027) [spotify](https://open.spotify.com/artist/38euc5ce2q2MMzaoJcPstz)
+- **Josh Rouse** · 19:30 · country/folk/Americana · $25 Advance / $30 At The Door · [tickets](https://www.etix.com/ticket/p/60300811/josh-rouse-band-museums-and-women-tour-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/josh-rouse-2027) [spotify](https://open.spotify.com/artist/38euc5ce2q2MMzaoJcPstz)
 
 ## Sunday, March 7, 2027
 
@@ -118,11 +109,11 @@
 
 ## Tuesday, March 9, 2027
 
-- **James McMurtry w/ BettySoo** · 19:30 · unknown · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/o1f41f97d956) [info](https://theparkwaytheater.com/all-events/james-mcmurtry) [spotify](https://open.spotify.com/artist/52BKc9OtCbQstAAPTIvLGH)
+- **James McMurtry w/ BettySoo** · 19:30 · country/folk/Americana · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/o1f41f97d956) [info](https://theparkwaytheater.com/all-events/james-mcmurtry) [spotify](https://open.spotify.com/artist/52BKc9OtCbQstAAPTIvLGH)
 
 ## Wednesday, March 10, 2027
 
-- **Jake Xerxes Fussell** · 19:30 · unknown · $20 Advance / $25 At The Door · [tickets](https://link.dice.fm/be414d221e8b) [info](https://theparkwaytheater.com/all-events/old-beloved-path) [spotify](https://open.spotify.com/artist/40iG1d2wC4KdBLb8wXNq33)
+- **Jake Xerxes Fussell** · 19:30 · country/folk/Americana · $20 Advance / $25 At The Door · [tickets](https://link.dice.fm/be414d221e8b) [info](https://theparkwaytheater.com/all-events/old-beloved-path) [spotify](https://open.spotify.com/artist/40iG1d2wC4KdBLb8wXNq33)
 
 ## Friday, March 12, 2027
 
@@ -140,12 +131,8 @@
 
 - **Matty Chymbor’s 30’s Farewell Tour** · time TBA · unknown · $25 Advance / $30 At The Door · [tickets](https://www.etix.com/ticket/p/36444620/matty-chymbors-30s-farewell-tour-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/matty-chymbor)
 
-## Saturday, March 20, 2027
-
-- **Adam Conover** · time TBA · unknown · $30 Advance / $35 At The Door · [tickets](https://link.dice.fm/s7f096eaef61) [info](https://theparkwaytheater.com/all-events/adam-conover-27)
-
 ## Sunday, March 21, 2027
 
-- **Trey Hensley** · 19:00 · unknown · $30 Advance / $35 At The Door · [tickets](https://www.etix.com/ticket/p/75594604/trey-hensley-cant-outrun-the-blues-tour-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/trey-hensley) [spotify](https://open.spotify.com/artist/4Rk9tPJMkej36GtfYGjtSa)
+- **Trey Hensley** · 19:00 · country/folk/Americana · $30 Advance / $35 At The Door · [tickets](https://www.etix.com/ticket/p/75594604/trey-hensley-cant-outrun-the-blues-tour-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/trey-hensley) [spotify](https://open.spotify.com/artist/4Rk9tPJMkej36GtfYGjtSa)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -1,11 +1,7 @@
 # 56 Brewing (Minneapolis): upcoming shows
 
-5 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+4 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
-
-## Thursday, December 31, 2026
-
-- **Taproom Open 12:00-6:00** · 12:00 · unknown · [info](https://56brewing.com/event/taproom-open-1200-600-2/)
 
 ## Saturday, January 2, 2027
 

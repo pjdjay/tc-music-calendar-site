@@ -1,6 +1,6 @@
 # Dubliner Pub (St. Paul): upcoming shows
 
-30 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+32 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -9,7 +9,7 @@
 
 ## Thursday, December 31, 2026
 
-- **Jake La Botz** · 18:00 · jazz/blues · every other Thursday · residency · [info](https://thedublinerpub.com/show/jake-la-botz/?lre_date=2026-12-31) [spotify](https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX)
+- **Jake La Botz** · 18:00 · jazz/blues · [info](https://thedublinerpub.com/show/jake-la-botz/?lre_date=2026-12-31) [spotify](https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX)
 - **Tim On Tap** · 21:00 · unknown · [info](https://thedublinerpub.com/show/tim-on-tap/?lre_date=2026-12-31)
 
 ## Friday, January 1, 2027
@@ -28,7 +28,7 @@
 
 ## Wednesday, January 6, 2027
 
-- **Tom Dahill and Ginny Johnson** · 19:00 · Celtic/Irish · every Wednesday · residency · [info](https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-06)
+- **Tom Dahill and Ginny Johnson** · 19:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-06)
 
 ## Thursday, January 7, 2027
 
@@ -48,6 +48,14 @@
 - **The Inland Seas** · 15:00 · unknown · [info](https://thedublinerpub.com/show/the-inland-seas/?lre_date=2027-01-10) [spotify](https://open.spotify.com/artist/7DYvoC8iHrJXLIp6wyqHa5)
 - **Dead North** · 17:00 · unknown · [info](https://thedublinerpub.com/show/dead-north/?lre_date=2027-01-10) [spotify](https://open.spotify.com/artist/0rO2cOAB8FIzJqcE0o5NV7)
 - **Sunday Trad Session** · 20:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-10)
+
+## Wednesday, January 13, 2027
+
+- **Tom Dahill and Ginny Johnson** · 19:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-13)
+
+## Thursday, January 14, 2027
+
+- **Jake La Botz** · 17:00 · jazz/blues · [info](https://thedublinerpub.com/show/jake-la-botz/?lre_date=2027-01-14) [spotify](https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX)
 
 ## Friday, January 15, 2027
 

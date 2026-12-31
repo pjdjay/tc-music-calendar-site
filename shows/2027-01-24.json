@@ -1,13 +1,40 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-24",
- "count": 15,
+ "count": 18,
  "shows": [
+  {
+   "id": "f1a2669189a8",
+   "headliner": "Chamber Music in the Hall: Beethoven, Britten and More",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/chamber/beethoven-britten-and-more"
+  },
+  {
+   "id": "f00dc3312a91",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/roe-family-singers-4",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
   {
    "id": "2258d2dba48b",
    "headliner": "Peter Meyer",
@@ -43,6 +70,18 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://thedublinerpub.com/show/the-ladies-music-club/?lre_date=2027-01-24"
+  },
+  {
+   "id": "ef7f64df4fe0",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-4/"
   },
   {
    "id": "0f7db01a6768",
@@ -169,7 +208,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub",
@@ -189,7 +228,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-1",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"

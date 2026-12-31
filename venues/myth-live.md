@@ -21,7 +21,7 @@
 
 ## Friday, February 26, 2027
 
-- **Jorge Medina** · 21:00 · unknown · [tickets](https://ticketon.com/events/jorge-medina-maplewood-mn-2027-02-26-q44odtvqkuqa?code=lnyeim&tk_tl=s7ydemo) [info](https://mythlive.com/event/jorge-medina/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/4uZP9vHYfFu3DW9ywwtLpf)
+- **Jorge Medina** · 21:00 · Latin · [tickets](https://ticketon.com/events/jorge-medina-maplewood-mn-2027-02-26-q44odtvqkuqa?code=lnyeim&tk_tl=s7ydemo) [info](https://mythlive.com/event/jorge-medina/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/4uZP9vHYfFu3DW9ywwtLpf)
 
 ## Sunday, March 14, 2027
 

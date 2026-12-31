@@ -1,13 +1,27 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-16",
- "count": 32,
+ "count": 35,
  "shows": [
+  {
+   "id": "71fe5e867132",
+   "headliner": "The Red Apple Trio",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/red-apple-trio"
+  },
   {
    "id": "17adedfa12d8",
    "headliner": "Sammie Jean Cohen",
@@ -64,6 +78,20 @@
    "source": "https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/1/"
   },
   {
+   "id": "edb6d170acd3",
+   "headliner": "The Dang Ol' Tri'ole",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/dang-ol-triole-5"
+  },
+  {
    "id": "112ee2643484",
    "headliner": "Trellis",
    "openers": [
@@ -76,6 +104,20 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://whitesquirrelbar.com/event/trellis/"
+  },
+  {
+   "id": "2dabbc624e74",
+   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "2a74d42dd503",
@@ -278,7 +320,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$15.40",
    "is_free": false,
    "source": "https://www.jambase.com/show/antje-duvekot-the-cedar-20270116",
@@ -314,7 +356,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub",
@@ -476,6 +518,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "22:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877",
    "source": "https://www.greenroommn.com/events#/events/208329"

@@ -1,6 +1,6 @@
 # Varsity Theater (Minneapolis): upcoming shows
 
-24 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+22 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026
@@ -57,10 +57,6 @@
 
 - **Pigeons Playing Ping Pong w/ Hot Like Mars** · 18:00 · pop · $39.85 · [tickets](https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong) [info](https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong) [spotify](https://open.spotify.com/artist/52NOvMXEjgf8MQl0qop2dl)
 
-## Friday, March 5, 2027
-
-- **Usama Siddiquee** · 18:00 · unknown · [tickets](https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee) [info](https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee)
-
 ## Saturday, March 6, 2027
 
 - **Mod Sun w/ Public Works** · 19:00 · pop · $39.85 · [tickets](https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour) [info](https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour) [spotify](https://open.spotify.com/artist/3u2R8st1bb6zfBqNWceRXG)
@@ -80,10 +76,6 @@
 ## Thursday, March 11, 2027
 
 - **Blondshell w/ Prewn** · 19:00 · rock/indie · $40.85 · POSTPONED · [tickets](https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour) [info](https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour) [spotify](https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij)
-
-## Friday, March 12, 2027
-
-- **Jay Jurden** · 18:30 · unknown · POSTPONED · [tickets](https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden) [info](https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden) [spotify](https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f)
 
 ## Tuesday, March 16, 2027
 

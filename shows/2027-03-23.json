@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -19,7 +19,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "source": "https://www.jambase.com/show/isaac-brock-fitzgerald-theater-20270323",
    "spotify": "https://open.spotify.com/artist/5wELYBathlnqivJfG5ddWw"
   },
@@ -34,7 +34,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater",

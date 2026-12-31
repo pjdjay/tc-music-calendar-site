@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-02-13",
- "count": 6,
+ "count": 7,
  "shows": [
   {
    "id": "29d74306c717",
@@ -25,6 +25,20 @@
    "tickets": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
    "source": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
    "spotify": "https://open.spotify.com/artist/7EGwUS3c5dXduO4sMyLWC5"
+  },
+  {
+   "id": "c324e60cf6b8",
+   "headliner": "Minnesota Orchestra: Søndergård, Hadelich and Prokofiev",
+   "openers": [],
+   "date": "2027-02-13",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-S",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-S",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "083c41ed8072",
@@ -53,7 +67,7 @@
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "tickets": "https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY",
    "source": "https://mysticlake.com/shows-and-events/trombone-shorty/"
   },
@@ -100,7 +114,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "21:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue",

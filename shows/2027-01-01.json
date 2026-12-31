@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -24,16 +24,18 @@
    "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
   },
   {
-   "id": "6fbe5e45c039",
-   "headliner": "Twin Cities Tabletop & Board Game Festival",
+   "id": "3c288a1c097d",
+   "headliner": "Jason and The Q",
    "openers": [],
    "date": "2027-01-01",
-   "start_time": "12:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/"
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/jason-and-the-q"
   },
   {
    "id": "ac0f4e03c0e1",
@@ -44,7 +46,7 @@
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZGk",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZGk"
   },

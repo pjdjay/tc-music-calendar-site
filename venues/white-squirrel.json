@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "White Squirrel",
  "city": "St. Paul",
- "count": 59,
+ "count": 60,
  "shows": [
   {
    "id": "16ca3a7e4260",
@@ -213,7 +213,7 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "metal/punk",
    "end_date": "2027-01-05",
    "source": "https://whitesquirrelbar.com/event/metal-mondays-7/"
   },
@@ -239,7 +239,7 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "end_date": "2027-01-06",
    "source": "https://whitesquirrelbar.com/event/david-berman-tribute/"
   },
@@ -432,7 +432,7 @@
    "spotify": "https://open.spotify.com/artist/4CGv4RIJTUH4VZcj1oUKR1"
   },
   {
-   "id": "d1824b33a346",
+   "id": "4f2bff5a69ed",
    "headliner": "DL4",
    "openers": [],
    "date": "2027-01-12",
@@ -441,8 +441,6 @@
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every other Tuesday",
    "source": "https://whitesquirrelbar.com/event/dl4-2/",
    "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
   },
@@ -851,6 +849,19 @@
    "genre": "unknown",
    "end_date": "2027-01-26",
    "source": "https://whitesquirrelbar.com/event/tba-4/"
+  },
+  {
+   "id": "222cc6529b7e",
+   "headliner": "DL4",
+   "openers": [],
+   "date": "2027-01-26",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/dl4-5/",
+   "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
   },
   {
    "id": "bba53c81fb56",

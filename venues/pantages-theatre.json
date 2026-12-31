@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,21 +7,8 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Pantages Theatre",
  "city": "Minneapolis",
- "count": 6,
+ "count": 4,
  "shows": [
-  {
-   "id": "2d1db24f23e5",
-   "headliner": "Tim Dillon",
-   "openers": [],
-   "date": "2027-02-11",
-   "start_time": "19:00",
-   "venue": "Pantages Theatre",
-   "venue_slug": "pantages-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43585085-tim-dillon-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/5mvish08TNXLQ6VO4zpDXd"
-  },
   {
    "id": "6224f1373f8b",
    "headliner": "Pink Martini",
@@ -87,19 +74,6 @@
    "tickets": "https://www.ticketmaster.com/the-east-pointers-and-lunasa-minneapolis-minnesota-02-28-2027/event/06006570F8A81330",
    "source": "https://www.ticketmaster.com/the-east-pointers-and-lunasa-minneapolis-minnesota-02-28-2027/event/06006570F8A81330",
    "spotify": "https://open.spotify.com/artist/0YAZ2nVxNnOeiGmNOxe8U3"
-  },
-  {
-   "id": "ba3856013036",
-   "headliner": "Chris Fleming",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "19:00",
-   "venue": "Pantages Theatre",
-   "venue_slug": "pantages-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43407625-chris-fleming-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/0Tv92hB86uTWkIjKKKWi2W"
   }
  ]
 }

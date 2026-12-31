@@ -25,7 +25,7 @@
 
 ## Saturday, January 16, 2027
 
-- **Not That Innocent (2000's Party)** · 22:00 · unknown · 21+ · [tickets](https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877) [info](https://www.greenroommn.com/events#/events/208329)
+- **Not That Innocent (2000's Party)** · 22:00 · unknown · 21+ · dj night · [tickets](https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877) [info](https://www.greenroommn.com/events#/events/208329)
 
 ## Tuesday, January 19, 2027
 
@@ -33,7 +33,7 @@
 
 ## Friday, January 22, 2027
 
-- **PROMISCUOUS: A 2000's CLUB BANGERS THROWBACKS PARTY w/ Presented by PAUZ Presents** · 21:00 · unknown · 21+ · [tickets](https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1) [info](https://www.greenroommn.com/events#/events/203557)
+- **PROMISCUOUS: A 2000's CLUB BANGERS THROWBACKS PARTY w/ Presented by PAUZ Presents** · 21:00 · unknown · 21+ · dj night · [tickets](https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1) [info](https://www.greenroommn.com/events#/events/203557)
 
 ## Saturday, January 23, 2027
 

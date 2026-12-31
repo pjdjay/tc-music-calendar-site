@@ -29,7 +29,7 @@
 
 ## Saturday, January 23, 2027
 
-- **First Avenue’s Best New Bands of 2026 w/ Bunny Blood • Lana Leone • Obadiah Gamble • Panel • Thomas Sticha • Tuffie • Uchaye • with hosts Jill Riley (The Current) • Krista Wax (KFAI) • Sean McPherson (City Cast) • Liza Scott (Radio K) ★ Local Show** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-best-new-bands-of-2026/)
+- **First Avenue’s Best New Bands of 2026 w/ Bunny Blood • Lana Leone • Obadiah Gamble • Panel • Thomas Sticha • Tuffie • Uchaye • with hosts Jill Riley (The Current) • Krista Wax (KFAI) • Sean McPherson (City Cast) • Liza Scott (Radio K) ★ Local Show** · 19:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-best-new-bands-of-2026/)
 
 ## Friday, January 29, 2027
 
@@ -45,7 +45,7 @@
 
 ## Saturday, February 6, 2027
 
-- **Josh Meloy w/ Hoss Miller** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-josh-meloy/) [spotify](https://open.spotify.com/artist/3EVsC9ZK7QMDuK4FPcZaEq)
+- **Josh Meloy w/ Hoss Miller** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-josh-meloy/) [spotify](https://open.spotify.com/artist/3EVsC9ZK7QMDuK4FPcZaEq)
 
 ## Sunday, February 7, 2027
 
@@ -53,11 +53,11 @@
 
 ## Friday, February 12, 2027
 
-- **Sweetheart of the Rodeo w/ Dave Boquist (Sun Volt) • Justin Bruhn (Pert Near Sandstone) • Chris Castino (The Big Wu) • Gregg Hall (The Wrecking Ball/White Iron Band) • Noah Levy (Brian Setzer/Soul Asylum/Golden Smog/The Ho** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-sweetheart-of-the-rodeo/)
+- **Sweetheart of the Rodeo w/ Dave Boquist (Sun Volt) • Justin Bruhn (Pert Near Sandstone) • Chris Castino (The Big Wu) • Gregg Hall (The Wrecking Ball/White Iron Band) • Noah Levy (Brian Setzer/Soul Asylum/Golden Smog/The Ho** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-sweetheart-of-the-rodeo/)
 
 ## Saturday, February 13, 2027
 
-- **⏤ Perreo360 w/ DJ Cristian Baca** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-reventon-presents-perreo360/)
+- **⏤ Perreo360 w/ DJ Cristian Baca** · 21:00 · Latin · 18+ · [tickets](https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-reventon-presents-perreo360/)
 
 ## Friday, February 19, 2027
 
@@ -77,7 +77,7 @@
 
 ## Sunday, March 7, 2027
 
-- **Vacations w/ Twen** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-vacations/) [spotify](https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4)
+- **Vacations w/ Twen** · 19:30 · rock/indie · all ages · [tickets](https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-vacations/) [spotify](https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4)
 
 ## Wednesday, March 10, 2027
 
@@ -89,11 +89,11 @@
 
 ## Friday, March 12, 2027
 
-- **The Strike** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-the-strike/) [spotify](https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj)
+- **The Strike** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-the-strike/) [spotify](https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj)
 
 ## Sunday, March 14, 2027
 
-- **Mýa w/ Janine** · 20:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-mya/) [spotify](https://open.spotify.com/artist/6lHL3ubAMgSasKjNqKb8HF)
+- **Mýa w/ Janine** · 20:30 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-mya/) [spotify](https://open.spotify.com/artist/6lHL3ubAMgSasKjNqKb8HF)
 
 ## Wednesday, March 17, 2027
 

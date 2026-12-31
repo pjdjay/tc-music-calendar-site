@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -17,7 +17,7 @@
    "venue": "Bethlehem Lutheran Church Twin Cities (Bethlehem Music Series)",
    "venue_slug": "bethlehem-lutheran-church-twin-cities-bethlehem-music-series",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://www.bethlehemmusicseries.org/upcoming-events/",
    "spotify": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
   },

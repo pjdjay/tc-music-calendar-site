@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Varsity Theater",
  "city": "Minneapolis",
- "count": 24,
+ "count": 22,
  "shows": [
   {
    "id": "e6fb66691dad",
@@ -273,19 +273,6 @@
    "spotify": "https://open.spotify.com/artist/52NOvMXEjgf8MQl0qop2dl"
   },
   {
-   "id": "d8fe499fd112",
-   "headliner": "Usama Siddiquee",
-   "openers": [],
-   "date": "2027-03-05",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee",
-   "source": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee"
-  },
-  {
    "id": "22c607788e17",
    "headliner": "Mod Sun",
    "openers": [
@@ -380,21 +367,6 @@
    "tickets": "https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour",
    "source": "https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour",
    "spotify": "https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij"
-  },
-  {
-   "id": "a30aa32fd44c",
-   "headliner": "Jay Jurden",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "18:30",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "status": "postponed",
-   "tickets": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "source": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "spotify": "https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f"
   },
   {
    "id": "b24abbe37055",

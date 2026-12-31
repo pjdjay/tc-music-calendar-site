@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Excelsior Brewing",
  "city": "Excelsior",
- "count": 7,
+ "count": 6,
  "shows": [
   {
    "id": "85b4726ef221",
@@ -32,18 +32,6 @@
    ],
    "date": "2027-01-01",
    "start_time": "09:00",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "dcbf42a05b20",
-   "headliner": "Warrior Dog Rescue Adoption Event",
-   "openers": [],
-   "date": "2027-01-09",
-   "start_time": "13:00",
    "venue": "Excelsior Brewing",
    "venue_slug": "excelsior-brewing",
    "city": "Excelsior",

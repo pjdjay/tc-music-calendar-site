@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
- "count": 688,
+ "count": 713,
  "shows": [
   {
    "id": "50fcac2a0d10",
@@ -154,7 +154,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
@@ -226,7 +226,7 @@
    "source": "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/"
   },
   {
-   "id": "84ed0ee7d089",
+   "id": "02d3df37d90d",
    "headliner": "Lenz and Frenz",
    "openers": [],
    "date": "2026-12-30",
@@ -235,9 +235,20 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Wednesday",
    "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
+  },
+  {
+   "id": "37a7c7d47b27",
+   "headliner": "Boléro: A New Year's Celebration",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-01-01",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/a-new-years-celebration"
   },
   {
    "id": "56ccd8a1eb27",
@@ -277,18 +288,6 @@
    "source": "https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events"
   },
   {
-   "id": "57524e1dc364",
-   "headliner": "Taproom Open 12:00-6:00",
-   "openers": [],
-   "date": "2026-12-31",
-   "start_time": "12:00",
-   "venue": "56 Brewing",
-   "venue_slug": "56-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://56brewing.com/event/taproom-open-1200-600-2/"
-  },
-  {
    "id": "acbd480fb576",
    "headliner": "Utepils Brewing's European New Year's Eve",
    "openers": [],
@@ -299,18 +298,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/"
-  },
-  {
-   "id": "a4ce92e24e3b",
-   "headliner": "Potters Pasties",
-   "openers": [],
-   "date": "2026-12-31",
-   "start_time": "16:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://utepilsbrewing.com/series/potters-pasties/"
   },
   {
    "id": "65a89002759a",
@@ -371,7 +358,7 @@
    "source": "https://whitesquirrelbar.com/event/fever-pitch/"
   },
   {
-   "id": "c13b285adc76",
+   "id": "d03a1b7721f1",
    "headliner": "Jake La Botz",
    "openers": [],
    "date": "2026-12-31",
@@ -380,10 +367,22 @@
    "venue_slug": "dubliner-pub",
    "city": "St. Paul",
    "genre": "jazz/blues",
-   "hidden_category": "residency",
-   "recurrence": "every other Thursday",
    "source": "https://thedublinerpub.com/show/jake-la-botz/?lre_date=2026-12-31",
    "spotify": "https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX"
+  },
+  {
+   "id": "4e8c46fe9fd9",
+   "headliner": "Joe Dunn & Demitrious Rallis",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/2026/12/31/joedunndemitriousrallis"
   },
   {
    "id": "f8dffb7e0f92",
@@ -431,6 +430,18 @@
    "tickets": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "source": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "spotify": "https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj"
+  },
+  {
+   "id": "67a8f516e246",
+   "headliner": "The Finn Band",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "19:00",
+   "venue": "Hopkins Legion",
+   "venue_slug": "hopkins-legion",
+   "city": "Hopkins",
+   "genre": "unknown",
+   "source": "https://www.legion320.org/event-details/the-finn-band-1"
   },
   {
    "id": "c5e1059f85df",
@@ -482,7 +493,7 @@
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_"
   },
@@ -612,7 +623,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "20:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub",
@@ -794,16 +805,18 @@
    "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
   },
   {
-   "id": "6fbe5e45c039",
-   "headliner": "Twin Cities Tabletop & Board Game Festival",
+   "id": "3c288a1c097d",
+   "headliner": "Jason and The Q",
    "openers": [],
    "date": "2027-01-01",
-   "start_time": "12:00",
-   "venue": "Utepils Brewing",
-   "venue_slug": "utepils-brewing",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/"
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/jason-and-the-q"
   },
   {
    "id": "ac0f4e03c0e1",
@@ -814,7 +827,7 @@
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZGk",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZGk"
   },
@@ -971,6 +984,20 @@
    "source": "https://www.instagram.com/pisswithstyle?vrfl=MW11M2V4Mml2b3c5NA=="
   },
   {
+   "id": "3510df51d4b6",
+   "headliner": "Nikki Matteson & Rich Rue",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/nikki-and-rich-4-92fd9"
+  },
+  {
    "id": "37efa77030e0",
    "headliner": "Xstream Cuisine",
    "openers": [],
@@ -1032,26 +1059,24 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027"
   },
   {
-   "id": "c04aa1e8a6b1",
-   "headliner": "Tree & Co",
-   "openers": [
-    "Witness (Mpls)",
-    "Willow Waters"
-   ],
+   "id": "c2c0ff800e87",
+   "headliner": "The Working Stiffs",
+   "openers": [],
    "date": "2027-01-02",
    "start_time": "18:00",
-   "venue": "Icehouse",
-   "venue_slug": "icehouse",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43565794-tree-and-co-at-icehouse?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/the-working-stiffs-5"
   },
   {
    "id": "ef25d39496a3",
@@ -1235,16 +1260,19 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1657015/triple-threat-tribute-night-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-triple-threat-tribute/"
   },
   {
-   "id": "b2f731654a80",
-   "headliner": "Tree & Co’s Single Release Show, Joined by Willow Waters and Witness",
-   "openers": [],
+   "id": "c04aa1e8a6b1",
+   "headliner": "Tree & Co",
+   "openers": [
+    "Witness (Mpls)",
+    "Willow Waters"
+   ],
    "date": "2027-01-02",
    "start_time": "20:00",
    "venue": "Icehouse",
@@ -1256,7 +1284,8 @@
    "is_free": false,
    "age": "18+",
    "tickets": "https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102",
-   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/"
+   "source": "https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/",
+   "spotify": "https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT"
   },
   {
    "id": "2b24c18d07b6",
@@ -1347,6 +1376,20 @@
    "source": "https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027"
   },
   {
+   "id": "469582cb8319",
+   "headliner": "Sarah Morris",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/2018/sarah-morris-1"
+  },
+  {
    "id": "c96e0c828d49",
    "headliner": "Charlie Parr",
    "openers": [
@@ -1357,21 +1400,9 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
-  },
-  {
-   "id": "6d113d028eda",
-   "headliner": "Taproom Hours: 12pm-5pm",
-   "openers": [],
-   "date": "2027-01-03",
-   "start_time": "12:00",
-   "venue": "10K Brewing",
-   "venue_slug": "10k-brewing",
-   "city": "Anoka",
-   "genre": "unknown",
-   "source": "https://10kbrew.com/event/taproom-hours-12pm-5pm/"
   },
   {
    "id": "7309d400c05c",
@@ -1403,7 +1434,7 @@
    "spotify": "https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu"
   },
   {
-   "id": "e01b28975835",
+   "id": "837dc507f6a1",
    "headliner": "Zachary Scot Johnson Residency",
    "openers": [],
    "date": "2027-01-03",
@@ -1412,8 +1443,6 @@
    "venue_slug": "10k-brewing",
    "city": "Anoka",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Sunday",
    "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/"
   },
   {
@@ -1532,7 +1561,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub",
@@ -1643,7 +1672,7 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "a08009033834",
+   "id": "7b7ac262775b",
    "headliner": "The Cactus Blossoms",
    "openers": [
     "Rich Mattson",
@@ -1654,10 +1683,8 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "18:30",
-   "hidden_category": "residency",
-   "recurrence": "every Monday",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub",
    "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/",
@@ -1702,7 +1729,7 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "metal/punk",
    "end_date": "2027-01-05",
    "source": "https://whitesquirrelbar.com/event/metal-mondays-7/"
   },
@@ -1816,7 +1843,7 @@
    "source": "https://www.greenroommn.com/events#/events/194940"
   },
   {
-   "id": "0be687cad24e",
+   "id": "6faf20392865",
    "headliner": "We Belong To Each Other: Sarah Morris",
    "openers": [
     "the Sometimes Guys",
@@ -1829,8 +1856,6 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "17:00",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "price": "$15 adv / $22 door",
    "is_free": false,
    "age": "18+",
@@ -1875,12 +1900,12 @@
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "end_date": "2027-01-06",
    "source": "https://whitesquirrelbar.com/event/david-berman-tribute/"
   },
   {
-   "id": "821623a1ccf8",
+   "id": "e25e8dbcc100",
    "headliner": "Red Eye Ruby",
    "openers": [
     "Sawtooth Witch",
@@ -1893,8 +1918,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Tuesday",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
@@ -1926,21 +1949,6 @@
    "source": "https://www.pilllar.com/collections/tickets/products/music-tip-culture-1-6-2027"
   },
   {
-   "id": "65854b542cd4",
-   "headliner": "Our House - The Music of Crosby, Stills, Nash, & Young",
-   "openers": [],
-   "date": "2027-01-06",
-   "start_time": "19:00",
-   "venue": "Dakota Jazz Club",
-   "venue_slug": "dakota-jazz-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$35.77",
-   "is_free": false,
-   "tickets": "https://www.etix.com/ticket/p/74755306",
-   "source": "https://www.jambase.com/show/our-house-the-music-of-crosby-stills-nash-young-dakota-20270106"
-  },
-  {
    "id": "ebb3893b2e66",
    "headliner": "Our House: Tribute to Crosby, Stills, Nash & Young",
    "openers": [],
@@ -1952,6 +1960,7 @@
    "genre": "country/folk/Americana",
    "price": "$35.77+",
    "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/74755306",
    "source": "https://www.dakotacooks.com/event/our-house-tribute-to-crosby-stills-nash-young-jan6-2027/"
   },
   {
@@ -1982,7 +1991,7 @@
    "spotify": "https://open.spotify.com/artist/12LSOoE9FJpHhA1e7F8bH2"
   },
   {
-   "id": "7ac90a2016e2",
+   "id": "640f92d13d52",
    "headliner": "Tom Dahill and Ginny Johnson",
    "openers": [],
    "date": "2027-01-06",
@@ -1991,8 +2000,6 @@
    "venue_slug": "dubliner-pub",
    "city": "St. Paul",
    "genre": "Celtic/Irish",
-   "hidden_category": "residency",
-   "recurrence": "every Wednesday",
    "source": "https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-06"
   },
   {
@@ -2008,18 +2015,6 @@
    "price": "$15 ADV / $18 DOS",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/wirbaeck-january-2027"
-  },
-  {
-   "id": "5d1b62beeff7",
-   "headliner": "Oh, Mary!",
-   "openers": [],
-   "date": "2027-01-06",
-   "start_time": "19:30",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ordway.org/events/oh-mary/"
   },
   {
    "id": "ae8ea4ec2d4b",
@@ -2193,7 +2188,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "20:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub",
@@ -2261,16 +2256,17 @@
    "source": "https://www.berlinmpls.com/calendar/crates-the-practice-of-love-by-jenny-hval"
   },
   {
-   "id": "240f3d3c5814",
-   "headliner": "Land O'Lakes Kennel Club Dog Show",
+   "id": "79ab86ba24e4",
+   "headliner": "Mozart, Haydn and Shostakovich",
    "openers": [],
    "date": "2027-01-08",
    "start_time": null,
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/land-olakes-kennel-club-dog-show-6"
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-01-09",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/mozart-haydn-and-shostakovich"
   },
   {
    "id": "8b562ebd8020",
@@ -2281,7 +2277,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-linz-weinbeck-jan-2027"
@@ -2371,7 +2367,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$25",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-8-2027",
@@ -2528,7 +2524,7 @@
    "source": "https://first-avenue.com/event/2027-01-dolly-parton-tribute/"
   },
   {
-   "id": "5ccf0fd728ca",
+   "id": "1a10bd3760e9",
    "headliner": "Minnesota Orchestra: Mozart, Haydn and Shostakovich",
    "openers": [],
    "date": "2027-01-08",
@@ -2537,8 +2533,6 @@
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
    "genre": "classical",
-   "hidden_category": "residency",
-   "recurrence": "most Fridays",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpbJ",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpbJ",
    "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
@@ -2629,7 +2623,7 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "doors_time": "20:00",
    "price": "$18 adv / $23 door",
    "is_free": false,
@@ -2726,6 +2720,21 @@
    "source": "https://www.berlinmpls.com/calendar/medium-zach-jan-2027"
   },
   {
+   "id": "51aabb1d8c41",
+   "headliner": "Cornbread Harris & Friends",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/cornbread-harris-5",
+   "spotify": "https://open.spotify.com/artist/0u1z6fvcSqBwbjFlQrAAOZ"
+  },
+  {
    "id": "e49ba9932f6b",
    "headliner": "The Falderals",
    "openers": [
@@ -2742,18 +2751,6 @@
    "spotify": "https://open.spotify.com/artist/0covrL0P8EKMHBtYk3Vejj"
   },
   {
-   "id": "dcbf42a05b20",
-   "headliner": "Warrior Dog Rescue Adoption Event",
-   "openers": [],
-   "date": "2027-01-09",
-   "start_time": "13:00",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
    "id": "bdd8be534d64",
    "headliner": "Early Evening Jazz: Callum Schultz / Harry Scott",
    "openers": [],
@@ -2762,7 +2759,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027"
@@ -2796,6 +2793,20 @@
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/38129104/the-shabby-road-orchestra-minneapolis-dakota",
    "source": "https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/1/"
+  },
+  {
+   "id": "df6a0ce4648f",
+   "headliner": "Matthew Griswold",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/matthew-griswold"
   },
   {
    "id": "2a3a44250872",
@@ -2835,11 +2846,25 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$25",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027",
    "spotify": "https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD"
+  },
+  {
+   "id": "7ac8b7e71b72",
+   "headliner": "Minnesota Orchestra: Mozart, Haydn and Shostakovich",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "5783e4e086d4",
@@ -3007,7 +3032,7 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "reggae/ska",
    "doors_time": "18:00",
    "price": "$20 adv / $25 door",
    "is_free": false,
@@ -3026,7 +3051,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub",
@@ -3083,6 +3108,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "21:00",
+   "hidden_category": "dj_night",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-djay-mando/"
@@ -3174,8 +3200,22 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/duo-pleyel-richard-egarr-and-alexandra-nepomnyashchaya-piano/"
+  },
+  {
+   "id": "3c9c14368b3e",
+   "headliner": "Nick 'The Feelin'",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/nick-the-feelin-4"
   },
   {
    "id": "da99ec8a2a7e",
@@ -3191,20 +3231,6 @@
    "spotify": "https://open.spotify.com/artist/5OUCWbHRd9HwFBUF7dfl2g"
   },
   {
-   "id": "01c1fb228c6b",
-   "headliner": "Dr. Sketchy’s Anti-Art School",
-   "openers": [],
-   "date": "2027-01-10",
-   "start_time": "14:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
-   "source": "https://331club.com/"
-  },
-  {
    "id": "91ddf863f235",
    "headliner": "The Inland Seas",
    "openers": [],
@@ -3218,7 +3244,19 @@
    "spotify": "https://open.spotify.com/artist/7DYvoC8iHrJXLIp6wyqHa5"
   },
   {
-   "id": "84f86efea754",
+   "id": "890415eaec52",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-2/"
+  },
+  {
+   "id": "44b74ef1abc3",
    "headliner": "Charanga Tropical Sunday Salsa Matinee",
    "openers": [],
    "date": "2027-01-10",
@@ -3226,10 +3264,8 @@
    "venue": "Icehouse",
    "venue_slug": "icehouse",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "16:00",
-   "hidden_category": "residency",
-   "recurrence": "monthly on Sunday",
    "price": "$15",
    "is_free": false,
    "age": "21+",
@@ -3337,7 +3373,7 @@
    "source": "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-2"
   },
   {
-   "id": "30b9a17809e1",
+   "id": "fe24ce764405",
    "headliner": "Emmy Woods and friends",
    "openers": [],
    "date": "2027-01-10",
@@ -3346,8 +3382,6 @@
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every second Sunday",
    "source": "https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb"
   },
   {
@@ -3361,7 +3395,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub",
@@ -3499,6 +3533,24 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
+   "id": "6040e0e2e939",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "New Old-Time Duo"
+   ],
+   "date": "2027-01-11",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656988/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk2/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
+  },
+  {
    "id": "a1e890fa3976",
    "headliner": "L.A.’s Monday Nights",
    "openers": [],
@@ -3543,7 +3595,7 @@
    "spotify": "https://open.spotify.com/artist/4CGv4RIJTUH4VZcj1oUKR1"
   },
   {
-   "id": "d1824b33a346",
+   "id": "4f2bff5a69ed",
    "headliner": "DL4",
    "openers": [],
    "date": "2027-01-12",
@@ -3552,8 +3604,6 @@
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every other Tuesday",
    "source": "https://whitesquirrelbar.com/event/dl4-2/",
    "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
   },
@@ -3580,7 +3630,7 @@
    "venue": "Celtic Junction",
    "venue_slug": "celtic-junction",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "hidden_category": "residency",
    "recurrence": "every second Tuesday",
    "price": "Free",
@@ -3603,6 +3653,26 @@
    "spotify": "https://open.spotify.com/artist/0zqygsU5SAxzfK5hop7As6"
   },
   {
+   "id": "14ef12c37be1",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-12?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270112",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-2/"
+  },
+  {
    "id": "91bbe75a3464",
    "headliner": "MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters",
    "openers": [],
@@ -3615,6 +3685,22 @@
    "price": "FREE Concert",
    "is_free": true,
    "source": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
+  },
+  {
+   "id": "3130101ce5ec",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Amanda Standalone",
+    "Roshambo"
+   ],
+   "date": "2027-01-12",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
    "id": "f26baacd8812",
@@ -3692,6 +3778,18 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
+   "id": "425a4bd14e7a",
+   "headliner": "Tom Dahill and Ginny Johnson",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "19:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-13"
+  },
+  {
    "id": "e5122f96aa9f",
    "headliner": "Tailgate",
    "openers": [],
@@ -3752,6 +3850,19 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr"
+  },
+  {
+   "id": "2659ea0f2d47",
+   "headliner": "Jake La Botz",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "17:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://thedublinerpub.com/show/jake-la-botz/?lre_date=2027-01-14",
+   "spotify": "https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX"
   },
   {
    "id": "11e8cf134396",
@@ -3973,6 +4084,21 @@
    "spotify": "https://open.spotify.com/artist/0BFq7UBq3Nqz3AlBTpRhCE"
   },
   {
+   "id": "7750628c57ee",
+   "headliner": "Amadeus Live",
+   "openers": [
+    "the Minnesota Orchestra"
+   ],
+   "date": "2027-01-15",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "end_date": "2027-01-17",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/movies-music/amadeus-live"
+  },
+  {
    "id": "8a96769fcdbd",
    "headliner": "10:00pm",
    "openers": [],
@@ -4081,9 +4207,23 @@
    "venue": "Granada Theater",
    "venue_slug": "granada-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "tickets": "https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595",
    "source": "https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595"
+  },
+  {
+   "id": "8fa2e7ffb2f3",
+   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFt",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFt",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "9f49a7afe166",
@@ -4189,7 +4329,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "$15",
    "is_free": false,
    "source": "https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027"
@@ -4384,6 +4524,20 @@
    "source": "https://whitesquirrelbar.com/event/wvlves-w-astronomy-town-shadow-hex/"
   },
   {
+   "id": "71fe5e867132",
+   "headliner": "The Red Apple Trio",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/red-apple-trio"
+  },
+  {
    "id": "17adedfa12d8",
    "headliner": "Sammie Jean Cohen",
    "openers": [
@@ -4439,6 +4593,20 @@
    "source": "https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/1/"
   },
   {
+   "id": "edb6d170acd3",
+   "headliner": "The Dang Ol' Tri'ole",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/dang-ol-triole-5"
+  },
+  {
    "id": "112ee2643484",
    "headliner": "Trellis",
    "openers": [
@@ -4451,6 +4619,20 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://whitesquirrelbar.com/event/trellis/"
+  },
+  {
+   "id": "2dabbc624e74",
+   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "2a74d42dd503",
@@ -4653,7 +4835,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$15.40",
    "is_free": false,
    "source": "https://www.jambase.com/show/antje-duvekot-the-cedar-20270116",
@@ -4689,7 +4871,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub",
@@ -4851,6 +5033,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "22:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877",
    "source": "https://www.greenroommn.com/events#/events/208329"
@@ -4887,6 +5070,21 @@
    "source": "https://www.berlinmpls.com/calendar/radio-pocho-jan-2027"
   },
   {
+   "id": "c0eb8347161d",
+   "headliner": "Mary Cutrufello",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/mary-cutrufello-3",
+   "spotify": "https://open.spotify.com/artist/6GKZGVZ77o8sx6E1oeFv3a"
+  },
+  {
    "id": "ca90bdb5ca22",
    "headliner": "Dive Bar Orchestra",
    "openers": [
@@ -4903,6 +5101,20 @@
    "source": "https://whitesquirrelbar.com/event/dive-bar-orchestra/"
   },
   {
+   "id": "7ef8282cc669",
+   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "14:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFY",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFY",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "ad4f636537f9",
    "headliner": "Robert Wilkinson",
    "openers": [],
@@ -4916,19 +5128,16 @@
    "spotify": "https://open.spotify.com/artist/3EsE6uFEqJlhl8X3Zh7T1o"
   },
   {
-   "id": "cf3d3528d401",
-   "headliner": "Jeff Allen // Love & Laughter",
+   "id": "4cf39cd662ca",
+   "headliner": "Zachary Scot Johnson Residency",
    "openers": [],
    "date": "2027-01-17",
-   "start_time": "17:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
    "genre": "unknown",
-   "price": "$69.08 Advance",
-   "is_free": false,
-   "source": "https://theparkwaytheater.com/all-events/jeff-allen-2026",
-   "spotify": "https://open.spotify.com/artist/3NPE1pYJCowNSYfVgECNrt"
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-3/"
   },
   {
    "id": "e34edef17908",
@@ -5043,7 +5252,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub",
@@ -5241,6 +5450,24 @@
    "spotify": "https://open.spotify.com/artist/5lqyPWmAivV75tII5Vxpet"
   },
   {
+   "id": "03578060e40e",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Andrew Sa"
+   ],
+   "date": "2027-01-18",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656990/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk3/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
+  },
+  {
    "id": "f4a6b550a0da",
    "headliner": "L.A.’s Monday Nights",
    "openers": [],
@@ -5378,6 +5605,26 @@
    "spotify": "https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5"
   },
   {
+   "id": "94b9e94f5ed5",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-19",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270119",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/"
+  },
+  {
    "id": "290d21218515",
    "headliner": "Basement Heros",
    "openers": [],
@@ -5389,6 +5636,22 @@
    "genre": "unknown",
    "end_date": "2027-01-20",
    "source": "https://whitesquirrelbar.com/event/basement-heros/"
+  },
+  {
+   "id": "1dc99a4a752e",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Spaceheaters",
+    "Jay McKinney’s Wild West Road Show"
+   ],
+   "date": "2027-01-19",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
    "id": "4ed39e19d74f",
@@ -5686,7 +5949,7 @@
    "venue": "Berlin",
    "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "price": "NO COVER",
    "is_free": true,
    "source": "https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027"
@@ -5712,7 +5975,7 @@
    "venue": "7th St Entry",
    "venue_slug": "7th-st-entry",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue",
@@ -5749,7 +6012,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub",
@@ -5787,6 +6050,19 @@
    "source": "https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5"
   },
   {
+   "id": "9ea05df9efcc",
+   "headliner": "Tchaikovsky Violin Concerto",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-01-23",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/tchaikovsky-violin-concerto"
+  },
+  {
    "id": "29dc8b8197bb",
    "headliner": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs, Farewell",
    "openers": [],
@@ -5812,18 +6088,6 @@
    "city": "St. Paul",
    "genre": "jazz/blues",
    "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/1/"
-  },
-  {
-   "id": "4d13c1ca8efc",
-   "headliner": "MCCA State Cheerleading Competition",
-   "openers": [],
-   "date": "2027-01-22",
-   "start_time": "18:00",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/mcca-state-cheerleading-competition-4"
   },
   {
    "id": "e0152bfe94db",
@@ -5975,6 +6239,22 @@
    "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/2/"
   },
   {
+   "id": "10b75769176f",
+   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "openers": [
+    "Sergey Khachatryan"
+   ],
+   "date": "2027-01-22",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "f57aeb91b23f",
    "headliner": "@",
    "openers": [
@@ -6003,7 +6283,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "source": "https://www.jambase.com/show/alela-diane-the-cedar-20270122",
    "spotify": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
   },
@@ -6087,6 +6367,7 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "21:00",
+   "hidden_category": "dj_night",
    "age": "21+",
    "tickets": "https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1",
    "source": "https://www.greenroommn.com/events#/events/203557"
@@ -6160,8 +6441,22 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/andrew-brady-bassoon/"
+  },
+  {
+   "id": "05f25a9e4758",
+   "headliner": "Jeff Ray & The Stakes",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/jeff-ray-the-stakes-4"
   },
   {
    "id": "43f0347e4264",
@@ -6225,6 +6520,20 @@
    "spotify": "https://open.spotify.com/artist/0wl81iJhXtnk9PCWuEjlnF"
   },
   {
+   "id": "2e9aa06da63f",
+   "headliner": "Bobby J's West Bank Social Club",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/bobby-j-west-bank-social-club"
+  },
+  {
    "id": "0011b11d8347",
    "headliner": "Jesse Irwin",
    "openers": [
@@ -6265,11 +6574,27 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:30",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-best-new-bands-of-2026/"
+  },
+  {
+   "id": "021054ae9ae9",
+   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "openers": [
+    "Sergey Khachatryan"
+   ],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "8ba5d656f9d4",
@@ -6542,7 +6867,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "tickets": "https://www.etix.com/ticket/p/91295465/on-a-winters-night-featuring-cliff-eberhardtjohn-gorkalucy-kaplanskypatty-larkin-minneapolis-the-cedar",
    "source": "https://www.thecedar.org/events/on-a-winters-night"
@@ -6636,6 +6961,33 @@
    "source": "https://www.berlinmpls.com/calendar/kaya-jan-2027"
   },
   {
+   "id": "f1a2669189a8",
+   "headliner": "Chamber Music in the Hall: Beethoven, Britten and More",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/chamber/beethoven-britten-and-more"
+  },
+  {
+   "id": "f00dc3312a91",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "10:00",
+   "venue": "Hell's Kitchen",
+   "venue_slug": "hell-s-kitchen",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://hellskitcheninc.com/new-events/roe-family-singers-4",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
    "id": "2258d2dba48b",
    "headliner": "Peter Meyer",
    "openers": [],
@@ -6670,6 +7022,18 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://thedublinerpub.com/show/the-ladies-music-club/?lre_date=2027-01-24"
+  },
+  {
+   "id": "ef7f64df4fe0",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-4/"
   },
   {
    "id": "0f7db01a6768",
@@ -6796,7 +7160,7 @@
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
    "tickets": "https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub",
@@ -6816,7 +7180,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-1",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
@@ -6926,6 +7290,24 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
+   "id": "2118a20dba91",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Tommy Goodroad"
+   ],
+   "date": "2027-01-25",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656992/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk4/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
+  },
+  {
    "id": "c7569696969a",
    "headliner": "Colin Hay",
    "openers": [
@@ -6938,7 +7320,7 @@
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "source": "https://www.thecedar.org/events/colin-hay-night-2",
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
@@ -7022,6 +7404,19 @@
    "source": "https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg=="
   },
   {
+   "id": "222cc6529b7e",
+   "headliner": "DL4",
+   "openers": [],
+   "date": "2027-01-26",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/dl4-5/",
+   "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
+  },
+  {
    "id": "93092d280a08",
    "headliner": "Goldings - Bernstein - Stewart",
    "openers": [
@@ -7040,6 +7435,26 @@
    "source": "https://www.dakotacooks.com/series/goldings-bernstein-stewart-organ-trio/2027-01-26/"
   },
   {
+   "id": "cfc17d51faba",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-26",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/"
+  },
+  {
    "id": "bba53c81fb56",
    "headliner": "All The Above",
    "openers": [
@@ -7054,6 +7469,22 @@
    "genre": "unknown",
    "end_date": "2027-01-27",
    "source": "https://whitesquirrelbar.com/event/all-the-above/"
+  },
+  {
+   "id": "334aab32e666",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Twin Citizen",
+    "Smokin’ Joe"
+   ],
+   "date": "2027-01-26",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
    "id": "724f24b94648",
@@ -7193,21 +7624,10 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "20:30",
+   "hidden_category": "dj_night",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1727315/the-trl-party-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-the-trl-party/"
-  },
-  {
-   "id": "55f7f02e63d1",
-   "headliner": "Saintly City Cat Club Annual Championship Cat Show",
-   "openers": [],
-   "date": "2027-01-30",
-   "start_time": "09:00",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/saintly-city-cat-club-annual-championship-cat-show-7"
   },
   {
    "id": "a6d0c825d19a",
@@ -7267,7 +7687,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "world/other",
    "doors_time": "18:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1722464/zauk-tickets?skin=fitzgeraldtheater",
@@ -7357,20 +7777,6 @@
    "source": "https://www.livenation.com/event/vv17bZ_fGkTypwEU/the-taylor-party-the-ts-dance-party-18"
   },
   {
-   "id": "11c5d8bb3b05",
-   "headliner": "Jason Carter",
-   "openers": [],
-   "date": "2027-01-31",
-   "start_time": "19:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://theparkwaytheater.com/all-events/carter-cleveland",
-   "source": "https://www.jambase.com/show/jason-carter-the-parkway-theater-20270131",
-   "spotify": "https://open.spotify.com/artist/3qg6YysLbvZgzhzKcTAf4r"
-  },
-  {
    "id": "6e7dedf1ed54",
    "headliner": "Carter",
    "openers": [
@@ -7398,25 +7804,12 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1705103/babytron-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-babytron/",
    "spotify": "https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk"
-  },
-  {
-   "id": "7c78724da069",
-   "headliner": "Live Nation Lawn Pass",
-   "openers": [],
-   "date": "2027-02-01",
-   "start_time": null,
-   "venue": "Mystic Lake Amphitheater",
-   "venue_slug": "mystic-lake-amphitheater",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "tickets": "https://www.ticketmaster.com/2027-live-nation-lawn-pass-mystic-shakopee-minnesota-02-01-2027/event/21006582B7FF113C",
-   "source": "https://www.livenation.com/event/1A-ZkpeGkeMTs7H/2027-live-nation-lawn-pass-mystic-lake-ampitheater"
   },
   {
    "id": "8cc5197677c2",
@@ -7505,7 +7898,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/T089d80fd64b",
@@ -7703,7 +8096,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue",
@@ -7783,31 +8176,31 @@
    "source": "https://mysticlake.com/shows-and-events/ladies-weekend/"
   },
   {
-   "id": "2d1db24f23e5",
-   "headliner": "Tim Dillon",
+   "id": "7c3b2daeab45",
+   "headliner": "Søndergård, Hadelich and Prokofiev",
    "openers": [],
    "date": "2027-02-11",
-   "start_time": "19:00",
-   "venue": "Pantages Theatre",
-   "venue_slug": "pantages-theatre",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43585085-tim-dillon-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/5mvish08TNXLQ6VO4zpDXd"
+   "genre": "classical",
+   "end_date": "2027-02-13",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/sondergard-hadelich-and-prokofiev"
   },
   {
-   "id": "27501399eb1e",
-   "headliner": "Giggly Squad",
+   "id": "048c1539659c",
+   "headliner": "Minnesota Orchestra: Søndergård, Hadelich and Prokofiev",
    "openers": [],
    "date": "2027-02-11",
-   "start_time": "20:00",
-   "venue": "Mystic Lake Showroom",
-   "venue_slug": "mystic-lake-showroom",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "end_date": "2027-02-12",
-   "source": "https://mysticlake.com/shows-and-events/giggly-squad/",
-   "spotify": "https://open.spotify.com/artist/1CcxOM8anDUb1Tk9fzpjm4"
+   "start_time": "11:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-_",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-_",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "1748fa158e2b",
@@ -7833,7 +8226,7 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/radu-ratoi/"
   },
   {
@@ -7888,6 +8281,20 @@
    "source": "https://mythlive.com/event/arch-allies-pop-rocks/myth-live/st-paul-minnesota/"
   },
   {
+   "id": "6aac2e5c5042",
+   "headliner": "Minnesota Orchestra: Søndergård, Hadelich and Prokofiev",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-P",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-P",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "e2942984fb69",
    "headliner": "Sweetheart of the Rodeo",
    "openers": [
@@ -7898,7 +8305,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue",
@@ -7930,7 +8337,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1605466/marian-hill-tickets?skin=fineline",
@@ -7971,6 +8378,20 @@
    "spotify": "https://open.spotify.com/artist/7EGwUS3c5dXduO4sMyLWC5"
   },
   {
+   "id": "c324e60cf6b8",
+   "headliner": "Minnesota Orchestra: Søndergård, Hadelich and Prokofiev",
+   "openers": [],
+   "date": "2027-02-13",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-S",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZp-S",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "083c41ed8072",
    "headliner": "Valley",
    "openers": [
@@ -7997,7 +8418,7 @@
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "tickets": "https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY",
    "source": "https://mysticlake.com/shows-and-events/trombone-shorty/"
   },
@@ -8044,7 +8465,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "21:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue",
@@ -8059,7 +8480,7 @@
    "venue": "Bethlehem Lutheran Church Twin Cities (Bethlehem Music Series)",
    "venue_slug": "bethlehem-lutheran-church-twin-cities-bethlehem-music-series",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://www.bethlehemmusicseries.org/upcoming-events/",
    "spotify": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
   },
@@ -8175,7 +8596,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1607399/pete-yorn-solo-acoustic-tickets?skin=fineline",
@@ -8195,6 +8616,18 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://ordway.org/events/franks-sandbox-mei-ann-chen/"
+  },
+  {
+   "id": "9a4c80703cb6",
+   "headliner": "Lunar New Year Concert",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/holiday/lunar-new-year-concert"
   },
   {
    "id": "f66c6dd2f855",
@@ -8236,22 +8669,6 @@
    "spotify": "https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT"
   },
   {
-   "id": "8884164fa9d0",
-   "headliner": "Whitney Cummings",
-   "openers": [],
-   "date": "2027-02-19",
-   "start_time": "19:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1704262/whitney-cummings-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-02-whitney-cummings/",
-   "spotify": "https://open.spotify.com/artist/5nrXNyP5XC1DIgN1CPycmy"
-  },
-  {
    "id": "b81b5a23e286",
    "headliner": "Buffalo Traffic Jam",
    "openers": [
@@ -8268,18 +8685,6 @@
    "tickets": "https://www.axs.com/events/1659853/buffalo-traffic-jam-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-02-buffalo-traffic-jam/",
    "spotify": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
-  },
-  {
-   "id": "b9b0ce0fde18",
-   "headliner": "Legally Blonde",
-   "openers": [],
-   "date": "2027-02-19",
-   "start_time": "19:30",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ordway.org/events/legally-blonde/"
   },
   {
    "id": "d9824a464cfa",
@@ -8313,17 +8718,18 @@
    "source": "https://theparkwaytheater.com/all-events/dark-horse-revue-27"
   },
   {
-   "id": "8dee805ded0d",
-   "headliner": "The Price Is Right Live!",
+   "id": "d767db4311d6",
+   "headliner": "Minnesota Orchestra: Lunar New Year Concert",
    "openers": [],
    "date": "2027-02-19",
    "start_time": "20:00",
-   "venue": "Mystic Lake Showroom",
-   "venue_slug": "mystic-lake-showroom",
-   "city": "Prior Lake",
-   "genre": "unknown",
-   "end_date": "2027-02-21",
-   "source": "https://mysticlake.com/shows-and-events/the-price-is-right-live/"
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9j0",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ9j0",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "000ebb7c8cca",
@@ -8423,34 +8829,6 @@
    "spotify": "https://open.spotify.com/artist/7ndzHjxbErIwvwnEUewMWe"
   },
   {
-   "id": "76ce080108d1",
-   "headliner": "Leslie Jones",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "19:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1688933/leslie-jones-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-02-leslie-jones/",
-   "spotify": "https://open.spotify.com/artist/1HI4icFXjRwDcQnUpnLVPJ"
-  },
-  {
-   "id": "d84f818efc11",
-   "headliner": "Letterkenny Live",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "19:30",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/letterkenny-live"
-  },
-  {
    "id": "d746668fbc4e",
    "headliner": "Bo Staloch",
    "openers": [
@@ -8467,22 +8845,6 @@
    "tickets": "https://www.axs.com/events/1615889/bo-staloch-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-02-bo-staloch/",
    "spotify": "https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh"
-  },
-  {
-   "id": "e0ff273de060",
-   "headliner": "Dustin Nickerson",
-   "openers": [],
-   "date": "2027-02-20",
-   "start_time": "20:00",
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$25 Advance / $30 At The Door",
-   "is_free": false,
-   "tickets": "https://link.dice.fm/hfc9c23bca5a",
-   "source": "https://theparkwaytheater.com/all-events/dustin-nickerson-27",
-   "spotify": "https://open.spotify.com/artist/0bwuYu2QmNu8icwD5a3HgH"
   },
   {
    "id": "a277da71b696",
@@ -8518,6 +8880,20 @@
    "tickets": "https://www.ticketmaster.com/liquid-stranger-presents-electric-helix-18-minneapolis-minnesota-02-20-2027/event/0600655EC83FD44B",
    "source": "https://www.ticketmaster.com/liquid-stranger-presents-electric-helix-18-minneapolis-minnesota-02-20-2027/event/0600655EC83FD44B",
    "spotify": "https://open.spotify.com/artist/4YJsSCuag8W1TFTgSeEc2k"
+  },
+  {
+   "id": "2e2424dad103",
+   "headliner": "Minnesota Orchestra",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "14:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70SqM",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70SqM",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "c29fd0663a70",
@@ -8573,7 +8949,7 @@
    "venue": "Skyway Theatre",
    "venue_slug": "skyway-theatre",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "source": "https://www.songkick.com/concerts/43539476-robert-cray-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj"
   },
@@ -8591,7 +8967,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/z078efaa7ad6",
@@ -8646,7 +9022,7 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/trio-afiori-anthony-mcgill-clarinet-fleur-barron-mezzo-soprano-and-gloria-chien-piano/"
   },
   {
@@ -8751,6 +9127,35 @@
    "source": "https://www.ticketmaster.com/mania-the-abba-tribute-burnsville-minnesota-02-24-2027/event/0600652EBB48A037"
   },
   {
+   "id": "a23a48551bdd",
+   "headliner": "Ravel Piano Concerto in G",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-02-26",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/ravel-piano-concerto-in-g"
+  },
+  {
+   "id": "d668f0ce1331",
+   "headliner": "Minnesota Orchestra: Ravel Piano Concerto in G",
+   "openers": [
+    "Alice Sara Ott"
+   ],
+   "date": "2027-02-25",
+   "start_time": "11:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94b",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94b",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "0668685de160",
    "headliner": "Tate Butts",
    "openers": [],
@@ -8811,7 +9216,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "end_date": "2027-02-26",
    "source": "https://www.songkick.com/festivals/35296-blues/id/43462494-blues-festival-2027?utm_medium=organic&utm_source=microformat"
   },
@@ -8824,39 +9229,12 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "doors_time": "19:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1590993/the-high-kings-tickets?skin=fitzgeraldtheater",
    "source": "https://first-avenue.com/event/2027-02-the-high-kings/",
    "spotify": "https://open.spotify.com/artist/6wXjctGBzxkT0ghwfQ8FC0"
-  },
-  {
-   "id": "e8efd34faeba",
-   "headliner": "MSHSL Girls Gymnastics State Meet",
-   "openers": [],
-   "date": "2027-02-26",
-   "start_time": "11:00",
-   "venue": "Roy Wilkins Auditorium",
-   "venue_slug": "roy-wilkins-auditorium",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://www.rivercentre.org/events/detail/mshsl-girls-gymnastics-state-meet-4"
-  },
-  {
-   "id": "b0201fb1d84b",
-   "headliner": "Kami Kahoe",
-   "openers": [],
-   "date": "2027-02-26",
-   "start_time": "18:30",
-   "venue": "Amsterdam Bar & Hall",
-   "venue_slug": "amsterdam-bar-hall",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "17:30",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1736920/kami-kehoe-tickets?skin=firstavenue",
-   "source": "https://events.amsterdambarandhall.com/event/kami-kahoe/amsterdam-bar-hall/saint-paul-minnesota/"
   },
   {
    "id": "e7fec6877922",
@@ -8871,7 +9249,7 @@
    "doors_time": "17:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1736920/kami-kehoe-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2027-02-kami-kehoe/",
+   "source": "https://events.amsterdambarandhall.com/event/kami-kahoe/amsterdam-bar-hall/saint-paul-minnesota/",
    "spotify": "https://open.spotify.com/artist/2inxPY2UyH8riOrUuLklVR"
   },
   {
@@ -8899,12 +9277,28 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1746030/hippo-campus-tickets?skin=palacetheatre",
    "source": "https://first-avenue.com/event/2027-02-hippo-campus-fri/",
    "spotify": "https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A"
+  },
+  {
+   "id": "2b9cd330102c",
+   "headliner": "Minnesota Orchestra: Ravel Piano Concerto in G",
+   "openers": [
+    "Alice Sara Ott"
+   ],
+   "date": "2027-02-26",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94_",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94_",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "b8ec2ee878a5",
@@ -8915,7 +9309,7 @@
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "tickets": "https://www.ticketmaster.com/event/06006556C20BC772?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TOWEROFPOWERWAR",
    "source": "https://mysticlake.com/shows-and-events/tower-of-power-and-war/",
    "spotify": "https://open.spotify.com/artist/0JCxGVxsISZzJHJPUOtceB"
@@ -8944,7 +9338,7 @@
    "venue": "Myth Live",
    "venue_slug": "myth-live",
    "city": "Maplewood",
-   "genre": "unknown",
+   "genre": "Latin",
    "doors_time": "20:00",
    "tickets": "https://ticketon.com/events/jorge-medina-maplewood-mn-2027-02-26-q44odtvqkuqa?code=lnyeim&tk_tl=s7ydemo",
    "source": "https://mythlive.com/event/jorge-medina/myth-live/st-paul-minnesota/",
@@ -8977,7 +9371,7 @@
    "venue": "Skyway Theatre",
    "venue_slug": "skyway-theatre",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "electronic",
    "source": "https://www.songkick.com/concerts/43519665-kayzo-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/72iCiKwu6nu6Qq9emIwzYv"
   },
@@ -8998,15 +9392,17 @@
   {
    "id": "5e4ad0f038ac",
    "headliner": "Samara Joy",
-   "openers": [],
+   "openers": [
+    "the Minnesota Orchestra"
+   ],
    "date": "2027-02-27",
    "start_time": "19:00",
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "jazz/blues",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/live/samara-joy",
    "spotify": "https://open.spotify.com/artist/5LkbTSqXfMBjFSGi9LOGjq"
   },
   {
@@ -9051,7 +9447,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1746792/hippo-campus-tickets?skin=palacetheatre",
@@ -9235,8 +9631,8 @@
    "spotify": "https://open.spotify.com/artist/5ksdQg8MDbNkSmEObpusya"
   },
   {
-   "id": "83419e5d9a84",
-   "headliner": "LEGACY - A Pink Floyd Tribute Show",
+   "id": "32ef75ff66c1",
+   "headliner": "Legacy: A Pink Floyd Show",
    "openers": [],
    "date": "2027-03-03",
    "start_time": "19:30",
@@ -9248,18 +9644,6 @@
    "source": "https://www.ticketmaster.com/roger-waters-presents-legacy-a-pink-minneapolis-minnesota-03-03-2027/event/06006538F8193898"
   },
   {
-   "id": "32ef75ff66c1",
-   "headliner": "Legacy: A Pink Floyd Show",
-   "openers": [],
-   "date": "2027-03-03",
-   "start_time": "19:30",
-   "venue": "Orpheum Theatre",
-   "venue_slug": "orpheum-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43441728-legacy-a-pink-floyd-show-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
-  },
-  {
    "id": "ed044890d9e8",
    "headliner": "Josh Rouse",
    "openers": [],
@@ -9268,7 +9652,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$25 Advance / $30 At The Door",
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/60300811/josh-rouse-band-museums-and-women-tour-minneapolis-the-parkway-theater-minneapolismn",
@@ -9330,19 +9714,6 @@
    "spotify": "https://open.spotify.com/artist/1u5SWpU4mZSziEz2hdPSWQ"
   },
   {
-   "id": "d8fe499fd112",
-   "headliner": "Usama Siddiquee",
-   "openers": [],
-   "date": "2027-03-05",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee",
-   "source": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee"
-  },
-  {
    "id": "84291f4879ba",
    "headliner": "Terrapin Flyer",
    "openers": [],
@@ -9367,7 +9738,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "18:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1665547/ashe-tickets?skin=palacetheatre",
@@ -9403,7 +9774,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "pop",
    "doors_time": "18:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1728473/lennon-stella-tickets?skin=fineline",
@@ -9413,15 +9784,18 @@
   {
    "id": "38834cb13690",
    "headliner": "Guster",
-   "openers": [],
+   "openers": [
+    "the Minnesota Orchestra"
+   ],
    "date": "2027-03-05",
    "start_time": "20:00",
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
    "genre": "rock/indie",
+   "end_date": "2027-03-06",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70-7N",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70-7N",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/live/guster-with-the-minnesota-orchestra",
    "spotify": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc"
   },
   {
@@ -9478,18 +9852,6 @@
    "spotify": "https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id"
   },
   {
-   "id": "d45dfebb2364",
-   "headliner": "Jeff Arcuri",
-   "openers": [],
-   "date": "2027-03-06",
-   "start_time": "19:00",
-   "venue": "State Theatre",
-   "venue_slug": "state-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43293269-jeff-arcuri-at-state-theatre?utm_medium=organic&utm_source=microformat"
-  },
-  {
    "id": "22c607788e17",
    "headliner": "Mod Sun",
    "openers": [
@@ -9530,7 +9892,7 @@
   },
   {
    "id": "879c3a1ae01c",
-   "headliner": "Guster",
+   "headliner": "Minnesota Orchestra: Guster with the Minnesota Orchestra",
    "openers": [],
    "date": "2027-03-06",
    "start_time": "20:00",
@@ -9568,7 +9930,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "17:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1683722/clutch-tickets?skin=palacetheatre",
@@ -9622,7 +9984,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:30",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue",
@@ -9729,7 +10091,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/o1f41f97d956",
@@ -9745,7 +10107,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "doors_time": "19:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1719080/the-irish-tenors-tickets?skin=fitzgeraldtheater",
@@ -9779,7 +10141,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$20 Advance / $25 At The Door",
    "is_free": false,
    "tickets": "https://link.dice.fm/be414d221e8b",
@@ -9849,7 +10211,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "reggae/ska",
    "doors_time": "18:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1716965/tropidelic-tickets?skin=fineline",
@@ -9886,8 +10248,21 @@
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "classical",
    "source": "https://ordway.org/events/linz-symphony-tabea-zimmermann/"
+  },
+  {
+   "id": "99fda6f5e79b",
+   "headliner": "Rachmaninoff's The Bells",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-03-13",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/rachmaninoff-and-tchaikovsky"
   },
   {
    "id": "d433901f3296",
@@ -9903,19 +10278,6 @@
    "is_free": false,
    "tickets": "https://link.dice.fm/O478009fa90e",
    "source": "https://theparkwaytheater.com/all-events/tony-dabas"
-  },
-  {
-   "id": "ba3856013036",
-   "headliner": "Chris Fleming",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "19:00",
-   "venue": "Pantages Theatre",
-   "venue_slug": "pantages-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43407625-chris-fleming-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/0Tv92hB86uTWkIjKKKWi2W"
   },
   {
    "id": "40eb357cda34",
@@ -9985,7 +10347,7 @@
    "venue": "Palace Theatre",
    "venue_slug": "palace-theatre",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "18:30",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1669641/greensky-bluegrass-tickets?skin=palacetheatre",
@@ -10009,6 +10371,24 @@
    "spotify": "https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0"
   },
   {
+   "id": "97a08670a7a0",
+   "headliner": "Minnesota Orchestra: Rachmaninoff's The Bells",
+   "openers": [
+    "Susie Park",
+    "Felicia Moore",
+    "John Matthew Myers"
+   ],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94s",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94s",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+  },
+  {
    "id": "164086f5aeda",
    "headliner": "The Strike",
    "openers": [],
@@ -10017,7 +10397,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue",
@@ -10040,21 +10420,6 @@
    "source": "https://first-avenue.com/event/2027-03-the-brothers-allmanac-and-steeling-dan/"
   },
   {
-   "id": "a30aa32fd44c",
-   "headliner": "Jay Jurden",
-   "openers": [],
-   "date": "2027-03-12",
-   "start_time": "18:30",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "status": "postponed",
-   "tickets": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "source": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
-   "spotify": "https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f"
-  },
-  {
    "id": "33f7b15d4ee4",
    "headliner": "Dashboard Confessional",
    "openers": [],
@@ -10069,6 +10434,24 @@
    "tickets": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
    "source": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
    "spotify": "https://open.spotify.com/artist/4ERtgeBbWRkFzIz6LaFCeY"
+  },
+  {
+   "id": "246c725a4106",
+   "headliner": "Minnesota Orchestra: Rachmaninoff's The Bells",
+   "openers": [
+    "Susie Park",
+    "Felicia Moore",
+    "John Matthew Myers"
+   ],
+   "date": "2027-03-13",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94S",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94S",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "1abd94d1ad2d",
@@ -10095,28 +10478,12 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1663115/caroline-rose-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-03-caroline-rose/",
    "spotify": "https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw"
-  },
-  {
-   "id": "2b30823e4e65",
-   "headliner": "The Man In Black: A Tribute To Johnny Cash",
-   "openers": [],
-   "date": "2027-03-13",
-   "start_time": "20:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "19:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1607997/the-man-in-black-a-tribute-to-johnny-cash-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2027-03-the-man-in-black-johnny-cash-tribute/",
-   "spotify": "https://open.spotify.com/artist/3QGgZsoDp1k9AsZx6oo7Ap"
   },
   {
    "id": "b869aed5ae73",
@@ -10128,8 +10495,10 @@
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
    "genre": "country/folk/Americana",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd"
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1607997/the-man-in-black-a-tribute-to-johnny-cash-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-man-in-black-johnny-cash-tribute/"
   },
   {
    "id": "0caf74a0550d",
@@ -10149,19 +10518,6 @@
    "tickets": "https://www.livenation.com/event/vv1AkZkfwGkdJgiUu/alleycvt-supersonic-armory",
    "source": "https://www.livenation.com/event/vv1AkZkfwGkdJgiUu/alleycvt-supersonic-armory",
    "spotify": "https://open.spotify.com/artist/4JxRK2gxmri7L7OWaxnVD1"
-  },
-  {
-   "id": "4c3a46bf0f61",
-   "headliner": "Nate Jackson",
-   "openers": [],
-   "date": "2027-03-14",
-   "start_time": "19:00",
-   "venue": "State Theatre",
-   "venue_slug": "state-theatre",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43523280-nate-jackson-at-state-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/3jW6htLMwsZugpMze9B9Kp"
   },
   {
    "id": "d2a0b584cab7",
@@ -10228,7 +10584,7 @@
    "venue": "First Avenue",
    "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue",
@@ -10346,12 +10702,41 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "hip-hop/R&B",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1646482/danielle-ponder-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-03-danielle-ponder/",
    "spotify": "https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ"
+  },
+  {
+   "id": "340c80b6e71d",
+   "headliner": "Søndergård and Trifonov",
+   "openers": [],
+   "date": "2027-03-18",
+   "start_time": null,
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "end_date": "2027-03-20",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/classical/sondergard-and-trifonov"
+  },
+  {
+   "id": "cf86ee8e41e2",
+   "headliner": "Minnesota Orchestra: Søndergård and Trifonov",
+   "openers": [
+    "Daniil Trifonov"
+   ],
+   "date": "2027-03-18",
+   "start_time": "11:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94V",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94V",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "fad7ae31a296",
@@ -10364,7 +10749,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "metal/punk",
    "source": "https://www.songkick.com/concerts/43570235-tyr-at-fine-line?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa"
   },
@@ -10377,7 +10762,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "electronic",
    "source": "https://www.songkick.com/concerts/43573457-midnight-tyrannosaurus-at-fine-line?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/6Z8O8PugLuKyLFVkZLQDRZ"
   },
@@ -10393,7 +10778,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "metal/punk",
    "doors_time": "18:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1737271/tyr-and-dynazty-tickets?skin=fineline",
@@ -10415,17 +10800,20 @@
    "source": "https://theparkwaytheater.com/all-events/matty-chymbor"
   },
   {
-   "id": "8f90fffd1709",
-   "headliner": "Jeff Dunham",
-   "openers": [],
+   "id": "f49a9b0f6a03",
+   "headliner": "Minnesota Orchestra: Søndergård and Trifonov",
+   "openers": [
+    "Daniil Trifonov"
+   ],
    "date": "2027-03-19",
-   "start_time": "19:00",
-   "venue": "Orpheum Theatre",
-   "venue_slug": "orpheum-theatre",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.songkick.com/concerts/43441349-jeff-dunham-at-orpheum-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6LQTcsnz73GAgqVfdSx09o"
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94g",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94g",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "2e59e231bab6",
@@ -10438,7 +10826,7 @@
    "venue": "Fine Line",
    "venue_slug": "fine-line",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline",
@@ -10459,19 +10847,32 @@
    "spotify": "https://open.spotify.com/artist/2G4VZIbfdmr60dYUB0oIxF"
   },
   {
-   "id": "a5ef9c29eb22",
-   "headliner": "Adam Conover",
+   "id": "2fc17631b740",
+   "headliner": "Winter Sensory-Friendly Concert in the Target Atrium",
    "openers": [],
    "date": "2027-03-20",
    "start_time": null,
-   "venue": "Parkway Theater",
-   "venue_slug": "parkway-theater",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$30 Advance / $35 At The Door",
-   "is_free": false,
-   "tickets": "https://link.dice.fm/s7f096eaef61",
-   "source": "https://theparkwaytheater.com/all-events/adam-conover-27"
+   "genre": "classical",
+   "source": "https://www.minnesotaorchestra.org/tickets/calendar/family-sensory-friendly/winter-sensory-friendly-concert"
+  },
+  {
+   "id": "1ca0023ba9ba",
+   "headliner": "Minnesota Orchestra",
+   "openers": [
+    "Daniil Trifonov"
+   ],
+   "date": "2027-03-20",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "classical",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94U",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZ94U",
+   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
   },
   {
    "id": "671bc0865423",
@@ -10482,7 +10883,7 @@
    "venue": "Skyway Theatre",
    "venue_slug": "skyway-theatre",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "electronic",
    "source": "https://www.songkick.com/concerts/43594982-lil-texas-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5"
   },
@@ -10525,7 +10926,7 @@
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
-   "genre": "unknown",
+   "genre": "country/folk/Americana",
    "price": "$30 Advance / $35 At The Door",
    "is_free": false,
    "tickets": "https://www.etix.com/ticket/p/75594604/trey-hensley-cant-outrun-the-blues-tour-minneapolis-the-parkway-theater-minneapolismn",
@@ -10561,7 +10962,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "source": "https://www.jambase.com/show/isaac-brock-fitzgerald-theater-20270323",
    "spotify": "https://open.spotify.com/artist/5wELYBathlnqivJfG5ddWw"
   },
@@ -10576,7 +10977,7 @@
    "venue": "Fitzgerald Theater",
    "venue_slug": "fitzgerald-theater",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "rock/indie",
    "doors_time": "19:00",
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater",

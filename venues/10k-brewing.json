@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
@@ -7,7 +7,7 @@
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "10K Brewing",
  "city": "Anoka",
- "count": 11,
+ "count": 13,
  "shows": [
   {
    "id": "6ac2dc7c8812",
@@ -35,19 +35,7 @@
    "source": "https://10kbrew.com/event/live-music-josh-kailey-clutter/"
   },
   {
-   "id": "6d113d028eda",
-   "headliner": "Taproom Hours: 12pm-5pm",
-   "openers": [],
-   "date": "2027-01-03",
-   "start_time": "12:00",
-   "venue": "10K Brewing",
-   "venue_slug": "10k-brewing",
-   "city": "Anoka",
-   "genre": "unknown",
-   "source": "https://10kbrew.com/event/taproom-hours-12pm-5pm/"
-  },
-  {
-   "id": "e01b28975835",
+   "id": "837dc507f6a1",
    "headliner": "Zachary Scot Johnson Residency",
    "openers": [],
    "date": "2027-01-03",
@@ -56,8 +44,6 @@
    "venue_slug": "10k-brewing",
    "city": "Anoka",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every Sunday",
    "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/"
   },
   {
@@ -103,6 +89,18 @@
    "spotify": "https://open.spotify.com/artist/44Qrb8B5bjJ6ASuP613Zx5"
   },
   {
+   "id": "890415eaec52",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-2/"
+  },
+  {
    "id": "592398e3dba3",
    "headliner": "Kid Dakota",
    "openers": [],
@@ -128,6 +126,18 @@
    "source": "https://10kbrew.com/event/live-music-porchlight-trio-2/"
   },
   {
+   "id": "4cf39cd662ca",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-3/"
+  },
+  {
    "id": "e672843e43c6",
    "headliner": "Colton Warren",
    "openers": [],
@@ -151,6 +161,18 @@
    "city": "Anoka",
    "genre": "unknown",
    "source": "https://10kbrew.com/event/live-music-severio-mancieri-5/"
+  },
+  {
+   "id": "ef7f64df4fe0",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency-4/"
   }
  ]
 }

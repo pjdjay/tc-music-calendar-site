@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-12",
- "count": 6,
+ "count": 8,
  "shows": [
   {
-   "id": "d1824b33a346",
+   "id": "4f2bff5a69ed",
    "headliner": "DL4",
    "openers": [],
    "date": "2027-01-12",
@@ -18,8 +18,6 @@
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "hidden_category": "residency",
-   "recurrence": "every other Tuesday",
    "source": "https://whitesquirrelbar.com/event/dl4-2/",
    "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
   },
@@ -46,7 +44,7 @@
    "venue": "Celtic Junction",
    "venue_slug": "celtic-junction",
    "city": "St. Paul",
-   "genre": "unknown",
+   "genre": "Celtic/Irish",
    "hidden_category": "residency",
    "recurrence": "every second Tuesday",
    "price": "Free",
@@ -69,6 +67,26 @@
    "spotify": "https://open.spotify.com/artist/0zqygsU5SAxzfK5hop7As6"
   },
   {
+   "id": "14ef12c37be1",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-12?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270112",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-2/"
+  },
+  {
    "id": "91bbe75a3464",
    "headliner": "MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters",
    "openers": [],
@@ -81,6 +99,22 @@
    "price": "FREE Concert",
    "is_free": true,
    "source": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
+  },
+  {
+   "id": "3130101ce5ec",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Amanda Standalone",
+    "Roshambo"
+   ],
+   "date": "2027-01-12",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
    "id": "f26baacd8812",

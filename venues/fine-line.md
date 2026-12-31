@@ -9,7 +9,7 @@
 
 ## Saturday, January 9, 2027
 
-- **Drake Night ⏤ A DJay Mando Dedication Experience w/ dj izzie p** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-djay-mando/)
+- **Drake Night ⏤ A DJay Mando Dedication Experience w/ dj izzie p** · 21:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-djay-mando/)
 
 ## Friday, January 15, 2027
 
@@ -33,11 +33,11 @@
 
 ## Friday, January 29, 2027
 
-- **The TRL Party** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1727315/the-trl-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-the-trl-party/)
+- **The TRL Party** · 21:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1727315/the-trl-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-the-trl-party/)
 
 ## Sunday, January 31, 2027
 
-- **BabyTron w/ Kasher Quon** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1705103/babytron-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-babytron/) [spotify](https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk)
+- **BabyTron w/ Kasher Quon** · 20:00 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1705103/babytron-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-babytron/) [spotify](https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk)
 
 ## Tuesday, February 2, 2027
 
@@ -61,7 +61,7 @@
 
 ## Friday, February 12, 2027
 
-- **Marian Hill w/ Terror Jr** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1605466/marian-hill-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-marian-hill/) [spotify](https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5)
+- **Marian Hill w/ Terror Jr** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1605466/marian-hill-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-marian-hill/) [spotify](https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5)
 
 ## Saturday, February 13, 2027
 
@@ -77,7 +77,7 @@
 
 ## Thursday, February 18, 2027
 
-- **Pete Yorn** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1607399/pete-yorn-solo-acoustic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-pete-yorn-solo-acoustic/) [spotify](https://open.spotify.com/artist/5l2EAkfckNPYZbEDbQtEkO)
+- **Pete Yorn** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1607399/pete-yorn-solo-acoustic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-pete-yorn-solo-acoustic/) [spotify](https://open.spotify.com/artist/5l2EAkfckNPYZbEDbQtEkO)
 
 ## Friday, February 19, 2027
 
@@ -117,7 +117,7 @@
 
 ## Friday, March 5, 2027
 
-- **Lennon Stella w/ Kate Stephenson** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1728473/lennon-stella-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-lennon-stella/) [spotify](https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot)
+- **Lennon Stella w/ Kate Stephenson** · 19:30 · pop · all ages · [tickets](https://www.axs.com/events/1728473/lennon-stella-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-lennon-stella/) [spotify](https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot)
 
 ## Saturday, March 6, 2027
 
@@ -137,7 +137,7 @@
 
 ## Thursday, March 11, 2027
 
-- **Tropidelic w/ Beach Fly, The Palmer Squares, Brendan Clemente** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1716965/tropidelic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tropidelic/) [spotify](https://open.spotify.com/artist/2SGFnb6c73UJd1vT6aGBMl)
+- **Tropidelic w/ Beach Fly, The Palmer Squares, Brendan Clemente** · 19:00 · reggae/ska · 18+ · [tickets](https://www.axs.com/events/1716965/tropidelic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tropidelic/) [spotify](https://open.spotify.com/artist/2SGFnb6c73UJd1vT6aGBMl)
 
 ## Friday, March 12, 2027
 
@@ -145,20 +145,20 @@
 
 ## Saturday, March 13, 2027
 
-- **Caroline Rose** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1663115/caroline-rose-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-caroline-rose/) [spotify](https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw)
+- **Caroline Rose** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1663115/caroline-rose-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-caroline-rose/) [spotify](https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw)
 
 ## Wednesday, March 17, 2027
 
-- **Danielle Ponder** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1646482/danielle-ponder-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-danielle-ponder/) [spotify](https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ)
+- **Danielle Ponder** · 20:00 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1646482/danielle-ponder-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-danielle-ponder/) [spotify](https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ)
 
 ## Thursday, March 18, 2027
 
-- **Týr w/ Dynazty** · 18:00 · unknown · [info](https://www.songkick.com/concerts/43570235-tyr-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa)
-- **Midnight Tyrannosaurus** · 18:30 · unknown · [info](https://www.songkick.com/concerts/43573457-midnight-tyrannosaurus-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6Z8O8PugLuKyLFVkZLQDRZ)
-- **Týr and Dynazty w/ Dominum, Edge of Paradise** · 18:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1737271/tyr-and-dynazty-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tyr-dynazty/)
+- **Týr w/ Dynazty** · 18:00 · metal/punk · [info](https://www.songkick.com/concerts/43570235-tyr-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa)
+- **Midnight Tyrannosaurus** · 18:30 · electronic · [info](https://www.songkick.com/concerts/43573457-midnight-tyrannosaurus-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6Z8O8PugLuKyLFVkZLQDRZ)
+- **Týr and Dynazty w/ Dominum, Edge of Paradise** · 18:30 · metal/punk · 18+ · [tickets](https://www.axs.com/events/1737271/tyr-and-dynazty-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tyr-dynazty/)
 
 ## Friday, March 19, 2027
 
-- **Death From Above 1979 w/ Wine Lips** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-death-from-above-1979/) [spotify](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj)
+- **Death From Above 1979 w/ Wine Lips** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-death-from-above-1979/) [spotify](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -43,11 +43,11 @@
 
 ## Sunday, February 21, 2027
 
-- **Robert Cray** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43539476-robert-cray-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj)
+- **Robert Cray** · 19:00 · jazz/blues · [info](https://www.songkick.com/concerts/43539476-robert-cray-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj)
 
 ## Friday, February 26, 2027
 
-- **Kayzo w/ hhunter** · 21:00 · unknown · [info](https://www.songkick.com/concerts/43519665-kayzo-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/72iCiKwu6nu6Qq9emIwzYv)
+- **Kayzo w/ hhunter** · 21:00 · electronic · [info](https://www.songkick.com/concerts/43519665-kayzo-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/72iCiKwu6nu6Qq9emIwzYv)
 
 ## Saturday, March 6, 2027
 
@@ -59,6 +59,6 @@
 
 ## Saturday, March 20, 2027
 
-- **Lil’ Texas** · 21:00 · unknown · [info](https://www.songkick.com/concerts/43594982-lil-texas-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5)
+- **Lil’ Texas** · 21:00 · electronic · [info](https://www.songkick.com/concerts/43594982-lil-texas-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/76raIy8boaM9sf9gMGXGJ5)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

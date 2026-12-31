@@ -1,6 +1,6 @@
 # Amsterdam Bar & Hall (St. Paul): upcoming shows
 
-28 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+27 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
@@ -69,8 +69,7 @@
 
 ## Friday, February 26, 2027
 
-- **Kami Kahoe** · 18:30 · unknown · all ages · [tickets](https://www.axs.com/events/1736920/kami-kehoe-tickets?skin=firstavenue) [info](https://events.amsterdambarandhall.com/event/kami-kahoe/amsterdam-bar-hall/saint-paul-minnesota/)
-- **Kami Kehoe** · 18:30 · unknown · all ages · [tickets](https://www.axs.com/events/1736920/kami-kehoe-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-kami-kehoe/) [spotify](https://open.spotify.com/artist/2inxPY2UyH8riOrUuLklVR)
+- **Kami Kehoe** · 18:30 · unknown · all ages · [tickets](https://www.axs.com/events/1736920/kami-kehoe-tickets?skin=firstavenue) [info](https://events.amsterdambarandhall.com/event/kami-kahoe/amsterdam-bar-hall/saint-paul-minnesota/) [spotify](https://open.spotify.com/artist/2inxPY2UyH8riOrUuLklVR)
 
 ## Saturday, February 27, 2027
 

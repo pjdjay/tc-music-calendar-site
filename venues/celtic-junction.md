@@ -9,7 +9,7 @@
 
 ## Tuesday, January 12, 2027
 
-- **Celtic Junction Round Table** · 18:30 · unknown · Free · every second Tuesday · residency · [info](https://celticjunction.org/classes/round-table-2027/2027-01-12-1830/)
+- **Celtic Junction Round Table** · 18:30 · Celtic/Irish · Free · every second Tuesday · residency · [info](https://celticjunction.org/classes/round-table-2027/2027-01-12-1830/)
 
 ## Monday, January 18, 2027
 

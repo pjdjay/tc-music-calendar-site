@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T00:07:09+00:00",
+ "generated_at": "2026-12-31T04:16:56+00:00",
  "window_start": "2026-12-30",
  "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-11",
- "count": 9,
+ "count": 10,
  "shows": [
   {
    "id": "4debb25ba4fa",
@@ -88,6 +88,24 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://troubadourwinebar.com/events"
+  },
+  {
+   "id": "6040e0e2e939",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "New Old-Time Duo"
+   ],
+   "date": "2027-01-11",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656988/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk2/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   },
   {
    "id": "a1e890fa3976",
