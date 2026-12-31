@@ -1,11 +1,7 @@
 # Icehouse (Minneapolis): upcoming shows
 
-28 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+28 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **Soul Town Sounds: Winter Soulstice** · 20:00 · unknown · $15 adv / $20 door · 21+ · [tickets](https://tix.gobo.show/events/event/pFnmkRZVF28MAV30dQNk/dates/9ZbJdHqpYI54vblRphqG?utm_source=icehousempls.com&utm_medium=website&utm_campaign=jada-brown-20261230) [info](https://www.icehousempls.com/shows/soul-town-sounds-winter-soulstice/)
 
 ## Thursday, December 31, 2026
 
@@ -108,5 +104,9 @@
 ## Tuesday, January 26, 2027
 
 - **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/)
+
+## Wednesday, January 27, 2027
+
+- **Roadkill Elegy: SpectacleCase w/ Embahn, Freaque** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14172/2027-01-27?utm_source=icehousempls.com&utm_medium=website&utm_campaign=spectaclecase-20270127) [info](https://www.icehousempls.com/shows/roadkill-elegy-spectaclecase-w-embahn-freaque/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -1,11 +1,10 @@
 # White Squirrel (St. Paul): upcoming shows
 
-60 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+61 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Wednesday, December 30, 2026
 
-- **Jesse Edward and the Drowners** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/)
 - **Chris’s 40th! w/ K.E.V.I.N., Woolly Mack, Dead On Board** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/)
 
 ## Thursday, December 31, 2026
@@ -146,5 +145,10 @@
 
 - **DL4** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/dl4-5/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
 - **All The Above w/ Economic Headwinds, Sleepy Eye** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/all-the-above/)
+
+## Wednesday, January 27, 2027
+
+- **Family Dinner w/ Doug, Sarah** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-4/) [spotify](https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj)
+- **Jared McCloud w/ Taylor Ray** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/tba-5/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

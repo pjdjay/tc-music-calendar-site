@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-10",
- "count": 18,
+ "count": 21,
  "shows": [
   {
    "id": "debb1a6d0a39",
@@ -131,6 +131,18 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
+   "id": "2428e907db64",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "144e7b20cfa8",
    "headliner": "The Squirez",
    "openers": [
@@ -220,6 +232,18 @@
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
+   "id": "d3b23bec8ac5",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "8c6f9df3161f",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -250,6 +274,18 @@
    "tickets": "https://tix.gobo.show/events/event/ICPOKlLRAXe6fhWa2l3w/dates/T33WTBZMrfN2nsbmt6zw?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-20270110",
    "source": "https://www.icehousempls.com/shows/every-sunday-night-obi-original-and-the-black-atlantics-2/",
    "spotify": "https://open.spotify.com/artist/7C5rI47FzjSP8kYSStjE3X"
+  },
+  {
+   "id": "af3ed5a22dc5",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "bfc8215ccfb9",

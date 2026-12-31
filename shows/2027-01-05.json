@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-05",
- "count": 12,
+ "count": 14,
  "shows": [
   {
    "id": "1ce4994635b5",
@@ -150,6 +150,19 @@
    "source": "https://metronomebrewery.com/live-music/red-planet-25/2027-01-05/"
   },
   {
+   "id": "a23da1fcf380",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "638b40e64d9f",
    "headliner": "Tuesday Nights",
    "openers": [
@@ -195,6 +208,18 @@
    "genre": "unknown",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
+  },
+  {
+   "id": "422da9cefccb",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

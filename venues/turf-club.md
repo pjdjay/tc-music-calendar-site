@@ -1,11 +1,7 @@
 # Turf Club (St. Paul): upcoming shows
 
-21 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+20 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **All Tomorrow's Petty w/ Thomas Sticha, DJ Katie Thornton** · 20:00 · rock/indie · 21+ · [tickets](https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/)
 
 ## Thursday, December 31, 2026
 

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-12",
- "count": 8,
+ "count": 10,
  "shows": [
   {
    "id": "4f2bff5a69ed",
@@ -101,6 +101,19 @@
    "source": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
   },
   {
+   "id": "715c431d8e74",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "3130101ce5ec",
    "headliner": "Red Eye Ruby",
    "openers": [
@@ -128,6 +141,18 @@
    "genre": "unknown",
    "end_date": "2027-01-13",
    "source": "https://whitesquirrelbar.com/event/the-bite/"
+  },
+  {
+   "id": "78f373090fd1",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

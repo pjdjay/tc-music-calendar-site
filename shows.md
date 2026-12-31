@@ -1,32 +1,18 @@
 # Twin Cities live music: all shows
 
-713 shows, 2026-12-30 to 2027-03-23 (America/Chicago). Data refreshed weekly. Per-day files: https://music.tcshows.org/shows/YYYY-MM-DD.md; per-venue files: https://music.tcshows.org/venues/<slug>.md (see https://music.tcshows.org/venues.json).
+771 shows, 2026-12-31 to 2027-03-24 (America/Chicago). Data refreshed weekly. Per-day files: https://music.tcshows.org/shows/YYYY-MM-DD.md; per-venue files: https://music.tcshows.org/venues/<slug>.md (see https://music.tcshows.org/venues.json).
 
 
 ## Wednesday, December 30, 2026
 
-- **Quarter Moon Extravaganza** · 18:00 · Amsterdam Bar & Hall, St. Paul · unknown · all ages · [info](https://events.amsterdambarandhall.com/event/quarter-moon-extravaganza/amsterdam-bar-hall/saint-paul-minnesota/)
-- **Jesse Edward and the Drowners** · 18:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/)
-- **Song Swap - Neal Dimick and Paul Vance** · 18:00 · Ginkgo, St. Paul · unknown · [info](https://ginkgocoffee.com/event/song-swap-neal-dimick-and-paul-vance/)
-- **A New Years Eve Eve Evening** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $5-20 · [info](https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026)
-- **The New Standards** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $41.95+ · [tickets](https://www.etix.com/ticket/p/88661099/the-new-standards-preeners-eve-show-minneapolis-dakota) [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/1/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
-- **Carpel / Hurtado / Kaviraj: Ballads, Mostly** · 19:00 · Berlin, Minneapolis · unknown · $15 · [info](https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026)
-- **Harold’s House Party on KFAI w/ Mumblin’ Drew’s Old Fangled Orchestrators** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **The Twin Cities Céilí Band** · 19:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2026-12-30)
-- **🎶 Live Music This Wednesday - Berette McNaught 🎶** · 19:00 · Troubadour, Minneapolis · unknown · [info](https://troubadourwinebar.com/events)
-- **The Jake and Josie Show w/ Full Band!** · 19:30 · Excelsior Brewing, Excelsior · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
-- **All Tomorrow's Petty w/ Thomas Sticha, DJ Katie Thornton** · 20:00 · Turf Club, St. Paul · rock/indie · 21+ · [tickets](https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/)
-- **Soul Town Sounds: Winter Soulstice** · 20:00 · Icehouse, Minneapolis · unknown · $15 adv / $20 door · 21+ · [tickets](https://tix.gobo.show/events/event/pFnmkRZVF28MAV30dQNk/dates/9ZbJdHqpYI54vblRphqG?utm_source=icehousempls.com&utm_medium=website&utm_campaign=jada-brown-20261230) [info](https://www.icehousempls.com/shows/soul-town-sounds-winter-soulstice/)
-- **Marshmello** · 21:00 · Armory, Minneapolis · electronic · $87.15 · [tickets](https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello) [info](https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello) [spotify](https://open.spotify.com/artist/64KEffDW9EtZ1y2vBYgq8T)
-- **The New Standards** · 21:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
 - **Chris’s 40th! w/ K.E.V.I.N., Woolly Mack, Dead On Board** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/)
-- **Lenz and Frenz** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
 
 ## Thursday, December 31, 2026
 
 - **Boléro: A New Year's Celebration** · time TBA · Orchestra Hall, Minneapolis · classical · [info](https://www.minnesotaorchestra.org/tickets/calendar/classical/a-new-years-celebration)
 - **New Year’s Eve: Party Under the Stars** · time TBA · Mystic Lake Showroom, Prior Lake · unknown · [info](https://mysticlake.com/shows-and-events/new-years/)
 - **YOOKiE** · time TBA · Skyway Theatre, Minneapolis · unknown · [info](https://www.jambase.com/show/yookie-skyway-theatre-20261231) [spotify](https://open.spotify.com/artist/26RHyTSsP5JoS4udf8txU5)
+- **JayBee & the Routine** · time TBA · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **New Year's Eve** · 11:00 · 201 Tavern, Anoka · unknown · [info](https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events)
 - **Utepils Brewing's European New Year's Eve** · 14:00 · Utepils Brewing, Minneapolis · unknown · [info](https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/)
 - **Nye At Abc** · 16:00 · Animales Barbeque, Minneapolis · unknown · [info](https://animalesbbq.com/calendar/new-years-eve-2027)
@@ -38,6 +24,7 @@
 - **New Year’s Eve w/ Steve Kenny Quintet Play Coltrane** · 18:30 · Berlin, Minneapolis · unknown · $150 · [info](https://www.berlinmpls.com/calendar/steve-kenny-quintet-play-coltrane-nye-2026)
 - **Twin Peaks The Return** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-peephole-presents-twin-peaks-the-return-12-31-2026)
 - **Blue Violin** · 19:00 · Ames Center, Burnsville · classical · $29.90-$33 · [tickets](https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B) [info](https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B) [spotify](https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj)
+- **Lodge** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/3Sc4hrWkfwR5x50iwU6pq3)
 - **The Finn Band** · 19:00 · Hopkins Legion, Hopkins · unknown · [info](https://www.legion320.org/event-details/the-finn-band-1)
 - **NYE 2027** · 20:00 · Skyway Theatre, Minneapolis · unknown · [tickets](https://events.leapevents.com/event/nye-2027) [info](https://skywaytheatre.com/event/nye-2027/)
 - **New Years Eve Party w/ Generation Radio** · 20:00 · 201 Tavern, Anoka · unknown · [info](https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events) [spotify](https://open.spotify.com/artist/62XSGh4Ka6uj2IwhnbaO4X)
@@ -56,6 +43,7 @@
 - **New Years Eve Party w/ DJ Hampster Dance** · 21:00 · Green Room, Minneapolis · unknown · 21+ · [tickets](https://tickets.venuepilot.com/e/new-years-eve-party-w-dj-hampster-dance-2026-12-31-green-room-minneapolis-77823e) [info](https://www.greenroommn.com/events#/events/201020) [spotify](https://open.spotify.com/artist/62XSGh4Ka6uj2IwhnbaO4X)
 - **New Year’s Eve at Quinlan Room w/ Andrew Walesch, His Orchestra** · 21:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $108.90+ · [info](https://www.dakotacooks.com/series/andrew-walesch/new-years-eve-at-quinlan-room/2026-12-31/)
 - **Circle Circle w/ Arrows At Dawn, The Handsome Traveler** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/circle-circle/)
+- **The Lost Marbles** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/42PwO0rL0v65R3jC6lghZf)
 - **Tim On Tap** · 21:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/tim-on-tap/?lre_date=2026-12-31)
 - **The Crimson Boys w/ Jawkneevee, Lazy Scorsese** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/thecrimsonboys?vrfl=YXRmeHJsMHpqeXI5) [spotify](https://open.spotify.com/artist/7nxEXf8TW2XAsCea5R0RKp)
 - **New Year’s Eve w/ Mike Pifer, Grady (Not Grady)** · 22:30 · Berlin, Minneapolis · unknown · $30 PRESALE · [info](https://www.berlinmpls.com/calendar/new-years-eve-2026-dj-set-minneapolis-mike-pifer-grady-not-grady-yl9er)
@@ -74,6 +62,8 @@
 - **Davina and The Vagabonds** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $47.10+ · [tickets](https://www.etix.com/ticket/p/78254668/davina-and-the-vagabonds-minneapolis-dakota) [info](https://www.dakotacooks.com/series/davina-and-the-vagabonds/new-years-day/2027-01-01/) [spotify](https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd)
 - **Axel & Betty** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-axel-betty-12/) [spotify](https://open.spotify.com/artist/5Bri0Ob3pkOAOmTEfphNbG)
 - **Elijah** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-elijah-1-1-2027) [spotify](https://open.spotify.com/artist/2khsUR01VIAut0HXZUh5Gy)
+- **System 13** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
+- **Fighting The Urge** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Irish Diplomacy** · 21:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/irish-diplomacy-friday/?lre_date=2027-01-01)
 - **TailSpin w/ Simple Motions, Dirty930** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/tailspin/)
 - **First Dance** · 22:00 · Cabooze, Minneapolis · unknown · [tickets](https://www.etix.com/ticket/p/99999919/first-dance-minneapolis-the-cabooze?partner_id=100) [info](https://cabooze.com/event/first-dance-2/the-cabooze/)
@@ -92,8 +82,11 @@
 - **Twin Star Rocket** · 18:30 · Green Room, Minneapolis · unknown · 18+ · [tickets](https://tickets.venuepilot.com/e/twin-star-rocket-2027-01-02-green-room-minneapolis-e11f59) [info](https://www.greenroommn.com/events#/events/208073)
 - **Socktopus w/ Between Howls, MILK, Hiahli** · 19:00 · Amsterdam Bar & Hall, St. Paul · unknown · $17.50 · 18+ · [tickets](https://www.etix.com/ticket/p/88728556/socktopusbetween-howlsmilk-hiahli-saint-paul-amsterdam-bar-hall?partner_id=100) [info](https://events.amsterdambarandhall.com/event/socktopus-between-howls-milk-hiahli/amsterdam-bar-hall/saint-paul-minnesota/) [spotify](https://open.spotify.com/artist/6xP27Nq0oxYaPW0vtWgFpZ)
 - **Kindred the Family Soul** · 19:00 · Dakota Jazz Club, Minneapolis · hip-hop/R&B · $74.91+ · [info](https://www.dakotacooks.com/event/kindred-the-family-soul-jan2-2027/) [spotify](https://open.spotify.com/artist/3RDl7kNfhB72Ojsc2qiyfy)
+- **Creekside Ruffians** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
+- **Fr/end** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Happy 2 Year** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-happy-2-year-1-2-2027)
 - **Josh & Kailey Clutter** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-josh-kailey-clutter/)
+- **Mainstreet Freefall** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Saturday Night Jazz – S1 Episode 1** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-s1-episode-1/)
 - **🎤 Saturday Night Live: John Kerns at Troubadour** · 19:00 · Troubadour, Minneapolis · unknown · [info](https://troubadourwinebar.com/events)
 - **Gold · Harris · Wozniak · Johnson** · 19:30 · Berlin, Minneapolis · unknown · $25 · [info](https://www.berlinmpls.com/calendar/gold-harris-wozniak-johnson)
@@ -104,6 +97,7 @@
 - **Joe Carey** · 20:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/joe-carey/?lre_date=2027-01-02)
 - **Dubtrio** · 21:00 · Skyway Theatre, Minneapolis · unknown · [tickets](https://events.leapevents.com/event/dubtrio-1-2-27) [info](https://skywaytheatre.com/event/dubtrio/) [spotify](https://open.spotify.com/artist/07rSLX4xH33YRtaGcmqybP)
 - **Through the Kitchen Hole w/ Gradience, Shadow Lake** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/through-the-kitchen-hole/) [spotify](https://open.spotify.com/artist/2nLis9wk36AJSOztIZabAR)
+- **High & Mighty** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **Rocko Live** · 22:00 · Cabooze, Minneapolis · unknown · [tickets](https://www.etix.com/ticket/p/73087112/rocko-live-minneapolis-the-cabooze?partner_id=100) [info](https://cabooze.com/event/rocko-live/the-cabooze/)
 - **Chongo Murdertrout w/ Ryan Traster, Danny Morrison** · 22:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/chongo_murdertrout?stkn=YnhnNWU1MjdiYnV4)
 - **Late Night Lounge: Luzia Fuschia** · 22:30 · Berlin, Minneapolis · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027)
@@ -116,6 +110,7 @@
 - **Corpse Reviver** · 15:00 · 331 Club, Minneapolis · metal/punk · [info](https://www.facebook.com/share/18HHs2ZLYc/?mibextid=wwXIfr) [spotify](https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu)
 - **Zachary Scot Johnson Residency** · 15:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/)
 - **Mary K & The Realistix** · 17:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/mary-k-the-realistix/?lre_date=2027-01-03)
+- **Phine & Friends** · 18:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Sarah Morris and Lars-Erik Larson** · 18:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/)
 - **St. Rangers w/ The Donelan Boys** · 18:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/st-rangers-w-the-donelan-boys/) [spotify](https://open.spotify.com/artist/4K2ZNg8LBcpTg2Z3ZTd9MR)
 - **Will Aldrich Quartet** · 18:30 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/will-aldrich-quartet-4/)
@@ -124,14 +119,17 @@
 - **BRAINGIVER: Life Is A Blessing That Ends (EP Release)** · 19:00 · Berlin, Minneapolis · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-1)
 - **Brass Messengers** · 19:00 · 331 Club, Minneapolis · jazz/blues · [info](https://www.facebook.com/profile.php?id=100063684781557&mibextid=LQQJ4d)
 - **Charlie Parr w/ Dave Simonett, Bass** · 19:30 · Turf Club, St. Paul · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk1/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
+- **Shotgun Ragtime Band** · 20:00 · Driftwood Char Bar, Minneapolis · country/folk/Americana · [info](https://driftwoodcharbar.com/)
 - **Sunday Trad Session** · 20:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-03)
 - **Ursa Minor w/ Moonshine Hollow** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/ursa-minor-2/)
+- **Dr. Mambo's Combo** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Monday, January 4, 2027
 
 - **McCawley, Hurricane, and Otto w/ Tony Houle** · 18:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/mccawley-hurricane-and-otto/)
 - **Soul Trouvère** · 18:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/share/1AFhiYvk34/?mibextid=wwXIfr)
 - **Monday Night Square Dance** · 19:00 · Celtic Junction, St. Paul · country/folk/Americana · [info](https://celticjunction.org/events/monday-night-square-dance/2027-01-04-1900/)
+- **Acousti Jam** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · every first Monday · residency · [info](https://driftwoodcharbar.com/)
 - **Greengrass Collective** · 19:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/)
 - **Mondays@MetroNOME – Free Community Concerts** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-04/)
 - **Music by Phil Berbig!** · 19:00 · Troubadour, Minneapolis · unknown · [info](https://troubadourwinebar.com/events)
@@ -151,9 +149,11 @@
 - **New Band Night #45 w/ Moneybones, Sigcell, Sodalites, 23Watts** · 19:00 · Green Room, Minneapolis · unknown · 18+ · [tickets](https://tickets.venuepilot.com/e/new-band-night-45-2027-01-05-green-room-minneapolis-72759f) [info](https://www.greenroommn.com/events#/events/194940)
 - **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-05?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270105) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live/)
 - **Red Planet** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/red-planet-25/2027-01-05/)
+- **St. Dominic's Trio** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv)
 - **Tuesday Nights w/ Steven Stoehr** · 19:00 · Troubadour, Minneapolis · unknown · every Tuesday · residency · [info](https://troubadourwinebar.com/events) [spotify](https://open.spotify.com/artist/0rjG5Um5dZLaDogS8VWp9G)
 - **David Berman Tribute** · 21:00 · White Squirrel, St. Paul · rock/indie · [info](https://whitesquirrelbar.com/event/david-berman-tribute/)
 - **Red Eye Ruby w/ Sawtooth Witch, Caley Factoria, l and Friends** · 21:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+- **International Reggae Allstars** · 21:30 · Bunker's, Minneapolis · reggae/ska · [info](https://bunkersmusic.com/calendar)
 
 ## Wednesday, January 6, 2027
 
@@ -161,11 +161,13 @@
 - **Tip Culture** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $12 Day of Show $15 · [info](https://www.pilllar.com/collections/tickets/products/music-tip-culture-1-6-2027)
 - **Our House: Tribute to Crosby, Stills, Nash & Young** · 19:00 · Dakota Jazz Club, Minneapolis · country/folk/Americana · $35.77+ · [tickets](https://www.etix.com/ticket/p/74755306) [info](https://www.dakotacooks.com/event/our-house-tribute-to-crosby-stills-nash-young-jan6-2027/)
 - **Harold’s House Party on KFAI w/ Luke Callen** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Played by Humans** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Three On A Match** · 19:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/) [spotify](https://open.spotify.com/artist/12LSOoE9FJpHhA1e7F8bH2)
 - **Tom Dahill and Ginny Johnson** · 19:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/tom-dahill-and-ginny-johnson/?lre_date=2027-01-06)
 - **WirBaeck** · 19:00 · Berlin, Minneapolis · unknown · $15 ADV / $18 DOS · [info](https://www.berlinmpls.com/calendar/wirbaeck-january-2027)
 - **Matt McIntyre Trio** · 20:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14042/2027-01-06?utm_source=icehousempls.com&utm_medium=website&utm_campaign=matt-mcintyre-trio-20270106) [info](https://www.icehousempls.com/shows/matt-mcintyre-trio/)
 - **Lilac Fortress w/ Glurge, Material** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/lilac-fortress-2/) [spotify](https://open.spotify.com/artist/4YH1TzyCv4X0fg1WTLRjWF)
+- **Twine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Thursday, January 7, 2027
 
@@ -174,12 +176,14 @@
 - **Living Bloom** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $12 Day of Show $15 · [info](https://www.pilllar.com/collections/tickets/products/music-living-bloom-1-7-2027)
 - **Southside Aces** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $25.47+ · [info](https://www.dakotacooks.com/series/southside-aces/a-night-in-new-orleans/2027-01-07/) [spotify](https://open.spotify.com/artist/50JseMNeq8nMjeqVCP20kQ)
 - **League Night – Free!** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/league-night-free-2/)
+- **Ma Pickles & The Family Jars** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Witching Hour w/ Sylvia** · 19:00 · Berlin, Minneapolis · unknown · $15 · [info](https://www.berlinmpls.com/calendar/witching-hour-january-2026)
 - **Critterthing w/ Admiral Fox, Third Date, One Big Quilt** · 19:30 · 7th St Entry, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1684145/critterthing-admiral-fox-third-date-and-one-big-quilt-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-critterthing-admiral-fox-third-date-and-one-big-quilt/) [spotify](https://open.spotify.com/artist/0euj99yIiDxFjxk7h4zUH2)
 - **Ben Mulwana w/ Solana, Osa Derae** · 20:00 · Icehouse, Minneapolis · unknown · $10 adv / $15 door · 21+ · [tickets](https://tix.gobo.show/events/event/0d31DXqHEbTUk3nsqJQP/dates/CIE3zHUTWu2PzlxR8leC?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ben-mulwana-20270107) [info](https://www.icehousempls.com/shows/ben-mulwana-with-solana-and-osa-derae/) [spotify](https://open.spotify.com/artist/7BOE4o5SNtgN1haacNadIP)
 - **New Fashioned Honky Tonk Country & Western Dance Night w/ lessons, DJs all night!** · 20:00 · Turf Club, St. Paul · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/)
 - **Late Night Irish w/ Laura MacKenzie, Ben Yats, Brian Miller!** · 20:30 · Waldmann Brewery, St. Paul · Celtic/Irish · [info](https://waldmannbrewery.com/news-events/)
 - **Sela Runn w/ Nick Hensley, Shane Akers** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/sela-runn/) [spotify](https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB)
+- **JayBee & the Routine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **Northeast Invitational** · 21:30 · 331 Club, Minneapolis · unknown · every first Thursday · residency · [info](https://331club.com/)
 - **Crates: "The Practice of Love" by Jenny Hval** · 22:00 · Berlin, Minneapolis · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/crates-the-practice-of-love-by-jenny-hval)
 
@@ -199,6 +203,7 @@
 - **Eli Gardiner** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-eli-gardiner-2/) [spotify](https://open.spotify.com/artist/4dWSQZqsKeLc9MOCyM5AVZ)
 - **Hornucopia - Tribute to Classic Horn Rock Greats** · 19:00 · Heart of the City, Anoka · unknown · [info](https://heartofthecity.org/go/events/6814068?feature_id=480644&occurrence_id=788396026&popup=1)
 - **Scallion Crew** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-scallion-crew-1-8-2027)
+- **The OutCats** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **The Modern Era w/ The Japhies, Hastings 3000, Busey** · 19:30 · Zhora Darling, Minneapolis · unknown · $12.70 · [tickets](https://link.dice.fm/F11cbac28094?utm_source=jambase) [info](https://dice.fm/event/6ab9686169344700019e2fe3) [spotify](https://open.spotify.com/artist/4xuYG1Ocub2otAeVVgnz7O)
 - **4 Low Pitches** · 19:30 · MetroNOME Brewery, St. Paul · classical · [info](https://metronomebrewery.com/live-music/4-low-pitches-2/)
 - **Drew Peterson** · 19:30 · Animales Barbeque, Minneapolis · unknown · [info](https://animalesbbq.com/calendar/drew-peterson-january-2027)
@@ -211,7 +216,9 @@
 - **Lowdown Brass Band w/ Brandyn Lee Tulloch** · 20:30 · Icehouse, Minneapolis · jazz/blues · $18 adv / $23 door · 21+ · [tickets](https://tix.gobo.show/events/event/bzijbPjxjnMM3l0nYvQF/dates/2exG32UXmaBj0TQvadYt?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lowdown-brass-band-20261218) [info](https://www.icehousempls.com/shows/lowdown-brass-band/) [spotify](https://open.spotify.com/artist/0DccOPSJ5LcC4HDiDZl17u)
 - **Not A Ph4Se** · 21:00 · Skyway Theatre, Minneapolis · unknown · [tickets](https://events.leapevents.com/event/not-a-ph4se-1-8-27) [info](https://skywaytheatre.com/event/not-a-ph4se/)
 - **Gavin Strappe** · 21:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/gavin-strappe/?lre_date=2027-01-08)
+- **Jessica Forsythe** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Steady Range** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/steady-range/) [spotify](https://open.spotify.com/artist/2YkjRKgDfYiI7Dt5oNhkUd)
+- **The Good the Bad & the Funky** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **Bad Girls Club** · 22:00 · Green Room, Minneapolis · unknown · 21+ · [tickets](https://tickets.venuepilot.com/e/bad-girls-club-2027-01-08-green-room-minneapolis-ea3b29) [info](https://www.greenroommn.com/events#/events/209296)
 - **The Cameras w/ Hunny Bear, Joan of Profile** · 22:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/the_cameras_music?cplk=cXl5MHk0eHFpbTl1) [spotify](https://open.spotify.com/artist/1yMj8Yko10OKn2QJ5Jxas8)
 - **Late Night Lounge: Medium Zach** · 22:30 · Berlin, Minneapolis · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/medium-zach-jan-2027)
@@ -231,6 +238,7 @@
 - **Ninajirachi w/ Ikeda, mgna crrrta** · 19:00 · Fillmore Minneapolis, Minneapolis · electronic · [info](https://www.songkick.com/concerts/43427154-ninajirachi-at-fillmore-minneapolis?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR)
 - **Luke Bakken** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-luke-bakken-11/) [spotify](https://open.spotify.com/artist/44Qrb8B5bjJ6ASuP613Zx5)
 - **Saturday Night Jazz @ MEtroNOME – S1 E2** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e2/)
+- **The Wreck** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Twin Level Events** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-twin-level-events-1-9-2027)
 - **Lissie w/ Jeni Grouws** · 19:30 · Parkway Theater, Minneapolis · rock/indie · $39 Advance / $44 At The Door · [tickets](https://www.etix.com/ticket/p/31816445/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/lissie-2027-1) [spotify](https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt)
 - **Honky Tonk Night w/ Cole Diamond** · 19:30 · Animales Barbeque, Minneapolis · country/folk/Americana · [info](https://animalesbbq.com/calendar/honky-tonk-night-cole-diamond-january-9-2027)
@@ -246,6 +254,8 @@
 - **Drake Night ⏤ A DJay Mando Dedication Experience w/ dj izzie p** · 21:00 · Fine Line, Minneapolis · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-djay-mando/)
 - **Tazu** · 21:00 · Skyway Theatre, Minneapolis · unknown · [tickets](https://events.leapevents.com/event/tazu-1-9-27) [info](https://skywaytheatre.com/event/tazu/) [spotify](https://open.spotify.com/artist/4KhVcChycCrUyVGBbX3xmD)
 - **Matthew Thomas & Wounded Wing w/ Queen Jeanne, Francis Emil Johnson** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/matthew-thomas-wounded-wing/) [spotify](https://open.spotify.com/artist/7GUYYXZ1NVNPA1jiDCxZ8f)
+- **Alex Rossi** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
+- **Dude Bods** · 21:30 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **C\*NT O'CLOCK: Club Transformers** · 22:00 · Green Room, Minneapolis · unknown · 18+ · [tickets](https://tickets.venuepilot.com/e/c-nt-o-clock-club-transformers-2027-01-09-green-room-minneapolis-8f3b3e) [info](https://www.greenroommn.com/events#/events/209387)
 - **Mike Gunther & the Total Crapshoot w/ Chemistry Set, Meg Ashling** · 22:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/share/1HhHJ8Z31M/?mibextid=wwXIfr)
 - **Late Night Lounge: Zoom** · 22:30 · Berlin, Minneapolis · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/zoom-jan-2027)
@@ -261,14 +271,17 @@
 - **Dead North** · 17:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/dead-north/?lre_date=2027-01-10) [spotify](https://open.spotify.com/artist/0rO2cOAB8FIzJqcE0o5NV7)
 - **Katey Bellville Album Release** · 18:00 · Amsterdam Bar & Hall, St. Paul · unknown · all ages · [tickets](https://www.etix.com/ticket/p/75840520/katey-bellville-album-release-saint-paul-amsterdam-bar-hall?partner_id=100) [info](https://events.amsterdambarandhall.com/event/katey-bellville-album-release/amsterdam-bar-hall/saint-paul-minnesota/) [spotify](https://open.spotify.com/artist/3hldNRvH5sHrHHgC5PvnUO)
 - **Nick Jordan & Dick Danaher** · 18:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/)
+- **Phine & Friends** · 18:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **The Squirez w/ Ben Vogel, The Migration** · 18:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/the-squirez/)
 - **Abstentions** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-abstentions-1-10-2027)
 - **Bizhiki** · 19:00 · Dakota Jazz Club, Minneapolis · rock/indie · $35.77+ · [info](https://www.dakotacooks.com/event/bizhiki-jan10-2027/) [spotify](https://open.spotify.com/artist/7HkpufNaf4f69MkyBhUJ5d)
 - **BRAINGIVER: Life Is A Blessing That Ends (feat. Young Dervish)** · 19:00 · Berlin, Minneapolis · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-2)
 - **Emmy Woods and friends** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb)
 - **Charlie Parr w/ Tony Polecastro** · 19:30 · Turf Club, St. Paul · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk2/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
+- **Shotgun Ragtime Band** · 20:00 · Driftwood Char Bar, Minneapolis · country/folk/Americana · [info](https://driftwoodcharbar.com/)
 - **Sunday Trad Session** · 20:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-10)
 - **Afrodisia** · 21:00 · Icehouse, Minneapolis · unknown · $10 adv / $15 door · 21+ · every other Sunday · residency · [tickets](https://tix.gobo.show/events/event/ICPOKlLRAXe6fhWa2l3w/dates/T33WTBZMrfN2nsbmt6zw?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-20270110) [info](https://www.icehousempls.com/shows/every-sunday-night-obi-original-and-the-black-atlantics-2/) [spotify](https://open.spotify.com/artist/7C5rI47FzjSP8kYSStjE3X)
+- **Dr. Mambo's Combo** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **Katseye** · 20:00 · Target Center, Minneapolis · pop · $127.05 · POSTPONED · [tickets](https://www.ticketmaster.com/katseye-the-wildworld-tour-minneapolis-minnesota-01-10-2027/event/060064ACF981D91C) [info](https://www.targetcenter.com/events/detail/katseye) [spotify](https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn)
 
 ## Monday, January 11, 2027
@@ -292,8 +305,10 @@
 - **Toronzo Cannon** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $30.62+ · [info](https://www.dakotacooks.com/event/toronzo-cannon-jan12-2027/) [spotify](https://open.spotify.com/artist/0zqygsU5SAxzfK5hop7As6)
 - **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-12?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270112) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-2/)
 - **MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters** · 19:00 · MetroNOME Brewery, St. Paul · unknown · FREE Concert · [info](https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/)
+- **St. Dominic's Trio** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv)
 - **Red Eye Ruby w/ Amanda Standalone, Roshambo** · 21:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
 - **The Bite** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/the-bite/)
+- **International Reggae Allstars** · 21:30 · Bunker's, Minneapolis · reggae/ska · [info](https://bunkersmusic.com/calendar)
 
 ## Wednesday, January 13, 2027
 
@@ -306,6 +321,7 @@
 - **Nü Müsiq: Lady Midnight w/ White Dune** · 20:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/NZftenO8ktf7nhgEAlTd/dates/AdOPyQe6JCcGH8NKdv2U?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lady-midnight-20270113) [info](https://www.icehousempls.com/shows/nu-musiq-lady-midnight-w-white-dune/)
 - **Rabbit By Owl Light w/ Alone-A, Paul Christian** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/rabbit-by-owl/)
 - **Tin Can Telephone** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr)
+- **Twine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Thursday, January 14, 2027
 
@@ -317,12 +333,14 @@
 - **Those Medley Kids** · 19:00 · Dakota Jazz Club, Minneapolis · rock/indie · $35.77+ · [tickets](https://www.etix.com/ticket/p/55659799/those-medley-kidscomplete-album-series-minneapolis-dakota) [info](https://www.dakotacooks.com/event/those-medley-kids-perform-fragile-jan14-2027/)
 - **32nd Street Jazz present Legends of Jazz Piano (minus the piano!)** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/)
 - **KayCyy** · 19:00 · Berlin, Minneapolis · unknown · $25 ADV / $30 DOS · [info](https://www.berlinmpls.com/calendar/kaycyy-january-2027)
+- **The Desire Store** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Portugal. The Man w/ Anthony Green** · 20:00 · First Avenue, Minneapolis · rock/indie · 18+ · [tickets](https://www.axs.com/events/1676775/portugal-the-man-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-portugal-the-man/) [spotify](https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T)
 - **Audrey Q w/ Ted Godbout’s Janus Ensemble** · 20:00 · Icehouse, Minneapolis · pop · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13805/2027-01-14?utm_source=icehousempls.com&utm_medium=website&utm_campaign=audrey-q-ted-godbouts-janus-ensemble-20270114) [info](https://www.icehousempls.com/shows/audrey-q-ted-godbouts-janus-ensemble/) [spotify](https://open.spotify.com/artist/48PT8mpQTyGdb5NvVV7hA4)
 - **shrimp olympics LP Release w/ Muun Bato, MüLLET** · 20:00 · Turf Club, St. Paul · unknown · 21+ · [tickets](https://www.axs.com/events/1695438/shrimp-olympics-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-shrimp-olympics/)
 - **Toadstool w/ Yellow Roses, Aphid** · 20:00 · 7th St Entry, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1730990/toadstool-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-toadstool/)
 - **Late Night Irish w/ Dáithí Sproule, Danny Diamond, Norah Rendell!** · 20:30 · Waldmann Brewery, St. Paul · Celtic/Irish · [info](https://waldmannbrewery.com/news-events/)
 - **Jon Busker w/ Ski Club, Cain, Co.** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/jon-busker-w-ski-club-cain-co/)
+- **JayBee & the Routine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **The Daily Norm** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/thedailynorm1586?xtok=MXY0YnN2aWE0Mnp4Yg==) [spotify](https://open.spotify.com/artist/0BFq7UBq3Nqz3AlBTpRhCE)
 
 ## Friday, January 15, 2027
@@ -343,6 +361,7 @@
 - **Checkered Future** · 19:00 · Excelsior Brewing, Excelsior · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 - **Kid Dakota** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-kid-dakota-3/) [spotify](https://open.spotify.com/artist/3JcR6CNZ9T6YSBoJngBQ7p)
 - **Lyles Tree** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-lyles-tree-1-15-2027) [spotify](https://open.spotify.com/artist/2s9mHGmMIES3mXuUWkr36w)
+- **The Strolling Clones** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Lost Golden Toads** · 19:30 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/lost-golden-toads-3/)
 - **Matty Harris Quartet** · 19:30 · Berlin, Minneapolis · jazz/blues · $15 · [info](https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027)
 - **The Gated Community** · 19:30 · Animales Barbeque, Minneapolis · unknown · [info](https://animalesbbq.com/calendar/the-gated-community-january-2027) [spotify](https://open.spotify.com/artist/09RQSohdFUOs9xRp6JXJcv)
@@ -356,7 +375,9 @@
 - **Caribbean Night** · 21:00 · Uptown VFW, Minneapolis · unknown · [tickets](https://app.opendate.io/e/caribbean-night-january-15-2027-822859?default_theme=true) [info](https://app.opendate.io/e/caribbean-night-january-15-2027-822859?default_theme=true)
 - **EssJay’s Raw A$$ Variety Show** · 21:00 · Icehouse, Minneapolis · unknown · $18 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/m0cnF8vlHORIrlZ3ocrZ/dates/aBigdQKMtT5o040EsykN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=essjay-theafrocentricratchet-20270115) [info](https://www.icehousempls.com/shows/essjays-raw-a-variety-show/)
 - **DD & Company** · 21:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/dd-company/?lre_date=2027-01-15)
+- **The Comebacks** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Wvlves w/ Astronomy Town, Shadow Hex** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/wvlves-w-astronomy-town-shadow-hex/)
+- **70's Magic Sunshine Band** · 21:30 · Bunker's, Minneapolis · rock/indie · [info](https://bunkersmusic.com/calendar)
 
 ## Saturday, January 16, 2027
 
@@ -372,6 +393,7 @@
 - **Thouxanbanfauni w/ Diego Money** · 19:00 · Underground Music Venue, Minneapolis · hip-hop/R&B · $40 · [tickets](https://www.eventbrite.com/e/2004175508898?aff=ebdijbjambase&utm_source=jambase) [info](https://www.jambase.com/show/thouxanbanfauni-underground-music-venue-event-space-20270116) [spotify](https://open.spotify.com/artist/1O8X4zxUh4AdAPFttOTlLr)
 - **Gathering Darkness IV** · 19:00 · Uptown VFW, Minneapolis · unknown · [tickets](https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613?default_theme=true) [info](https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613?default_theme=true)
 - **Regulator Watts** · 19:00 · Zhora Darling, Minneapolis · unknown · $25.38 · [tickets](https://link.dice.fm/wc3913577b5d?utm_source=jambase) [info](https://dice.fm/event/6af7abc0f8e0850001c81273) [spotify](https://open.spotify.com/artist/0f25FkcqlNxQjUtlq05BQ5)
+- **Andy Lindquist** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Porchlight Trio** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-porchlight-trio-2/)
 - **Ryan Stevenson and Presence Music** · 19:00 · Heart of the City, Anoka · unknown · [info](https://heartofthecity.org/go/events/6825175?feature_id=480644&occurrence_id=789689280&popup=1)
 - **Saturday Night Jazz – S1 E3 – Marianna Trench** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-s1-e3-marianna-trench/)
@@ -390,7 +412,9 @@
 - **Crimewave: A Goth, Post-Punk & Darkwave Party** · 21:00 · Fine Line, Minneapolis · metal/punk · 18+ · dj night · [tickets](https://www.axs.com/events/1672946/crimewave-a-goth-post-punk-darkwave-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-crimewave/)
 - **Richard Finger** · 21:00 · Skyway Theatre, Minneapolis · unknown · [info](https://www.songkick.com/concerts/43534045-richard-finger-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6RpTSnRCbiGgArzdMeklj7)
 - **JET LAG – Bakarii’s Homecoming w/ EP Release Party** · 21:00 · Icehouse, Minneapolis · unknown · $18 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/V8kOTvWxFCKaryI0x0V1/dates/XZl7gLOWNJMZ6Ry1zTx7?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ozone-creations-20270116) [info](https://www.icehousempls.com/shows/ozone-creations-presents-jet-lag-bakariis-homecoming-ep-release-party/)
+- **Canadian Girlfriend** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **ERRL w/ Witch Tree, Northern Hammer** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/)
+- **R-Factor** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **Hoang w/ Free Entry 21+ Til 10:30Pm** · 22:00 · Myth Live, Maplewood · unknown · $26.33 · [tickets](https://www.etix.com/ticket/p/78213879/hoang-wtwlght-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/hoang-w-twlght/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/2KjxvxgJvbwweNVRMSuIRG)
 - **Not That Innocent (2000's Party)** · 22:00 · Green Room, Minneapolis · unknown · 21+ · dj night · [tickets](https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877) [info](https://www.greenroommn.com/events#/events/208329)
 - **The Del-Viles w/ Robyn Jamner, Gill Weather** · 22:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/thedelviles?vrfl=MWRscTRmNnczYmt3eA==)
@@ -407,13 +431,16 @@
 - **Martin Dosh w/ Jeremy Ylvisaker, Jake Baldwin Quartet, Chris Thomson, Bryan Nichols** · 17:30 · Dakota Jazz Club, Minneapolis · unknown · [info](https://www.songkick.com/concerts/43591543-martin-dosh-at-dakota?utm_medium=organic&utm_source=microformat)
 - **Dan Schwartz and Nick Salisbury** · 18:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/)
 - **January Heat Wave** · 18:00 · Pilllar Forum, Minneapolis · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-january-heat-wave-1-17-2027)
+- **Phine & Friends** · 18:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **The Larry Schaefer Memorial Orchestra w/ Dosh (Martin Dosh)** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $25.47+ · [tickets](https://www.dakotacooks.com/series/martin-dosh/presents-the-larry-schaefer-memorial-orchestra/2027-01-17/) [info](https://www.dakotacooks.com/series/martin-dosh/presents-the-larry-schaefer-memorial-orchestra/2027-01-17/)
 - **BRAINGIVER: Life Is A Blessing That Ends (feat. Andrew Broder)** · 19:00 · Berlin, Minneapolis · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-3)
 - **Switchyard** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt) [spotify](https://open.spotify.com/artist/14JC7ZFTnM4tbOOBiXhIjZ)
 - **Charlie Parr w/ Pieta Brown, Bass** · 19:30 · Turf Club, St. Paul · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk3/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 - **John Roseboro** · 19:30 · 7th St Entry, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1700584/john-roseboro-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-john-roseboro/)
 - **Meghan & Diane are TWIN** · 20:00 · Icehouse, Minneapolis · unknown · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/kEGaIfMtlcnutRyBIroV/dates/Iktl3PDEnKeBJ8AInlTp?utm_source=icehousempls.com&utm_medium=website&utm_campaign=diane-20270117) [info](https://www.icehousempls.com/shows/meghan-diane-are-twin/)
+- **Shotgun Ragtime Band** · 20:00 · Driftwood Char Bar, Minneapolis · country/folk/Americana · [info](https://driftwoodcharbar.com/)
 - **Sunday Trad Session** · 20:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-17)
+- **Dr. Mambo's Combo** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **eleven degenerates** · 22:30 · 331 Club, Minneapolis · unknown · [info](https://331club.com/)
 
 ## Monday, January 18, 2027
@@ -442,8 +469,10 @@
 - **New Band Night #46 w/ Piss With Style, Poule Dé Lüxe, Always Tired, The Gould Brothers Band** · 19:00 · Green Room, Minneapolis · unknown · 18+ · [tickets](https://tickets.venuepilot.com/e/new-band-night-47-2027-01-19-green-room-minneapolis-b3fc99) [info](https://www.greenroommn.com/events#/events/194941)
 - **Peter Asher w/ Jeremy Clyde** · 19:00 · Dakota Jazz Club, Minneapolis · pop · $58.43+ · [info](https://www.dakotacooks.com/series/peter-asher-jeremy-clyde/2027-01-19/) [spotify](https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5)
 - **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270119) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/)
+- **St. Dominic's Trio** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv)
 - **Basement Heros** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/basement-heros/)
 - **Red Eye Ruby w/ Spaceheaters, Jay McKinney’s Wild West Road Show** · 21:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+- **International Reggae Allstars** · 21:30 · Bunker's, Minneapolis · reggae/ska · [info](https://bunkersmusic.com/calendar)
 
 ## Wednesday, January 20, 2027
 
@@ -455,12 +484,14 @@
 - **Making Music w/ Chris Osgood** · 19:00 · Icehouse, Minneapolis · unknown · No cover · 18+ · [info](https://www.icehousempls.com/shows/making-music-with-chris-osgood/) [spotify](https://open.spotify.com/artist/3klr4JMA6ZmVTDD3QlUURd)
 - **Peter Asher w/ Jeremy Clyde** · 19:00 · Dakota Jazz Club, Minneapolis · pop · $58.43+ · [info](https://www.dakotacooks.com/series/peter-asher-jeremy-clyde/2027-01-20/) [spotify](https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5)
 - **Harold’s House Party on KFAI w/ Tony Cuchetti** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Jen Chorost** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Pop Wagner & Mumblin' Drew** · 19:00 · Waldmann Brewery, St. Paul · country/folk/Americana · [info](https://waldmannbrewery.com/news-events/)
 - **The Twin Cities Céilí Band** · 19:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2027-01-20)
 - **Zola Jesus ‘Flexural’ w/ Musicians of SPCO** · 19:00 · Berlin, Minneapolis · unknown · $45 · [info](https://www.berlinmpls.com/calendar/zola-jesus-january-2027) [spotify](https://open.spotify.com/artist/78OKNrjc3BvniYTqvpOp6P)
 - **Third Goodbye w/ Carhearts, Bajellian** · 20:00 · 7th St Entry, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1684719/third-goodbye-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-third-goodbye/) [spotify](https://open.spotify.com/artist/15Lp32lvCgAec5cIVH5AZU)
 - **Lord Jeremy w/ Boudin Blanc, Railroad Island** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/lords-of-the-universe/)
 - **The Matt Arthur Contraption** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ==)
+- **Twine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Thursday, January 21, 2027
 
@@ -470,12 +501,15 @@
 - **Unstable Shapes w/ American Motors (PA), Pre Language, TV for Dogs** · 18:30 · Zhora Darling, Minneapolis · unknown · $15.24 · [tickets](https://link.dice.fm/q1d787aebcf4?utm_source=jambase) [info](https://dice.fm/event/6b04db7019da470001572c95) [spotify](https://open.spotify.com/artist/15JJFCLSjGZvTmHWalSOA6)
 - **The Infidels** · 19:00 · Dakota Jazz Club, Minneapolis · rock/indie · $30.62+ · [tickets](https://www.dakotacooks.com/series/infidels/a-bob-dylan-tribute/2027-01-21/) [info](https://www.dakotacooks.com/series/infidels/a-bob-dylan-tribute/2027-01-21/)
 - **Kevin Gamble Quartet** · 19:00 · Berlin, Minneapolis · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027)
+- **Lowtown Cowpunks** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **The Peter Kogan Quintet** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/the-peter-kogan-quintet/)
 - **Jon Spencer** · 20:00 · 7th St Entry, Minneapolis · rock/indie · 18+ · [tickets](https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-jon-spencer/) [spotify](https://open.spotify.com/artist/5q6Nhg9lGUeSjODDdctHvN)
 - **The Night Shift w/ Jackson Hurst, Abha K., B n’ the Spice Cabinet** · 20:00 · Icehouse, Minneapolis · unknown · $18 adv / $24 door · 21+ · [tickets](https://tix.gobo.show/events/event/Gp2Xl38kmmmbPoVulb7Y/dates/XLJHAbkWjDliVyGqaN9H?utm_source=icehousempls.com&utm_medium=website&utm_campaign=b-n-the-spice-cabinet-20270121) [info](https://www.icehousempls.com/shows/the-night-shift-featuring-jackson-hurst-abha-k-b-n-the-spice-cabinet/)
 - **Dead Man Winter** · 20:15 · Turf Club, St. Paul · rock/indie · 21+ · [tickets](https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-dead-man-winter/) [spotify](https://open.spotify.com/artist/3S3wKbKQc3QdCKExlBBzxw)
 - **Late Night Irish w/ Mary Vanorny, Brian Miller, John McCormick!** · 20:30 · Waldmann Brewery, St. Paul · Celtic/Irish · [info](https://waldmannbrewery.com/news-events/)
+- **San Ardo** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Cross Pollination w/ Knife Emoj** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5)
+- **JayBee & the Routine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Friday, January 22, 2027
 
@@ -488,6 +522,7 @@
 - **The Mary Cutrufello Band** · 18:00 · White Squirrel, St. Paul · country/folk/Americana · [info](https://whitesquirrelbar.com/event/the-mary-cutrufello-band-5/)
 - **@ (At)** · 19:00 · 7th St Entry, Minneapolis · unknown · [info](https://www.jambase.com/show/at-7th-street-entry-20270122) [spotify](https://open.spotify.com/artist/7rvpfhTy1xCFFEEtmBFc53)
 - **Phishin’ In THE DEAD OF WINTER w/ China Rider, About To Run** · 19:00 · Hook and Ladder, Minneapolis · unknown · 21+ · [info](https://thehookmpls.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220)
+- **Ben Vogel & the Migration** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Colton Warren** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-colton-warren-6/) [spotify](https://open.spotify.com/artist/6yfT2hvhdehQdSMOZz8ewf)
 - **Kung Fu Hippies present An Evening of The Grateful Dead w/ Jason Dixon Line** · 19:30 · Parkway Theater, Minneapolis · unknown · $20 Advance / $25 At The Door · [tickets](https://www.etix.com/ticket/p/74375257/kung-fu-hippies-present-an-evening-of-the-grateful-dead-with-special-guest-jason-dixon-line-minneapolis-the-parkway-theater-minneapolismn) [info](https://theparkwaytheater.com/all-events/kung-fu-hippies-2027)
 - **Funk Friday w/ Big Fat Money** · 19:30 · Animales Barbeque, Minneapolis · unknown · [info](https://animalesbbq.com/calendar/funk-friday-big-fat-money-january-2027)
@@ -502,7 +537,9 @@
 - **House of Heavy w/ Metalcore Night** · 21:00 · Turf Club, St. Paul · unknown · 21+ · [tickets](https://www.axs.com/events/1632181/house-of-heavy-nu-metal-metalcore-night-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-house-of-heavy/) [spotify](https://open.spotify.com/artist/2rhAt6ujpEoKucvM3CWxOZ)
 - **PROMISCUOUS: A 2000's CLUB BANGERS THROWBACKS PARTY w/ Presented by PAUZ Presents** · 21:00 · Green Room, Minneapolis · unknown · 21+ · dj night · [tickets](https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1) [info](https://www.greenroommn.com/events#/events/203557)
 - **Pelicant w/ The Balcony, Boxmaker** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/pelicant-2/) [spotify](https://open.spotify.com/artist/4NZ5MAGwuqkeXJKbzrMMO2)
+- **Some Shitty Cover Band** · 21:00 · Bunker's, Minneapolis · rock/indie · [info](https://bunkersmusic.com/calendar)
 - **Wild Colonial Bhoys** · 21:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/wild-colonial-bhoys/?lre_date=2027-01-22) [spotify](https://open.spotify.com/artist/0aLUSuJgvQUUPKOJb9F4n4)
+- **Witness Trips** · 21:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Late Night Lounge: Drew Christopherson** · 21:30 · Berlin, Minneapolis · unknown · NO COVER · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-drew-christopherson-january-2027)
 - **Lettters w/ Deletist, The Mizar 5** · 22:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/letttersmusic?srtk=cDlqd3JmYjJzcmY0)
 
@@ -522,6 +559,7 @@
 - **Comehelpmae Minneapolis** · 19:00 · Underground Music Venue, Minneapolis · unknown · $28.57 · [tickets](https://dice.fm/event/6b11e995954484000155976f) [info](https://dice.fm/event/6b11e995954484000155976f)
 - **Amelia Day w/ Sarah Gross, Sunny K** · 19:00 · Zhora Darling, Minneapolis · unknown · $19.06 · [tickets](https://link.dice.fm/l0a6d7d467b9?utm_source=jambase) [info](https://dice.fm/event/6af7af69cf06d60001423f24) [spotify](https://open.spotify.com/artist/53DjiwdQhw5LbqB0LHDd5y)
 - **The Rolling Stoners** · 19:00 · Dakota Jazz Club, Minneapolis · rock/indie · $35.77+ · [info](https://www.dakotacooks.com/series/the-rolling-stoners/2027-01-23/)
+- **Jenny and The Betts** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Saturday Night Jazz @ MetroNOME – S1 E4** · 19:00 · MetroNOME Brewery, St. Paul · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e4/)
 - **Severio Mancieri** · 19:00 · 10K Brewing, Anoka · unknown · [info](https://10kbrew.com/event/live-music-severio-mancieri-5/)
 - **The Common Place** · 19:00 · Pilllar Forum, Minneapolis · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-the-common-place-1-23-2027) [spotify](https://open.spotify.com/artist/28yDeK3g1zxEV0hM7WXcc2)
@@ -540,6 +578,7 @@
 - **Candlelight: Favorite Anime Themes Lobby Dining open** · 20:45 · Granada Theater, Minneapolis · unknown · [tickets](https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984) [info](https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984)
 - **Chalant** · 21:00 · Green Room, Minneapolis · unknown · 18+ · [tickets](https://tickets.venuepilot.com/e/mi-casa-party-presents-chalant-2026-11-13-green-room-minneapolis-6302f7) [info](https://www.greenroommn.com/events#/events/188640)
 - **Venus Yevu w/ Merrick Henry, justHANO** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/venus-yevu-2/) [spotify](https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP)
+- **Chase & Ovation** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 - **ditch pigeon w/ ShugE, Mississippi ïMosaic** · 22:00 · 331 Club, Minneapolis · rock/indie · [info](https://www.instagram.com/ditchpigeon?psln=cjEwMG9lY2U5cjl3)
 - **Late Night Lounge: Kaya** · 22:30 · Berlin, Minneapolis · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/kaya-jan-2027)
 
@@ -554,6 +593,7 @@
 - **Cameron Wright w/ Ozone Creations** · 17:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/kqWp6oWH07Vlq5tN93Yq/dates/KNkOHItd51opZyAfmlmj?utm_source=icehousempls.com&utm_medium=website&utm_campaign=cameron-wright-20270124) [info](https://www.icehousempls.com/shows/cameron-wright-with-ozone-creations/)
 - **Hurricane Harold Trio** · 17:00 · Dubliner Pub, St. Paul · unknown · [info](https://thedublinerpub.com/show/hurricane-harold-trio/?lre_date=2027-01-24)
 - **Dan Rumsey** · 18:00 · Waldmann Brewery, St. Paul · unknown · [info](https://waldmannbrewery.com/news-events/)
+- **Phine & Friends** · 18:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **St Paul Mudsteppers** · 18:00 · White Squirrel, St. Paul · country/folk/Americana · [info](https://whitesquirrelbar.com/event/st-paul-mudsteppers/)
 - **Humbletown and Friends** · 18:30 · Celtic Junction, St. Paul · country/folk/Americana · $20.00 · [info](https://celticjunction.org/events/hunbletown-2027/)
 - **Society of Chemists w/ Heyarlo** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $30.62+ · [tickets](https://www.etix.com/ticket/p/85418675/society-of-chemists-heyarlo-minneapolis-dakota) [info](https://www.dakotacooks.com/series/society-of-chemists-heyarlo/2027-01-24/) [spotify](https://open.spotify.com/artist/06vtyMuggS4ebwf2L76nnk)
@@ -561,8 +601,10 @@
 - **The Real Chuck NORAD** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==) [spotify](https://open.spotify.com/artist/4MFh9xgWFLrVEFSt18J7MV)
 - **Charlie Parr w/ The Spine Stealers** · 19:30 · Turf Club, St. Paul · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk4/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 - **Colin Hay w/ Chris Trapper, DJ Jake Rudh - Night 1, DJ Jake Rudh** · 20:00 · The Cedar, Minneapolis · country/folk/Americana · [info](https://www.thecedar.org/events/colin-hay-night-1) [spotify](https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv)
+- **Shotgun Ragtime Band** · 20:00 · Driftwood Char Bar, Minneapolis · country/folk/Americana · [info](https://driftwoodcharbar.com/)
 - **Sunday Trad Session** · 20:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-24)
 - **Benny w/ Edgar Gonzalez, nbn&k5** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/benny/)
+- **Dr. Mambo's Combo** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Monday, January 25, 2027
 
@@ -585,12 +627,26 @@
 - **DL4** · 18:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/dl4-5/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
 - **Goldings - Bernstein - Stewart w/ Larry Goldings, Steven Bernstein, Bill Stewart** · 19:00 · Dakota Jazz Club, Minneapolis · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/series/goldings-bernstein-stewart-organ-trio/2027-01-26/)
 - **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/)
+- **St. Dominic's Trio** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/) [spotify](https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv)
 - **All The Above w/ Economic Headwinds, Sleepy Eye** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/all-the-above/)
 - **Red Eye Ruby w/ Twin Citizen, Smokin’ Joe** · 21:00 · 331 Club, Minneapolis · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+- **International Reggae Allstars** · 21:30 · Bunker's, Minneapolis · reggae/ska · [info](https://bunkersmusic.com/calendar)
 
 ## Wednesday, January 27, 2027
 
+- **Family Dinner w/ Doug, Sarah** · 18:00 · White Squirrel, St. Paul · country/folk/Americana · [info](https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-4/) [spotify](https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj)
+- **Tru Badour** · 18:30 · Pilllar Forum, Minneapolis · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-tru-badour-1-27-2027)
+- **Fabiola Méndez** · 19:00 · Dakota Jazz Club, Minneapolis · unknown · $35.77+ · [info](https://www.dakotacooks.com/series/fabiola-mendez/2027-01-27/)
+- **Harold’s House Party on KFAI w/ Gentlemen Dreadnaught** · 19:00 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Irish Diplomacy Wednesday** · 19:00 · Dubliner Pub, St. Paul · Celtic/Irish · [info](https://thedublinerpub.com/show/irish-diplomacy-wednesday/?lre_date=2027-01-27)
+- **John Pieter w/ Aaron Aye** · 19:00 · Berlin, Minneapolis · unknown · $22 ADV / $25 DOS · [info](https://www.berlinmpls.com/calendar/john-pieter-aaron-aye-january-2027)
+- **Sound Hounds** · 19:00 · Driftwood Char Bar, Minneapolis · unknown · [info](https://driftwoodcharbar.com/)
 - **Skerryvore** · 19:30 · Parkway Theater, Minneapolis · Celtic/Irish · $35 Advance / $40 At The Door · [tickets](https://link.dice.fm/zecf77abb14d) [info](https://theparkwaytheater.com/all-events/skerryvore-2027) [spotify](https://open.spotify.com/artist/0rvuzsIPX7eql9Iq8e8AUA)
+- **Roadkill Elegy: SpectacleCase w/ Embahn, Freaque** · 20:00 · Icehouse, Minneapolis · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14172/2027-01-27?utm_source=icehousempls.com&utm_medium=website&utm_campaign=spectaclecase-20270127) [info](https://www.icehousempls.com/shows/roadkill-elegy-spectaclecase-w-embahn-freaque/)
+- **Tara Clerkin** · 20:00 · 7th St Entry, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1629550/tara-clerkin-trio-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-tara-clerkin-trio/)
+- **Jared McCloud w/ Taylor Ray** · 21:00 · White Squirrel, St. Paul · unknown · [info](https://whitesquirrelbar.com/event/tba-5/)
+- **Lenz and Frenz** · 21:30 · 331 Club, Minneapolis · unknown · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
+- **Twine** · 21:30 · Bunker's, Minneapolis · unknown · [info](https://bunkersmusic.com/calendar)
 
 ## Thursday, January 28, 2027
 
@@ -961,5 +1017,10 @@
 
 - **Isaac Brock w/ Kevin Morby** · 20:00 · Fitzgerald Theater, St. Paul · rock/indie · [info](https://www.jambase.com/show/isaac-brock-fitzgerald-theater-20270323) [spotify](https://open.spotify.com/artist/5wELYBathlnqivJfG5ddWw)
 - **Mr. Brock of Modest Mouse w/ Kevin Morby (solo)** · 20:00 · Fitzgerald Theater, St. Paul · rock/indie · all ages · [tickets](https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater) [info](https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/)
+
+## Wednesday, March 24, 2027
+
+- **The Funeral Portrait w/ Archers, Creeper, If Not for Me, FKA Rayne** · 16:00 · Varsity Theater, Minneapolis · unknown · $42.35 · [tickets](https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation) [info](https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation)
+- **The Mary Wallopers** · 20:00 · Fine Line, Minneapolis · unknown · 18+ · [tickets](https://www.axs.com/events/1542706/the-mary-wallopers-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-the-mary-wallopers/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

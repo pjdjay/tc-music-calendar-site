@@ -1,11 +1,7 @@
 # Dubliner Pub (St. Paul): upcoming shows
 
-32 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+32 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **The Twin Cities Céilí Band** · 19:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2026-12-30)
 
 ## Thursday, December 31, 2026
 
@@ -97,5 +93,9 @@
 - **The Ladies Music Club** · 15:00 · unknown · [info](https://thedublinerpub.com/show/the-ladies-music-club/?lre_date=2027-01-24)
 - **Hurricane Harold Trio** · 17:00 · unknown · [info](https://thedublinerpub.com/show/hurricane-harold-trio/?lre_date=2027-01-24)
 - **Sunday Trad Session** · 20:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-24)
+
+## Wednesday, January 27, 2027
+
+- **Irish Diplomacy Wednesday** · 19:00 · Celtic/Irish · [info](https://thedublinerpub.com/show/irish-diplomacy-wednesday/?lre_date=2027-01-27)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

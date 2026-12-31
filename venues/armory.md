@@ -1,11 +1,7 @@
 # Armory (Minneapolis): upcoming shows
 
-8 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+7 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **Marshmello** · 21:00 · electronic · $87.15 · [tickets](https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello) [info](https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello) [spotify](https://open.spotify.com/artist/64KEffDW9EtZ1y2vBYgq8T)
 
 ## Thursday, December 31, 2026
 

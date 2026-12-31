@@ -1,32 +1,14 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Turf Club",
  "city": "St. Paul",
- "count": 21,
+ "count": 20,
  "shows": [
-  {
-   "id": "4a43aa243b48",
-   "headliner": "All Tomorrow's Petty",
-   "openers": [
-    "Thomas Sticha",
-    "DJ Katie Thornton"
-   ],
-   "date": "2026-12-30",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/"
-  },
   {
    "id": "3d2951e32e24",
    "headliner": "All Tomorrow's Petty",

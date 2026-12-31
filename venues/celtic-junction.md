@@ -1,6 +1,6 @@
 # Celtic Junction (St. Paul): upcoming shows
 
-4 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+4 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Monday, January 4, 2027

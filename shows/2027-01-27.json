@@ -1,13 +1,112 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-27",
- "count": 1,
+ "count": 13,
  "shows": [
+  {
+   "id": "7beb2b293082",
+   "headliner": "Family Dinner",
+   "openers": [
+    "Doug",
+    "Sarah"
+   ],
+   "date": "2027-01-27",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-4/",
+   "spotify": "https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj"
+  },
+  {
+   "id": "9635317b6142",
+   "headliner": "Tru Badour",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "Advance $10 Day of Show $12",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-tru-badour-1-27-2027"
+  },
+  {
+   "id": "06d7a66427f1",
+   "headliner": "Fabiola Méndez",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$35.77+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/fabiola-mendez/2027-01-27/"
+  },
+  {
+   "id": "a02190d8f8f1",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Gentlemen Dreadnaught"
+   ],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "1e6d2f439f5a",
+   "headliner": "Irish Diplomacy Wednesday",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/irish-diplomacy-wednesday/?lre_date=2027-01-27"
+  },
+  {
+   "id": "5e5771e21758",
+   "headliner": "John Pieter",
+   "openers": [
+    "Aaron Aye"
+   ],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$22 ADV / $25 DOS",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/john-pieter-aaron-aye-january-2027"
+  },
+  {
+   "id": "ab7db4be3704",
+   "headliner": "Sound Hounds",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
   {
    "id": "724f24b94648",
    "headliner": "Skerryvore",
@@ -23,6 +122,80 @@
    "tickets": "https://link.dice.fm/zecf77abb14d",
    "source": "https://theparkwaytheater.com/all-events/skerryvore-2027",
    "spotify": "https://open.spotify.com/artist/0rvuzsIPX7eql9Iq8e8AUA"
+  },
+  {
+   "id": "44fd52151c6d",
+   "headliner": "Roadkill Elegy: SpectacleCase",
+   "openers": [
+    "Embahn",
+    "Freaque"
+   ],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/14172/2027-01-27?utm_source=icehousempls.com&utm_medium=website&utm_campaign=spectaclecase-20270127",
+   "source": "https://www.icehousempls.com/shows/roadkill-elegy-spectaclecase-w-embahn-freaque/"
+  },
+  {
+   "id": "4a18ae0285b9",
+   "headliner": "Tara Clerkin",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1629550/tara-clerkin-trio-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-tara-clerkin-trio/"
+  },
+  {
+   "id": "54c4efee6752",
+   "headliner": "Jared McCloud",
+   "openers": [
+    "Taylor Ray"
+   ],
+   "date": "2027-01-27",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-28",
+   "source": "https://whitesquirrelbar.com/event/tba-5/"
+  },
+  {
+   "id": "48d1cb0b0ea9",
+   "headliner": "Lenz and Frenz",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
+  },
+  {
+   "id": "33538c7716c9",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

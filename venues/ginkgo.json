@@ -1,26 +1,14 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Ginkgo",
  "city": "St. Paul",
- "count": 4,
+ "count": 3,
  "shows": [
-  {
-   "id": "4fc5b3fc6803",
-   "headliner": "Song Swap - Neal Dimick and Paul Vance",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "18:00",
-   "venue": "Ginkgo",
-   "venue_slug": "ginkgo",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/song-swap-neal-dimick-and-paul-vance/"
-  },
   {
    "id": "be3b56b9c23e",
    "headliner": "Poor John Candy",

@@ -1,6 +1,6 @@
 # 7th St Entry (Minneapolis): upcoming shows
 
-15 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+16 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026
@@ -56,5 +56,9 @@
 ## Saturday, January 23, 2027
 
 - **Call Me Fritz w/ Syncline, The Daüggers** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1706348/call-me-fritz-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-call-me-fritz/) [spotify](https://open.spotify.com/artist/3LdzV1mN1MxIZ9guiq7TCo)
+
+## Wednesday, January 27, 2027
+
+- **Tara Clerkin** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1629550/tara-clerkin-trio-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-tara-clerkin-trio/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

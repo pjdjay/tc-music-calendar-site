@@ -1,213 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
- "count": 713,
+ "count": 771,
  "shows": [
-  {
-   "id": "50fcac2a0d10",
-   "headliner": "Quarter Moon Extravaganza",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "18:00",
-   "venue": "Amsterdam Bar & Hall",
-   "venue_slug": "amsterdam-bar-hall",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "doors_time": "17:30",
-   "age": "all_ages",
-   "source": "https://events.amsterdambarandhall.com/event/quarter-moon-extravaganza/amsterdam-bar-hall/saint-paul-minnesota/"
-  },
-  {
-   "id": "16ca3a7e4260",
-   "headliner": "Jesse Edward and the Drowners",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/"
-  },
-  {
-   "id": "4fc5b3fc6803",
-   "headliner": "Song Swap - Neal Dimick and Paul Vance",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "18:00",
-   "venue": "Ginkgo",
-   "venue_slug": "ginkgo",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/song-swap-neal-dimick-and-paul-vance/"
-  },
-  {
-   "id": "c38900dd92f9",
-   "headliner": "A New Years Eve Eve Evening",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "18:30",
-   "venue": "Pilllar Forum",
-   "venue_slug": "pilllar-forum",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "price": "Advance $15 Day of Show $5-20",
-   "is_free": false,
-   "source": "https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026"
-  },
-  {
-   "id": "785596c20642",
-   "headliner": "The New Standards",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "19:00",
-   "venue": "Dakota Jazz Club",
-   "venue_slug": "dakota-jazz-club",
-   "city": "Minneapolis",
-   "genre": "jazz/blues",
-   "price": "$41.95+",
-   "is_free": false,
-   "tickets": "https://www.etix.com/ticket/p/88661099/the-new-standards-preeners-eve-show-minneapolis-dakota",
-   "source": "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/1/",
-   "spotify": "https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI"
-  },
-  {
-   "id": "ae73cee32761",
-   "headliner": "Carpel / Hurtado / Kaviraj: Ballads, Mostly",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "19:00",
-   "venue": "Berlin",
-   "venue_slug": "berlin",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "price": "$15",
-   "is_free": false,
-   "source": "https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026"
-  },
-  {
-   "id": "b561d4e642e7",
-   "headliner": "Harold’s House Party on KFAI",
-   "openers": [
-    "Mumblin’ Drew’s Old Fangled Orchestrators"
-   ],
-   "date": "2026-12-30",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/profile.php?id=100063582730118"
-  },
-  {
-   "id": "ab9996df991a",
-   "headliner": "The Twin Cities Céilí Band",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "19:00",
-   "venue": "Dubliner Pub",
-   "venue_slug": "dubliner-pub",
-   "city": "St. Paul",
-   "genre": "Celtic/Irish",
-   "source": "https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2026-12-30"
-  },
-  {
-   "id": "cd0fa617d068",
-   "headliner": "🎶 Live Music This Wednesday - Berette McNaught 🎶",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "19:00",
-   "venue": "Troubadour",
-   "venue_slug": "troubadour",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://troubadourwinebar.com/events"
-  },
-  {
-   "id": "85b4726ef221",
-   "headliner": "The Jake and Josie Show",
-   "openers": [
-    "Full Band!"
-   ],
-   "date": "2026-12-30",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "4a43aa243b48",
-   "headliner": "All Tomorrow's Petty",
-   "openers": [
-    "Thomas Sticha",
-    "DJ Katie Thornton"
-   ],
-   "date": "2026-12-30",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/"
-  },
-  {
-   "id": "479346c94b2d",
-   "headliner": "Soul Town Sounds: Winter Soulstice",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "20:00",
-   "venue": "Icehouse",
-   "venue_slug": "icehouse",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "price": "$15 adv / $20 door",
-   "is_free": false,
-   "age": "21+",
-   "tickets": "https://tix.gobo.show/events/event/pFnmkRZVF28MAV30dQNk/dates/9ZbJdHqpYI54vblRphqG?utm_source=icehousempls.com&utm_medium=website&utm_campaign=jada-brown-20261230",
-   "source": "https://www.icehousempls.com/shows/soul-town-sounds-winter-soulstice/"
-  },
-  {
-   "id": "5fb472b640de",
-   "headliner": "Marshmello",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "21:00",
-   "venue": "Armory",
-   "venue_slug": "armory",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "price": "$87.15",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello",
-   "source": "https://www.livenation.com/event/vv17bZ_4GkMY9mOa/marshmello",
-   "spotify": "https://open.spotify.com/artist/64KEffDW9EtZ1y2vBYgq8T"
-  },
-  {
-   "id": "994af886e425",
-   "headliner": "The New Standards",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "21:00",
-   "venue": "Dakota Jazz Club",
-   "venue_slug": "dakota-jazz-club",
-   "city": "Minneapolis",
-   "genre": "jazz/blues",
-   "price": "$41.95+",
-   "is_free": false,
-   "source": "https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/",
-   "spotify": "https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI"
-  },
   {
    "id": "d649c2f49a4e",
    "headliner": "Chris’s 40th!",
@@ -224,18 +23,6 @@
    "genre": "unknown",
    "end_date": "2026-12-31",
    "source": "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/"
-  },
-  {
-   "id": "02d3df37d90d",
-   "headliner": "Lenz and Frenz",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
   },
   {
    "id": "37a7c7d47b27",
@@ -274,6 +61,18 @@
    "genre": "unknown",
    "source": "https://www.jambase.com/show/yookie-skyway-theatre-20261231",
    "spotify": "https://open.spotify.com/artist/26RHyTSsP5JoS4udf8txU5"
+  },
+  {
+   "id": "137d4e30b321",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": null,
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "9c6d7b164f97",
@@ -430,6 +229,19 @@
    "tickets": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "source": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "spotify": "https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj"
+  },
+  {
+   "id": "fb608f40de70",
+   "headliner": "Lodge",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/3Sc4hrWkfwR5x50iwU6pq3"
   },
   {
    "id": "67a8f516e246",
@@ -715,6 +527,19 @@
    "source": "https://whitesquirrelbar.com/event/circle-circle/"
   },
   {
+   "id": "0bf0f315fda0",
+   "headliner": "The Lost Marbles",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/42PwO0rL0v65R3jC6lghZf"
+  },
+  {
    "id": "96b6588664de",
    "headliner": "Tim On Tap",
    "openers": [],
@@ -926,6 +751,30 @@
    "is_free": false,
    "source": "https://www.pilllar.com/collections/tickets/products/music-elijah-1-1-2027",
    "spotify": "https://open.spotify.com/artist/2khsUR01VIAut0HXZUh5Gy"
+  },
+  {
+   "id": "9e4f6818b701",
+   "headliner": "System 13",
+   "openers": [],
+   "date": "2027-01-01",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
+   "id": "47494e94da46",
+   "headliner": "Fighting The Urge",
+   "openers": [],
+   "date": "2027-01-01",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "da5dd825981c",
@@ -1145,6 +994,30 @@
    "spotify": "https://open.spotify.com/artist/3RDl7kNfhB72Ojsc2qiyfy"
   },
   {
+   "id": "74ed97971f73",
+   "headliner": "Creekside Ruffians",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
+   "id": "6d5d78b7b3e9",
+   "headliner": "Fr/end",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "47158d23523a",
    "headliner": "Happy 2 Year",
    "openers": [],
@@ -1170,6 +1043,18 @@
    "city": "Anoka",
    "genre": "unknown",
    "source": "https://10kbrew.com/event/live-music-josh-kailey-clutter/"
+  },
+  {
+   "id": "57d19f5e3ccf",
+   "headliner": "Mainstreet Freefall",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "2cb95eace2b8",
@@ -1332,6 +1217,18 @@
    "spotify": "https://open.spotify.com/artist/2nLis9wk36AJSOztIZabAR"
   },
   {
+   "id": "3966b9e039f3",
+   "headliner": "High & Mighty",
+   "openers": [],
+   "date": "2027-01-02",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
    "id": "57b85da3840a",
    "headliner": "Rocko Live",
    "openers": [],
@@ -1458,6 +1355,18 @@
    "source": "https://thedublinerpub.com/show/mary-k-the-realistix/?lre_date=2027-01-03"
   },
   {
+   "id": "7cada67acef6",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "02bba97830e3",
    "headliner": "Sarah Morris and Lars-Erik Larson",
    "openers": [],
@@ -1569,6 +1478,18 @@
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
+   "id": "1304a26d7284",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "f62a64300d2e",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -1594,6 +1515,18 @@
    "genre": "unknown",
    "end_date": "2027-01-04",
    "source": "https://whitesquirrelbar.com/event/ursa-minor-2/"
+  },
+  {
+   "id": "2cd73d847ba6",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "d7bcf25dbfda",
@@ -1632,6 +1565,20 @@
    "city": "St. Paul",
    "genre": "country/folk/Americana",
    "source": "https://celticjunction.org/events/monday-night-square-dance/2027-01-04-1900/"
+  },
+  {
+   "id": "ab9cdc081004",
+   "headliner": "Acousti Jam",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every first Monday",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "123cfdb00445",
@@ -1875,6 +1822,19 @@
    "source": "https://metronomebrewery.com/live-music/red-planet-25/2027-01-05/"
   },
   {
+   "id": "a23da1fcf380",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "638b40e64d9f",
    "headliner": "Tuesday Nights",
    "openers": [
@@ -1920,6 +1880,18 @@
    "genre": "unknown",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
+  },
+  {
+   "id": "422da9cefccb",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "9c453795b81c",
@@ -1976,6 +1948,18 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "8ba24c079e1b",
+   "headliner": "Played by Humans",
+   "openers": [],
+   "date": "2027-01-06",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "4caafba699d7",
@@ -2051,6 +2035,18 @@
    "spotify": "https://open.spotify.com/artist/4YH1TzyCv4X0fg1WTLRjWF"
   },
   {
+   "id": "f285d59e8364",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-06",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
    "id": "3a45ff390e8f",
    "headliner": "Pop Wagner",
    "openers": [],
@@ -2118,6 +2114,18 @@
    "city": "St. Paul",
    "genre": "jazz/blues",
    "source": "https://metronomebrewery.com/live-music/league-night-free-2/"
+  },
+  {
+   "id": "740357863590",
+   "headliner": "Ma Pickles & The Family Jars",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "c51e594ca169",
@@ -2226,6 +2234,18 @@
    "end_date": "2027-01-08",
    "source": "https://whitesquirrelbar.com/event/sela-runn/",
    "spotify": "https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB"
+  },
+  {
+   "id": "107b88d0c240",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "cc12247b74b4",
@@ -2463,6 +2483,18 @@
    "source": "https://www.pilllar.com/collections/tickets/products/music-scallion-crew-1-8-2027"
   },
   {
+   "id": "6090a48696cf",
+   "headliner": "The OutCats",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "fa34eeb1ddf4",
    "headliner": "The Modern Era",
    "openers": [
@@ -2659,6 +2691,18 @@
    "source": "https://thedublinerpub.com/show/gavin-strappe/?lre_date=2027-01-08"
   },
   {
+   "id": "35111df09876",
+   "headliner": "Jessica Forsythe",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "abeba2917b4c",
    "headliner": "Steady Range",
    "openers": [],
@@ -2671,6 +2715,18 @@
    "end_date": "2027-01-09",
    "source": "https://whitesquirrelbar.com/event/steady-range/",
    "spotify": "https://open.spotify.com/artist/2YkjRKgDfYiI7Dt5oNhkUd"
+  },
+  {
+   "id": "e2837a46b44d",
+   "headliner": "The Good the Bad & the Funky",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "2248767d21f2",
@@ -2906,6 +2962,18 @@
    "city": "St. Paul",
    "genre": "jazz/blues",
    "source": "https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e2/"
+  },
+  {
+   "id": "5af2304f081c",
+   "headliner": "The Wreck",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "dd98c76fc223",
@@ -3146,6 +3214,30 @@
    "spotify": "https://open.spotify.com/artist/7GUYYXZ1NVNPA1jiDCxZ8f"
   },
   {
+   "id": "c20875635ddd",
+   "headliner": "Alex Rossi",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
+   "id": "db348d93190a",
+   "headliner": "Dude Bods",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "21:30",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "8e748d2dba19",
    "headliner": "C*NT O'CLOCK: Club Transformers",
    "openers": [],
@@ -3314,6 +3406,18 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
+   "id": "2428e907db64",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "144e7b20cfa8",
    "headliner": "The Squirez",
    "openers": [
@@ -3403,6 +3507,18 @@
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
+   "id": "d3b23bec8ac5",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "8c6f9df3161f",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -3433,6 +3549,18 @@
    "tickets": "https://tix.gobo.show/events/event/ICPOKlLRAXe6fhWa2l3w/dates/T33WTBZMrfN2nsbmt6zw?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-20270110",
    "source": "https://www.icehousempls.com/shows/every-sunday-night-obi-original-and-the-black-atlantics-2/",
    "spotify": "https://open.spotify.com/artist/7C5rI47FzjSP8kYSStjE3X"
+  },
+  {
+   "id": "af3ed5a22dc5",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "bfc8215ccfb9",
@@ -3687,6 +3815,19 @@
    "source": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
   },
   {
+   "id": "715c431d8e74",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "3130101ce5ec",
    "headliner": "Red Eye Ruby",
    "openers": [
@@ -3714,6 +3855,18 @@
    "genre": "unknown",
    "end_date": "2027-01-13",
    "source": "https://whitesquirrelbar.com/event/the-bite/"
+  },
+  {
+   "id": "78f373090fd1",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "8a5c6d154c3d",
@@ -3852,6 +4005,18 @@
    "source": "https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr"
   },
   {
+   "id": "0223971dc3b6",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
    "id": "2659ea0f2d47",
    "headliner": "Jake La Botz",
    "openers": [],
@@ -3964,6 +4129,18 @@
    "source": "https://www.berlinmpls.com/calendar/kaycyy-january-2027"
   },
   {
+   "id": "88b1e28c914b",
+   "headliner": "The Desire Store",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "074af3b93706",
    "headliner": "Portugal. The Man",
    "openers": [
@@ -4069,6 +4246,18 @@
    "genre": "unknown",
    "end_date": "2027-01-15",
    "source": "https://whitesquirrelbar.com/event/jon-busker-w-ski-club-cain-co/"
+  },
+  {
+   "id": "95c7b2dd52ef",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "14736e4c2187",
@@ -4309,6 +4498,18 @@
    "spotify": "https://open.spotify.com/artist/2s9mHGmMIES3mXuUWkr36w"
   },
   {
+   "id": "84fc3529d7cd",
+   "headliner": "The Strolling Clones",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "a4eb65799b5e",
    "headliner": "Lost Golden Toads",
    "openers": [],
@@ -4508,6 +4709,18 @@
    "source": "https://thedublinerpub.com/show/dd-company/?lre_date=2027-01-15"
   },
   {
+   "id": "c76ac946a97c",
+   "headliner": "The Comebacks",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "fff0370043db",
    "headliner": "Wvlves",
    "openers": [
@@ -4522,6 +4735,18 @@
    "genre": "unknown",
    "end_date": "2027-01-16",
    "source": "https://whitesquirrelbar.com/event/wvlves-w-astronomy-town-shadow-hex/"
+  },
+  {
+   "id": "9ba57ba54345",
+   "headliner": "70's Magic Sunshine Band",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "71fe5e867132",
@@ -4711,6 +4936,18 @@
    "tickets": "https://link.dice.fm/wc3913577b5d?utm_source=jambase",
    "source": "https://dice.fm/event/6af7abc0f8e0850001c81273",
    "spotify": "https://open.spotify.com/artist/0f25FkcqlNxQjUtlq05BQ5"
+  },
+  {
+   "id": "7947adeb4511",
+   "headliner": "Andy Lindquist",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "5b66da964c3e",
@@ -4988,6 +5225,18 @@
    "source": "https://www.icehousempls.com/shows/ozone-creations-presents-jet-lag-bakariis-homecoming-ep-release-party/"
   },
   {
+   "id": "09cc6104b1aa",
+   "headliner": "Canadian Girlfriend",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "debcf2bcbd0b",
    "headliner": "ERRL",
    "openers": [
@@ -5002,6 +5251,18 @@
    "genre": "unknown",
    "end_date": "2027-01-17",
    "source": "https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/"
+  },
+  {
+   "id": "b892dcb242bd",
+   "headliner": "R-Factor",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "d9e5d823ffc3",
@@ -5197,6 +5458,18 @@
    "source": "https://www.pilllar.com/collections/tickets/products/music-january-heat-wave-1-17-2027"
   },
   {
+   "id": "541de7538830",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "278865b79a3d",
    "headliner": "The Larry Schaefer Memorial Orchestra",
    "openers": [
@@ -5292,6 +5565,18 @@
    "source": "https://www.icehousempls.com/shows/meghan-diane-are-twin/"
   },
   {
+   "id": "67da1f2b63bd",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "1a49b4699ffb",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -5302,6 +5587,18 @@
    "city": "St. Paul",
    "genre": "Celtic/Irish",
    "source": "https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-17"
+  },
+  {
+   "id": "ccebdd7500f8",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "17190a90791b",
@@ -5625,6 +5922,19 @@
    "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-3/"
   },
   {
+   "id": "df468ccaf0ca",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-19",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "290d21218515",
    "headliner": "Basement Heros",
    "openers": [],
@@ -5652,6 +5962,18 @@
    "genre": "unknown",
    "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
+  },
+  {
+   "id": "f08ece7389ac",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-19",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "4ed39e19d74f",
@@ -5777,6 +6099,18 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
+   "id": "e10549f4cdf7",
+   "headliner": "Jen Chorost",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "57c11b6d5ce2",
    "headliner": "Pop Wagner & Mumblin' Drew",
    "openers": [],
@@ -5863,6 +6197,18 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ=="
+  },
+  {
+   "id": "496394965c0f",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "80612d1ad9e7",
@@ -5955,6 +6301,18 @@
    "source": "https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027"
   },
   {
+   "id": "395e2befa0cb",
+   "headliner": "Lowtown Cowpunks",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "00b6bd335b61",
    "headliner": "The Peter Kogan Quintet",
    "openers": [],
@@ -6036,6 +6394,18 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
+   "id": "7f558f983c00",
+   "headliner": "San Ardo",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "09a9479a2da8",
    "headliner": "Cross Pollination",
    "openers": [
@@ -6048,6 +6418,18 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5"
+  },
+  {
+   "id": "202fb45fdb2a",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "9ea05df9efcc",
@@ -6167,6 +6549,18 @@
    "genre": "unknown",
    "age": "21+",
    "source": "https://thehookmpls.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220"
+  },
+  {
+   "id": "de7ed37810f2",
+   "headliner": "Ben Vogel & the Migration",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "e672843e43c6",
@@ -6390,6 +6784,18 @@
    "spotify": "https://open.spotify.com/artist/4NZ5MAGwuqkeXJKbzrMMO2"
   },
   {
+   "id": "7a027e522b0f",
+   "headliner": "Some Shitty Cover Band",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
    "id": "053139e922a2",
    "headliner": "Wild Colonial Bhoys",
    "openers": [],
@@ -6401,6 +6807,18 @@
    "genre": "Celtic/Irish",
    "source": "https://thedublinerpub.com/show/wild-colonial-bhoys/?lre_date=2027-01-22",
    "spotify": "https://open.spotify.com/artist/0aLUSuJgvQUUPKOJb9F4n4"
+  },
+  {
+   "id": "c6667e91183d",
+   "headliner": "Witness Trips",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "f71e1011eb55",
@@ -6643,6 +7061,18 @@
    "price": "$35.77+",
    "is_free": false,
    "source": "https://www.dakotacooks.com/series/the-rolling-stoners/2027-01-23/"
+  },
+  {
+   "id": "f2dde39dec47",
+   "headliner": "Jenny and The Betts",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "f66e411927eb",
@@ -6930,6 +7360,18 @@
    "spotify": "https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP"
   },
   {
+   "id": "f80019636ca2",
+   "headliner": "Chase & Ovation",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
    "id": "15ee7aa3ee0c",
    "headliner": "ditch pigeon",
    "openers": [
@@ -7079,6 +7521,18 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
+   "id": "665a3ed1dd03",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "2a36f33cd7ff",
    "headliner": "St Paul Mudsteppers",
    "openers": [],
@@ -7186,6 +7640,18 @@
    "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
   },
   {
+   "id": "0e0ca9c17efc",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "4bde26ed9f7d",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -7212,6 +7678,18 @@
    "genre": "unknown",
    "end_date": "2027-01-25",
    "source": "https://whitesquirrelbar.com/event/benny/"
+  },
+  {
+   "id": "d29558ed4a30",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "a2c11ab9b598",
@@ -7455,6 +7933,19 @@
    "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/"
   },
   {
+   "id": "eefc2a5ea6df",
+   "headliner": "St. Dominic's Trio",
+   "openers": [],
+   "date": "2027-01-26",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/7lwQPTcnMn9O9URyiCn0jv"
+  },
+  {
    "id": "bba53c81fb56",
    "headliner": "All The Above",
    "openers": [
@@ -7487,6 +7978,117 @@
    "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
+   "id": "aa88b6b98973",
+   "headliner": "International Reggae Allstars",
+   "openers": [],
+   "date": "2027-01-26",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "reggae/ska",
+   "source": "https://bunkersmusic.com/calendar"
+  },
+  {
+   "id": "7beb2b293082",
+   "headliner": "Family Dinner",
+   "openers": [
+    "Doug",
+    "Sarah"
+   ],
+   "date": "2027-01-27",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-4/",
+   "spotify": "https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj"
+  },
+  {
+   "id": "9635317b6142",
+   "headliner": "Tru Badour",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "Advance $10 Day of Show $12",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-tru-badour-1-27-2027"
+  },
+  {
+   "id": "06d7a66427f1",
+   "headliner": "Fabiola Méndez",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$35.77+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/fabiola-mendez/2027-01-27/"
+  },
+  {
+   "id": "a02190d8f8f1",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Gentlemen Dreadnaught"
+   ],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "1e6d2f439f5a",
+   "headliner": "Irish Diplomacy Wednesday",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/irish-diplomacy-wednesday/?lre_date=2027-01-27"
+  },
+  {
+   "id": "5e5771e21758",
+   "headliner": "John Pieter",
+   "openers": [
+    "Aaron Aye"
+   ],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$22 ADV / $25 DOS",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/john-pieter-aaron-aye-january-2027"
+  },
+  {
+   "id": "ab7db4be3704",
+   "headliner": "Sound Hounds",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "724f24b94648",
    "headliner": "Skerryvore",
    "openers": [],
@@ -7501,6 +8103,80 @@
    "tickets": "https://link.dice.fm/zecf77abb14d",
    "source": "https://theparkwaytheater.com/all-events/skerryvore-2027",
    "spotify": "https://open.spotify.com/artist/0rvuzsIPX7eql9Iq8e8AUA"
+  },
+  {
+   "id": "44fd52151c6d",
+   "headliner": "Roadkill Elegy: SpectacleCase",
+   "openers": [
+    "Embahn",
+    "Freaque"
+   ],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/14172/2027-01-27?utm_source=icehousempls.com&utm_medium=website&utm_campaign=spectaclecase-20270127",
+   "source": "https://www.icehousempls.com/shows/roadkill-elegy-spectaclecase-w-embahn-freaque/"
+  },
+  {
+   "id": "4a18ae0285b9",
+   "headliner": "Tara Clerkin",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1629550/tara-clerkin-trio-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-tara-clerkin-trio/"
+  },
+  {
+   "id": "54c4efee6752",
+   "headliner": "Jared McCloud",
+   "openers": [
+    "Taylor Ray"
+   ],
+   "date": "2027-01-27",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-28",
+   "source": "https://whitesquirrelbar.com/event/tba-5/"
+  },
+  {
+   "id": "48d1cb0b0ea9",
+   "headliner": "Lenz and Frenz",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
+  },
+  {
+   "id": "33538c7716c9",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "82e46347184d",
@@ -10982,6 +11658,41 @@
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater",
    "source": "https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/"
+  },
+  {
+   "id": "e58de6e54825",
+   "headliner": "The Funeral Portrait",
+   "openers": [
+    "Archers",
+    "Creeper",
+    "If Not for Me",
+    "FKA Rayne"
+   ],
+   "date": "2027-03-24",
+   "start_time": "16:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$42.35",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation",
+   "source": "https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation"
+  },
+  {
+   "id": "de631acb1185",
+   "headliner": "The Mary Wallopers",
+   "openers": [],
+   "date": "2027-03-24",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1542706/the-mary-wallopers-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-the-mary-wallopers/"
   }
  ]
 }

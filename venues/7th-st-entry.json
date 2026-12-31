@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "7th St Entry",
  "city": "Minneapolis",
- "count": 15,
+ "count": 16,
  "shows": [
   {
    "id": "74f929abc230",
@@ -276,6 +276,21 @@
    "tickets": "https://www.axs.com/events/1706348/call-me-fritz-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-call-me-fritz/",
    "spotify": "https://open.spotify.com/artist/3LdzV1mN1MxIZ9guiq7TCo"
+  },
+  {
+   "id": "4a18ae0285b9",
+   "headliner": "Tara Clerkin",
+   "openers": [],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1629550/tara-clerkin-trio-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-tara-clerkin-trio/"
   }
  ]
 }

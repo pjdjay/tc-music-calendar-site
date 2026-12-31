@@ -1,11 +1,7 @@
 # Berlin (Minneapolis): upcoming shows
 
-30 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+30 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **Carpel / Hurtado / Kaviraj: Ballads, Mostly** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026)
 
 ## Thursday, December 31, 2026
 
@@ -86,5 +82,9 @@
 ## Sunday, January 24, 2027
 
 - **BRAINGIVER: Life Is A Blessing That Ends (feat. Dustin Zahn)** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-4)
+
+## Wednesday, January 27, 2027
+
+- **John Pieter w/ Aaron Aye** · 19:00 · unknown · $22 ADV / $25 DOS · [info](https://www.berlinmpls.com/calendar/john-pieter-aaron-aye-january-2027)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

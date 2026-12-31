@@ -1,11 +1,7 @@
 # Excelsior Brewing (Excelsior): upcoming shows
 
-6 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+5 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **The Jake and Josie Show w/ Full Band!** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 
 ## Friday, January 1, 2027
 

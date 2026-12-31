@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-20",
- "count": 14,
+ "count": 16,
  "shows": [
   {
    "id": "4ed39e19d74f",
@@ -132,6 +132,18 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
+   "id": "e10549f4cdf7",
+   "headliner": "Jen Chorost",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "57c11b6d5ce2",
    "headliner": "Pop Wagner & Mumblin' Drew",
    "openers": [],
@@ -218,6 +230,18 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ=="
+  },
+  {
+   "id": "496394965c0f",
+   "headliner": "Twine",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

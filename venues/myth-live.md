@@ -1,6 +1,6 @@
 # Myth Live (Maplewood): upcoming shows
 
-6 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+6 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Saturday, January 16, 2027

@@ -1,0 +1,47 @@
+{
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-24",
+ "count": 2,
+ "shows": [
+  {
+   "id": "e58de6e54825",
+   "headliner": "The Funeral Portrait",
+   "openers": [
+    "Archers",
+    "Creeper",
+    "If Not for Me",
+    "FKA Rayne"
+   ],
+   "date": "2027-03-24",
+   "start_time": "16:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$42.35",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation",
+   "source": "https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation"
+  },
+  {
+   "id": "de631acb1185",
+   "headliner": "The Mary Wallopers",
+   "openers": [],
+   "date": "2027-03-24",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1542706/the-mary-wallopers-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-the-mary-wallopers/"
+  }
+ ]
+}

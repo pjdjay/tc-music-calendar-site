@@ -1,11 +1,7 @@
 # Pilllar Forum (Minneapolis): upcoming shows
 
-18 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+18 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **A New Years Eve Eve Evening** · 18:30 · unknown · Advance $15 Day of Show $5-20 · [info](https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026)
 
 ## Thursday, December 31, 2026
 
@@ -74,5 +70,9 @@
 ## Saturday, January 23, 2027
 
 - **The Common Place** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-the-common-place-1-23-2027) [spotify](https://open.spotify.com/artist/28yDeK3g1zxEV0hM7WXcc2)
+
+## Wednesday, January 27, 2027
+
+- **Tru Badour** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-tru-badour-1-27-2027)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -1,28 +1,14 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Excelsior Brewing",
  "city": "Excelsior",
- "count": 6,
+ "count": 5,
  "shows": [
-  {
-   "id": "85b4726ef221",
-   "headliner": "The Jake and Josie Show",
-   "openers": [
-    "Full Band!"
-   ],
-   "date": "2026-12-30",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
   {
    "id": "84a5a185d2e6",
    "headliner": "Bring in the New Year",

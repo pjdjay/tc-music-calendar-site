@@ -1,6 +1,6 @@
 # Fine Line (Minneapolis): upcoming shows
 
-41 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+42 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026
@@ -160,5 +160,9 @@
 ## Friday, March 19, 2027
 
 - **Death From Above 1979 w/ Wine Lips** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-death-from-above-1979/) [spotify](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj)
+
+## Wednesday, March 24, 2027
+
+- **The Mary Wallopers** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1542706/the-mary-wallopers-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-the-mary-wallopers/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

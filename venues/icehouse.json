@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -9,23 +9,6 @@
  "city": "Minneapolis",
  "count": 28,
  "shows": [
-  {
-   "id": "479346c94b2d",
-   "headliner": "Soul Town Sounds: Winter Soulstice",
-   "openers": [],
-   "date": "2026-12-30",
-   "start_time": "20:00",
-   "venue": "Icehouse",
-   "venue_slug": "icehouse",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "doors_time": "18:00",
-   "price": "$15 adv / $20 door",
-   "is_free": false,
-   "age": "21+",
-   "tickets": "https://tix.gobo.show/events/event/pFnmkRZVF28MAV30dQNk/dates/9ZbJdHqpYI54vblRphqG?utm_source=icehousempls.com&utm_medium=website&utm_campaign=jada-brown-20261230",
-   "source": "https://www.icehousempls.com/shows/soul-town-sounds-winter-soulstice/"
-  },
   {
    "id": "bcd0a8dae392",
    "headliner": "InMotion: NYE Extravaganza",
@@ -532,6 +515,26 @@
    "age": "18+",
    "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-26?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270126",
    "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live-4/"
+  },
+  {
+   "id": "44fd52151c6d",
+   "headliner": "Roadkill Elegy: SpectacleCase",
+   "openers": [
+    "Embahn",
+    "Freaque"
+   ],
+   "date": "2027-01-27",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/14172/2027-01-27?utm_source=icehousempls.com&utm_medium=website&utm_campaign=spectaclecase-20270127",
+   "source": "https://www.icehousempls.com/shows/roadkill-elegy-spectaclecase-w-embahn-freaque/"
   }
  ]
 }

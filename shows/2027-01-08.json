@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-08",
- "count": 30,
+ "count": 33,
  "shows": [
   {
    "id": "79ab86ba24e4",
@@ -216,6 +216,18 @@
    "source": "https://www.pilllar.com/collections/tickets/products/music-scallion-crew-1-8-2027"
   },
   {
+   "id": "6090a48696cf",
+   "headliner": "The OutCats",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "fa34eeb1ddf4",
    "headliner": "The Modern Era",
    "openers": [
@@ -412,6 +424,18 @@
    "source": "https://thedublinerpub.com/show/gavin-strappe/?lre_date=2027-01-08"
   },
   {
+   "id": "35111df09876",
+   "headliner": "Jessica Forsythe",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "abeba2917b4c",
    "headliner": "Steady Range",
    "openers": [],
@@ -424,6 +448,18 @@
    "end_date": "2027-01-09",
    "source": "https://whitesquirrelbar.com/event/steady-range/",
    "spotify": "https://open.spotify.com/artist/2YkjRKgDfYiI7Dt5oNhkUd"
+  },
+  {
+   "id": "e2837a46b44d",
+   "headliner": "The Good the Bad & the Funky",
+   "openers": [],
+   "date": "2027-01-08",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "2248767d21f2",

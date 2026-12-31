@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Fine Line",
  "city": "Minneapolis",
- "count": 41,
+ "count": 42,
  "shows": [
   {
    "id": "3f6e356530cb",
@@ -717,6 +717,21 @@
    "tickets": "https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-03-death-from-above-1979/",
    "spotify": "https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj"
+  },
+  {
+   "id": "de631acb1185",
+   "headliner": "The Mary Wallopers",
+   "openers": [],
+   "date": "2027-03-24",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1542706/the-mary-wallopers-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-the-mary-wallopers/"
   }
  ]
 }

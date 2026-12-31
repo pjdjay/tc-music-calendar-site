@@ -1,6 +1,6 @@
 # Varsity Theater (Minneapolis): upcoming shows
 
-22 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+23 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026
@@ -84,5 +84,9 @@
 ## Monday, March 22, 2027
 
 - **Sasha Keable w/ EJ Ross** · 17:30 · hip-hop/R&B · $112.10 · [tickets](https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour) [info](https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour) [spotify](https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf)
+
+## Wednesday, March 24, 2027
+
+- **The Funeral Portrait w/ Archers, Creeper, If Not for Me, FKA Rayne** · 16:00 · unknown · $42.35 · [tickets](https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation) [info](https://www.livenation.com/event/vv1AkZk40GkdQ6pKw/the-funeral-portrait-a-hex-on-the-nation)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

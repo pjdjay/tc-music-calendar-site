@@ -1,11 +1,7 @@
 # Amsterdam Bar & Hall (St. Paul): upcoming shows
 
-27 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+26 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **Quarter Moon Extravaganza** · 18:00 · unknown · all ages · [info](https://events.amsterdambarandhall.com/event/quarter-moon-extravaganza/amsterdam-bar-hall/saint-paul-minnesota/)
 
 ## Thursday, December 31, 2026
 

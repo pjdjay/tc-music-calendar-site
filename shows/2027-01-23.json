@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-23",
- "count": 34,
+ "count": 36,
  "shows": [
   {
    "id": "55436916e160",
@@ -219,6 +219,18 @@
    "price": "$35.77+",
    "is_free": false,
    "source": "https://www.dakotacooks.com/series/the-rolling-stoners/2027-01-23/"
+  },
+  {
+   "id": "f2dde39dec47",
+   "headliner": "Jenny and The Betts",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "f66e411927eb",
@@ -504,6 +516,18 @@
    "end_date": "2027-01-24",
    "source": "https://whitesquirrelbar.com/event/venus-yevu-2/",
    "spotify": "https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP"
+  },
+  {
+   "id": "f80019636ca2",
+   "headliner": "Chase & Ovation",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "15ee7aa3ee0c",

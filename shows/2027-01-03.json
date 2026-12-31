@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-03",
- "count": 16,
+ "count": 19,
  "shows": [
   {
    "id": "469582cb8319",
@@ -89,6 +89,18 @@
    "city": "St. Paul",
    "genre": "unknown",
    "source": "https://thedublinerpub.com/show/mary-k-the-realistix/?lre_date=2027-01-03"
+  },
+  {
+   "id": "7cada67acef6",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "02bba97830e3",
@@ -202,6 +214,18 @@
    "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
+   "id": "1304a26d7284",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "f62a64300d2e",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -227,6 +251,18 @@
    "genre": "unknown",
    "end_date": "2027-01-04",
    "source": "https://whitesquirrelbar.com/event/ursa-minor-2/"
+  },
+  {
+   "id": "2cd73d847ba6",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

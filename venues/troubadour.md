@@ -1,11 +1,7 @@
 # Troubadour (Minneapolis): upcoming shows
 
-8 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+7 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **🎶 Live Music This Wednesday - Berette McNaught 🎶** · 19:00 · unknown · [info](https://troubadourwinebar.com/events)
 
 ## Thursday, December 31, 2026
 

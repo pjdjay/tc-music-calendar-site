@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-17",
- "count": 17,
+ "count": 20,
  "shows": [
   {
    "id": "c0eb8347161d",
@@ -136,6 +136,18 @@
    "source": "https://www.pilllar.com/collections/tickets/products/music-january-heat-wave-1-17-2027"
   },
   {
+   "id": "541de7538830",
+   "headliner": "Phine & Friends",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "18:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "278865b79a3d",
    "headliner": "The Larry Schaefer Memorial Orchestra",
    "openers": [
@@ -231,6 +243,18 @@
    "source": "https://www.icehousempls.com/shows/meghan-diane-are-twin/"
   },
   {
+   "id": "67da1f2b63bd",
+   "headliner": "Shotgun Ragtime Band",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "20:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "1a49b4699ffb",
    "headliner": "Sunday Trad Session",
    "openers": [],
@@ -241,6 +265,18 @@
    "city": "St. Paul",
    "genre": "Celtic/Irish",
    "source": "https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-17"
+  },
+  {
+   "id": "ccebdd7500f8",
+   "headliner": "Dr. Mambo's Combo",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "17190a90791b",

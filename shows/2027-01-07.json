@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-07",
- "count": 13,
+ "count": 15,
  "shows": [
   {
    "id": "3a45ff390e8f",
@@ -76,6 +76,18 @@
    "city": "St. Paul",
    "genre": "jazz/blues",
    "source": "https://metronomebrewery.com/live-music/league-night-free-2/"
+  },
+  {
+   "id": "740357863590",
+   "headliner": "Ma Pickles & The Family Jars",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "c51e594ca169",
@@ -184,6 +196,18 @@
    "end_date": "2027-01-08",
    "source": "https://whitesquirrelbar.com/event/sela-runn/",
    "spotify": "https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB"
+  },
+  {
+   "id": "107b88d0c240",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "cc12247b74b4",

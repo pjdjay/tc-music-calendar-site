@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2026-12-31",
- "count": 37,
+ "count": 40,
  "shows": [
   {
    "id": "37a7c7d47b27",
@@ -45,6 +45,18 @@
    "genre": "unknown",
    "source": "https://www.jambase.com/show/yookie-skyway-theatre-20261231",
    "spotify": "https://open.spotify.com/artist/26RHyTSsP5JoS4udf8txU5"
+  },
+  {
+   "id": "137d4e30b321",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": null,
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "9c6d7b164f97",
@@ -201,6 +213,19 @@
    "tickets": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "source": "https://www.ticketmaster.com/blue-violins-retro-rock-roll-new-burnsville-minnesota-12-31-2026/event/06006548C531D71B",
    "spotify": "https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj"
+  },
+  {
+   "id": "fb608f40de70",
+   "headliner": "Lodge",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/3Sc4hrWkfwR5x50iwU6pq3"
   },
   {
    "id": "67a8f516e246",
@@ -484,6 +509,19 @@
    "genre": "unknown",
    "end_date": "2027-01-01",
    "source": "https://whitesquirrelbar.com/event/circle-circle/"
+  },
+  {
+   "id": "0bf0f315fda0",
+   "headliner": "The Lost Marbles",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/",
+   "spotify": "https://open.spotify.com/artist/42PwO0rL0v65R3jC6lghZf"
   },
   {
    "id": "96b6588664de",

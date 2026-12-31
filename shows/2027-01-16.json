@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-16",
- "count": 35,
+ "count": 38,
  "shows": [
   {
    "id": "71fe5e867132",
@@ -196,6 +196,18 @@
    "tickets": "https://link.dice.fm/wc3913577b5d?utm_source=jambase",
    "source": "https://dice.fm/event/6af7abc0f8e0850001c81273",
    "spotify": "https://open.spotify.com/artist/0f25FkcqlNxQjUtlq05BQ5"
+  },
+  {
+   "id": "7947adeb4511",
+   "headliner": "Andy Lindquist",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
   },
   {
    "id": "5b66da964c3e",
@@ -473,6 +485,18 @@
    "source": "https://www.icehousempls.com/shows/ozone-creations-presents-jet-lag-bakariis-homecoming-ep-release-party/"
   },
   {
+   "id": "09cc6104b1aa",
+   "headliner": "Canadian Girlfriend",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "debcf2bcbd0b",
    "headliner": "ERRL",
    "openers": [
@@ -487,6 +511,18 @@
    "genre": "unknown",
    "end_date": "2027-01-17",
    "source": "https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/"
+  },
+  {
+   "id": "b892dcb242bd",
+   "headliner": "R-Factor",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   },
   {
    "id": "d9e5d823ffc3",

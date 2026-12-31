@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T04:16:56+00:00",
- "window_start": "2026-12-30",
- "window_end": "2027-03-23",
+ "generated_at": "2026-12-31T07:43:56+00:00",
+ "window_start": "2026-12-31",
+ "window_end": "2027-03-24",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-21",
- "count": 12,
+ "count": 15,
  "shows": [
   {
    "id": "80612d1ad9e7",
@@ -99,6 +99,18 @@
    "source": "https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027"
   },
   {
+   "id": "395e2befa0cb",
+   "headliner": "Lowtown Cowpunks",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "19:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "00b6bd335b61",
    "headliner": "The Peter Kogan Quintet",
    "openers": [],
@@ -180,6 +192,18 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
+   "id": "7f558f983c00",
+   "headliner": "San Ardo",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "21:00",
+   "venue": "Driftwood Char Bar",
+   "venue_slug": "driftwood-char-bar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://driftwoodcharbar.com/"
+  },
+  {
    "id": "09a9479a2da8",
    "headliner": "Cross Pollination",
    "openers": [
@@ -192,6 +216,18 @@
    "city": "Minneapolis",
    "genre": "unknown",
    "source": "https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5"
+  },
+  {
+   "id": "202fb45fdb2a",
+   "headliner": "JayBee & the Routine",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "21:30",
+   "venue": "Bunker's",
+   "venue_slug": "bunker-s",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://bunkersmusic.com/calendar"
   }
  ]
 }

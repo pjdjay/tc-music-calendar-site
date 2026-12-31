@@ -1,12 +1,7 @@
 # Dakota Jazz Club (Minneapolis): upcoming shows
 
-33 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+32 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **The New Standards** · 19:00 · jazz/blues · $41.95+ · [tickets](https://www.etix.com/ticket/p/88661099/the-new-standards-preeners-eve-show-minneapolis-dakota) [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/1/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
-- **The New Standards** · 21:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
 
 ## Thursday, December 31, 2026
 
@@ -110,5 +105,9 @@
 ## Tuesday, January 26, 2027
 
 - **Goldings - Bernstein - Stewart w/ Larry Goldings, Steven Bernstein, Bill Stewart** · 19:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/series/goldings-bernstein-stewart-organ-trio/2027-01-26/)
+
+## Wednesday, January 27, 2027
+
+- **Fabiola Méndez** · 19:00 · unknown · $35.77+ · [info](https://www.dakotacooks.com/series/fabiola-mendez/2027-01-27/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

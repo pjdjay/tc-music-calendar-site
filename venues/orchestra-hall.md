@@ -1,6 +1,6 @@
 # Orchestra Hall (Minneapolis): upcoming shows
 
-35 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+35 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Thursday, December 31, 2026

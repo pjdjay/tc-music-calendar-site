@@ -1,6 +1,6 @@
 # 10K Brewing (Anoka): upcoming shows
 
-13 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+13 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
 
 ## Friday, January 1, 2027

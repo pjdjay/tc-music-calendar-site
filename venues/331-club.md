@@ -1,12 +1,7 @@
 # 331 Club (Minneapolis): upcoming shows
 
-43 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
+43 shows, 2026-12-31 to 2027-03-24. All shows: https://music.tcshows.org/shows.md
 
-
-## Wednesday, December 30, 2026
-
-- **Harold’s House Party on KFAI w/ Mumblin’ Drew’s Old Fangled Orchestrators** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **Lenz and Frenz** · 21:30 · unknown · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
 
 ## Thursday, December 31, 2026
 
@@ -129,5 +124,10 @@
 
 - **9:00pmWorker’s Playtime w/ mike munson** · 18:00 · unknown · [info](https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg==)
 - **Red Eye Ruby w/ Twin Citizen, Smokin’ Joe** · 21:00 · unknown · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+
+## Wednesday, January 27, 2027
+
+- **Harold’s House Party on KFAI w/ Gentlemen Dreadnaught** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Lenz and Frenz** · 21:30 · unknown · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._
