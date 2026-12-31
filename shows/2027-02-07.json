@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-07",
+ "count": 1,
+ "shows": [
+  {
+   "id": "f4f0b0c9707e",
+   "headliner": "Atmosphere",
+   "openers": [
+    "Souls of Mischief",
+    "Mac Lethal",
+    "Blueprint"
+   ],
+   "date": "2027-02-07",
+   "start_time": "18:45",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "doors_time": "18:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1616960/atmosphere-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-atmosphere/",
+   "spotify": "https://open.spotify.com/artist/1GAS0rb4L8VTPvizAx2O9J"
+  }
+ ]
+}

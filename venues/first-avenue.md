@@ -1,71 +1,7 @@
 # First Avenue (Minneapolis): upcoming shows
 
-25 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+24 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
-
-## Sunday, November 15, 2026
-
-- **Hurricane Wisdom w/ DJ Hitman, Quantrell, Sqweez** · 19:30 · rock/indie · all ages · [tickets](https://www.axs.com/events/1566065/hurricane-wisdom-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-hurricane-wisdom/) [spotify](https://open.spotify.com/artist/4PooHx6BstbetDtBMrLyV7)
-
-## Thursday, November 19, 2026
-
-- **The Living Tombstone w/ Waitress** · 20:00 · electronic · 18+ · [tickets](https://www.axs.com/events/1351173/the-living-tombstone-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-the-living-tombstone/) [spotify](https://open.spotify.com/artist/0I6yADrmeyvw66g7yjkqIF)
-
-## Friday, November 20, 2026
-
-- **Slow Pulp w/ Her New Knife** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1437482/slow-pulp-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-slow-pulp/) [spotify](https://open.spotify.com/artist/2JFTRDi5v7JtqoouVe1z5D)
-
-## Saturday, November 21, 2026
-
-- **Porch Light w/ Mother Soki, Mike Kota, Lana Leone** · 18:45 · rock/indie · all ages · [tickets](https://www.axs.com/events/1547847/porch-light-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-porch-light/) [spotify](https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH)
-
-## Tuesday, November 24, 2026
-
-- **Bonobo w/ Anish Kumar** · 20:00 · electronic · 18+ · [tickets](https://www.axs.com/events/1476249/bonobo-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-bonobo/) [spotify](https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb)
-
-## Wednesday, November 25, 2026
-
-- **The Ike Reilly Assassination w/ Tommy Stinson, Flamin' Oh's** · 19:15 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1613792/the-ike-reilly-assassination-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-the-ike-reilly-assassination/) [spotify](https://open.spotify.com/artist/0SkowJJkVMZrHRIYRXidTH)
-
-## Saturday, November 28, 2026
-
-- **Night Moves w/ Solid Gold, Agnes Uncaged** · 19:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1634173/night-moves-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-night-moves/) [spotify](https://open.spotify.com/artist/6Pled8lBAODAviS574l1Q4)
-
-## Tuesday, December 1, 2026
-
-- **Angine de Poitrine w/ zouz** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1496246/angine-de-poitrine-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-angine-de-poitrine-tue/) [spotify](https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2)
-
-## Wednesday, December 2, 2026
-
-- **Angine de Poitrine w/ zouz** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1442847/angine-de-poitrine-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-angine-de-poitrine/) [spotify](https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2)
-
-## Friday, December 4, 2026
-
-- **Hot in Herre: 2000s Dance Party** · 21:00 · hip-hop/R&B · 18+ · dj night · [tickets](https://www.axs.com/events/1644101/hot-in-herre-2000s-dance-party-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-hot-in-herre-2000s-dance-party/)
-
-## Saturday, December 5, 2026
-
-- **Pert Near Sandstone w/ Feed the Dog, Buffalo Galaxy, Molly Brandt** · 19:30 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1637360/pert-near-sandstone-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-pert-near-sandstone/) [spotify](https://open.spotify.com/artist/5EKtYMQpAdMk23Or1eHCvW)
-
-## Friday, December 11, 2026
-
-- **Emo Nite** · 21:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1656704/emo-nite-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-emo-nite/) [spotify](https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU)
-
-## Saturday, December 12, 2026
-
-- **Earlybirds Club** · 18:00 · electronic · 21+ · dj night · [tickets](https://www.axs.com/events/1642801/earlybirds-club-90s-vs-2000s-party-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-earlybirds-club-90s-vs-00s/)
-
-## Friday, December 18, 2026
-
-- **Viva Knievel** · 20:30 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1640210/viva-knievel-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-viva-knievel/)
-
-## Saturday, December 19, 2026
-
-- **The Big Wu w/ Saltydog** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1644894/the-big-wu-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-the-big-wu/) [spotify](https://open.spotify.com/artist/2IQLjVQHKnzSQAVAkeCcQ0)
-
-## Saturday, December 26, 2026
-
-- **Soul Asylum** · 19:30 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1668732/soul-asylum-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-soul-asylum/) [spotify](https://open.spotify.com/artist/02da1vDJ2hWqfK7aJL6SJm)
 
 ## Thursday, December 31, 2026
 
@@ -73,7 +9,7 @@
 
 ## Friday, January 8, 2027
 
-- **An Extra Special Tribute to Dolly Parton** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1592080/an-extra-special-tribute-to-dolly-parton-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-dolly-parton-tribute/)
+- **An Extra Special Tribute to Dolly Parton w/ Kerry Alexander (Bad Bad Hats) • Faith Boblett • Molly Brandt • Kathy Callahan (Gully Boys) • Rachel Calvert (Triple Fiddle/Barbaro) • Maria Coyne • DJ Hampster Dance • Laura Hugo • Mickey Mahoney • Sarah** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1592080/an-extra-special-tribute-to-dolly-parton-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-dolly-parton-tribute/)
 
 ## Saturday, January 9, 2027
 
@@ -91,16 +27,76 @@
 
 - **Dumb Nathan Fielder Rave** · 21:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1695094/dumb-nathan-fielder-rave-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-dumb-nathan-fielder-rave/)
 
+## Saturday, January 23, 2027
+
+- **First Avenue’s Best New Bands of 2026 w/ Bunny Blood • Lana Leone • Obadiah Gamble • Panel • Thomas Sticha • Tuffie • Uchaye • with hosts Jill Riley (The Current) • Krista Wax (KFAI) • Sean McPherson (City Cast) • Liza Scott (Radio K) ★ Local Show** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-best-new-bands-of-2026/)
+
 ## Friday, January 29, 2027
 
 - **Can't Feel My Face: 2010s Dance Party** · 21:00 · pop · 18+ · dj night · [tickets](https://www.axs.com/events/1683684/cant-feel-my-face-2010s-dance-party-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-cant-feel-my-face-2010s-dance-party/)
 
 ## Saturday, January 30, 2027
 
-- **The Womack Sisters** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1640636/the-womack-sisters-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-the-womack-sisters/) [spotify](https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s)
+- **The Womack Sisters w/ The Charities** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1640636/the-womack-sisters-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-the-womack-sisters/) [spotify](https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s)
+
+## Friday, February 5, 2027
+
+- **HEATED DANCE PARTY: The Ultimate Rivalry Night** · 21:30 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1718696/heated-dance-party-the-ultimate-rivalry-night-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-heated-rivalry-dance-party/)
 
 ## Saturday, February 6, 2027
 
-- **Josh Meloy w/ Hoss Miller** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-josh-meloy/)
+- **Josh Meloy w/ Hoss Miller** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-josh-meloy/) [spotify](https://open.spotify.com/artist/3EVsC9ZK7QMDuK4FPcZaEq)
+
+## Sunday, February 7, 2027
+
+- **Atmosphere w/ Souls of Mischief, Mac Lethal, Blueprint** · 18:45 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1616960/atmosphere-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-atmosphere/) [spotify](https://open.spotify.com/artist/1GAS0rb4L8VTPvizAx2O9J)
+
+## Friday, February 12, 2027
+
+- **Sweetheart of the Rodeo w/ Dave Boquist (Sun Volt) • Justin Bruhn (Pert Near Sandstone) • Chris Castino (The Big Wu) • Gregg Hall (The Wrecking Ball/White Iron Band) • Noah Levy (Brian Setzer/Soul Asylum/Golden Smog/The Ho** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-sweetheart-of-the-rodeo/)
+
+## Saturday, February 13, 2027
+
+- **⏤ Perreo360 w/ DJ Cristian Baca** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-reventon-presents-perreo360/)
+
+## Friday, February 19, 2027
+
+- **Buffalo Traffic Jam w/ Jack Van Cleaf** · 19:30 · country/folk/Americana · all ages · [tickets](https://www.axs.com/events/1659853/buffalo-traffic-jam-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-buffalo-traffic-jam/) [spotify](https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7)
+
+## Saturday, February 27, 2027
+
+- **Hot in Herre: 2000s Dance Party** · 21:00 · hip-hop/R&B · 18+ · dj night · [tickets](https://www.axs.com/events/1737210/hot-in-herre-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-02-hot-in-herre/)
+
+## Thursday, March 4, 2027
+
+- **Dinosaur Jr. w/ Starcrawler** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1583419/dinosaur-jr-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-dinosaur-jr/) [spotify](https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ)
+
+## Friday, March 5, 2027
+
+- **Underscores w/ umru** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1690479/underscores-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-underscores/) [spotify](https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7)
+
+## Sunday, March 7, 2027
+
+- **Vacations w/ Twen** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-vacations/) [spotify](https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4)
+
+## Wednesday, March 10, 2027
+
+- **Boy Throb** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1683710/boy-throbs-real-tour-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-boy-throb/) [spotify](https://open.spotify.com/artist/1bHaCRcLdMLvc9yLWqZhOK)
+
+## Thursday, March 11, 2027
+
+- **Michael Shannon w/ Jason Narducy, Friends Play R E M S Document** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1629574/michael-shannon-jason-narducy-and-friends-play-rems-document-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-michael-shannon-jason-narducy-and-friends/) [spotify](https://open.spotify.com/artist/2OlqaV8zhR61Koqs94cC89)
+
+## Friday, March 12, 2027
+
+- **The Strike** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-the-strike/) [spotify](https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj)
+
+## Sunday, March 14, 2027
+
+- **Mýa w/ Janine** · 20:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-mya/) [spotify](https://open.spotify.com/artist/6lHL3ubAMgSasKjNqKb8HF)
+
+## Wednesday, March 17, 2027
+
+- **Silversun Pickups w/ Hannah Cole** · 19:30 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1681441/silversun-pickups-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-03-silversun-pickups/) [spotify](https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

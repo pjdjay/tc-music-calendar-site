@@ -1,0 +1,58 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-18",
+ "count": 3,
+ "shows": [
+  {
+   "id": "fad7ae31a296",
+   "headliner": "Týr",
+   "openers": [
+    "Dynazty"
+   ],
+   "date": "2027-03-18",
+   "start_time": "18:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43570235-tyr-at-fine-line?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa"
+  },
+  {
+   "id": "8e39e4abb778",
+   "headliner": "Midnight Tyrannosaurus",
+   "openers": [],
+   "date": "2027-03-18",
+   "start_time": "18:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43573457-midnight-tyrannosaurus-at-fine-line?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/6Z8O8PugLuKyLFVkZLQDRZ"
+  },
+  {
+   "id": "c137ce2c035e",
+   "headliner": "Týr and Dynazty",
+   "openers": [
+    "Dominum",
+    "Edge of Paradise"
+   ],
+   "date": "2027-03-18",
+   "start_time": "18:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1737271/tyr-and-dynazty-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-tyr-dynazty/"
+  }
+ ]
+}

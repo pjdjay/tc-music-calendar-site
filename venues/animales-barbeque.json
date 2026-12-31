@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -10,85 +10,82 @@
  "count": 6,
  "shows": [
   {
-   "id": "7b55a428acd6",
-   "headliner": "Funk Friday",
-   "openers": [
-    "ART Dept."
-   ],
-   "date": "2026-11-20",
-   "start_time": "19:30",
-   "venue": "Animales Barbeque",
-   "venue_slug": "animales-barbeque",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://animalesbbq.com/calendar/arts-dept-nov-2026"
-  },
-  {
-   "id": "574664192da2",
-   "headliner": "Funk Friday",
-   "openers": [
-    "TH3"
-   ],
-   "date": "2026-11-27",
-   "start_time": "19:30",
-   "venue": "Animales Barbeque",
-   "venue_slug": "animales-barbeque",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://animalesbbq.com/calendar/funk-friday-feat-th3-november-2026"
-  },
-  {
-   "id": "6878eaa858b7",
-   "headliner": "Ponyfolk",
+   "id": "65a89002759a",
+   "headliner": "Nye At Abc",
    "openers": [],
-   "date": "2026-11-28",
-   "start_time": "19:30",
-   "venue": "Animales Barbeque",
-   "venue_slug": "animales-barbeque",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://animalesbbq.com/calendar/ponyfolk-november-28-2026",
-   "spotify": "https://open.spotify.com/artist/69MkRP12BXUJrM3u93Yz3r"
-  },
-  {
-   "id": "b4968ba546fb",
-   "headliner": "The Gated Community",
-   "openers": [],
-   "date": "2026-12-04",
-   "start_time": "19:30",
+   "date": "2026-12-31",
+   "start_time": "16:00",
    "venue": "Animales Barbeque",
    "venue_slug": "animales-barbeque",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://animalesbbq.com/calendar/the-gated-community-december-2026",
-   "spotify": "https://open.spotify.com/artist/09RQSohdFUOs9xRp6JXJcv"
+   "source": "https://animalesbbq.com/calendar/new-years-eve-2027"
   },
   {
-   "id": "4ede4b74ab87",
+   "id": "46ebcf6a3785",
    "headliner": "Cornbread Harris & Friends",
    "openers": [],
-   "date": "2026-12-05",
+   "date": "2027-01-02",
    "start_time": "15:00",
    "venue": "Animales Barbeque",
    "venue_slug": "animales-barbeque",
    "city": "Minneapolis",
    "genre": "jazz/blues",
-   "source": "https://animalesbbq.com/calendar/cornbread-harris-and-friends-december-5-2026",
+   "source": "https://animalesbbq.com/calendar/cornbread-harris-and-friends-january-2-2027",
    "spotify": "https://open.spotify.com/artist/0u1z6fvcSqBwbjFlQrAAOZ"
   },
   {
-   "id": "f07329fcff29",
-   "headliner": "Funk Friday",
-   "openers": [
-    "Big Fat Money"
-   ],
-   "date": "2026-12-11",
+   "id": "d6646f01fe0f",
+   "headliner": "Drew Peterson",
+   "openers": [],
+   "date": "2027-01-08",
    "start_time": "19:30",
    "venue": "Animales Barbeque",
    "venue_slug": "animales-barbeque",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://animalesbbq.com/calendar/funk-friday-big-fat-money-december-2026"
+   "source": "https://animalesbbq.com/calendar/drew-peterson-january-2027"
+  },
+  {
+   "id": "a4baab12eb30",
+   "headliner": "Honky Tonk Night",
+   "openers": [
+    "Cole Diamond"
+   ],
+   "date": "2027-01-09",
+   "start_time": "19:30",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://animalesbbq.com/calendar/honky-tonk-night-cole-diamond-january-9-2027"
+  },
+  {
+   "id": "78bbabb42823",
+   "headliner": "The Gated Community",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": "19:30",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://animalesbbq.com/calendar/the-gated-community-january-2027",
+   "spotify": "https://open.spotify.com/artist/09RQSohdFUOs9xRp6JXJcv"
+  },
+  {
+   "id": "5391b96afb83",
+   "headliner": "Funk Friday",
+   "openers": [
+    "Big Fat Money"
+   ],
+   "date": "2027-01-22",
+   "start_time": "19:30",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://animalesbbq.com/calendar/funk-friday-big-fat-money-january-2027"
   }
  ]
 }

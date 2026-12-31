@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-25",
+ "count": 5,
+ "shows": [
+  {
+   "id": "0668685de160",
+   "headliner": "Tate Butts",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "18:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "gospel/Christian",
+   "doors_time": "17:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1670875/tate-butts-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-tate-butts/",
+   "spotify": "https://open.spotify.com/artist/32BHM1azoYgb5hwKBDiOm3"
+  },
+  {
+   "id": "cf087967e4c1",
+   "headliner": "Flatland Cavalry",
+   "openers": [
+    "Dasher",
+    "Bella McCormick",
+    "Dasher The Band"
+   ],
+   "date": "2027-02-25",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$48.25",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/flatland-cavalry-minneapolis-minnesota-02-25-2027/event/06006582B85EA7DF",
+   "source": "https://www.ticketmaster.com/flatland-cavalry-minneapolis-minnesota-02-25-2027/event/06006582B85EA7DF",
+   "spotify": "https://open.spotify.com/artist/4SfGzWmeoNPKIOmiyc7Pav"
+  },
+  {
+   "id": "f558fd71c004",
+   "headliner": "The Chapin Family // A Celebration of the Music & Legacy of Harry Chapin",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$79 Advance / $89 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/W2a26038ba2e",
+   "source": "https://theparkwaytheater.com/all-events/chapin-family",
+   "spotify": "https://open.spotify.com/artist/7JOCtyGbD9OH81PetTtskX"
+  },
+  {
+   "id": "9263d6a05b24",
+   "headliner": "Blues Festival 2027 @ Fitzgerald Theater",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-02-26",
+   "source": "https://www.songkick.com/festivals/35296-blues/id/43462494-blues-festival-2027?utm_medium=organic&utm_source=microformat"
+  },
+  {
+   "id": "6c59d6f866ed",
+   "headliner": "The High Kings",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1590993/the-high-kings-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-the-high-kings/",
+   "spotify": "https://open.spotify.com/artist/6wXjctGBzxkT0ghwfQ8FC0"
+  }
+ ]
+}

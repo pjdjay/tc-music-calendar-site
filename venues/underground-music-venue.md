@@ -1,52 +1,34 @@
 # Underground Music Venue (Minneapolis): upcoming shows
 
-13 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+7 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
-
-## Sunday, November 15, 2026
-
-- **Mystery Meat** · 18:30 · rock/indie · $12 · [tickets](https://link.dice.fm/M6b63a432570?utm_source=jambase) [info](https://www.jambase.com/show/mystery-meat-underground-music-venue-cafe-20261115) [spotify](https://open.spotify.com/artist/5moQ5ofA9Pu1SJoBOgzMQR)
-
-## Monday, November 16, 2026
-
-- **Black Stone Cherry** · 19:00 · rock/indie · [info](https://www.jambase.com/show/black-stone-cherry-underground-music-venue-cafe-20261116) [spotify](https://open.spotify.com/artist/6WMo39FU3nrpSz3qMgRKug)
-
-## Wednesday, November 18, 2026
-
-- **Infinexhuma w/ Juhyo, Sutekh Hexen** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43513729-infinexhuma-at-underground-music-venue-cafe?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/2KY6R3n4SczvWbqNFDREAt)
-
-## Thursday, November 19, 2026
-
-- **Unattractive Giant Monster** · 18:00 · metal/punk · $15 · [info](https://www.jambase.com/show/unattractive-giant-monster-underground-music-venue-cafe-20261119) [spotify](https://open.spotify.com/artist/1yOXlTgrI2ckHhgwxleSmO)
-
-## Tuesday, November 24, 2026
-
-- **June Panic** · 19:00 · rock/indie · $15 · [tickets](https://link.dice.fm/had412c47292?utm_source=jambase) [info](https://www.jambase.com/show/june-panic-underground-music-venue-cafe-20261124) [spotify](https://open.spotify.com/artist/2hJDOkpDX5T93m9D1XP0IU)
-
-## Saturday, December 5, 2026
-
-- **Divide the Fall** · 18:30 · metal/punk · $19.62 · [tickets](https://dice.fm/event/6adfcf0db2d69f000156d98c) [info](https://dice.fm/event/6adfcf0db2d69f000156d98c) [spotify](https://open.spotify.com/artist/3w02P5LROmfJbh1YFHvtmC)
-- **Den of Thieves** · 19:00 · rock/indie · $10 · [tickets](https://link.dice.fm/A45a86f26461?utm_source=jambase) [info](https://www.jambase.com/show/den-of-thieves-underground-music-venue-cafe-20261205) [spotify](https://open.spotify.com/artist/535cqxup78sItDT3vYCZHb)
-
-## Friday, December 11, 2026
-
-- **Ditch Pigeon** · 18:30 · rock/indie · $12 · [tickets](https://link.dice.fm/X4053a69cfeb?utm_source=jambase) [info](https://www.jambase.com/show/ditch-pigeon-underground-music-venue-cafe-20261211)
-
-## Saturday, December 12, 2026
-
-- **Boy Hero w/ more!, Virginia's Basement, Gauze** · 17:00 · metal/punk · $25.97 · [tickets](https://link.dice.fm/c034be066d89?utm_source=jambase) [info](https://dice.fm/event/6ad96282aa2460000131bfab) [spotify](https://open.spotify.com/artist/6I924s6x4qnOU181EbSGls)
-- **North By North w/ 1947** · 19:00 · unknown · $12 · [tickets](https://link.dice.fm/xd81001a0cb4?utm_source=jambase) [info](https://www.jambase.com/show/north-by-north-underground-music-venue-cafe-20261212) [spotify](https://open.spotify.com/artist/5IoXcA5DIDSG0QlNNoqQdZ)
-
-## Saturday, December 19, 2026
-
-- **Emo Night! w/ Loudernow** · 18:30 · rock/indie · $19.62 · [tickets](https://dice.fm/event/6af69aabc4992d00014aa81a) [info](https://dice.fm/event/6af69aabc4992d00014aa81a)
 
 ## Friday, January 8, 2027
 
-- **millennial falcon w/ The Over Unders** · 18:30 · unknown · [info](https://www.songkick.com/concerts/43516581-millennial-falcon-at-underground-music-venue-cafe?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/2mOrgCck9vhUuwvgGWT3VN)
+- **Millennial Falcon w/ The Over Unders** · 18:30 · unknown · $10 · [tickets](https://link.dice.fm/Oe29d5eda698?utm_source=jambase) [info](https://www.jambase.com/show/millennial-falcon-underground-music-venue-cafe-20270108) [spotify](https://open.spotify.com/artist/2mOrgCck9vhUuwvgGWT3VN)
 
 ## Saturday, January 16, 2027
 
-- **Thouxanbanfauni w/ Diego Money** · 19:00 · hip-hop/R&B · [info](https://www.songkick.com/concerts/43495052-thouxanbanfauni-at-underground-music-venue?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/1O8X4zxUh4AdAPFttOTlLr)
+- **Thouxanbanfauni w/ Diego Money** · 19:00 · hip-hop/R&B · $40 · [tickets](https://www.eventbrite.com/e/2004175508898?aff=ebdijbjambase&utm_source=jambase) [info](https://www.jambase.com/show/thouxanbanfauni-underground-music-venue-event-space-20270116) [spotify](https://open.spotify.com/artist/1O8X4zxUh4AdAPFttOTlLr)
+
+## Saturday, January 23, 2027
+
+- **Comehelpmae Minneapolis** · 19:00 · unknown · $28.57 · [tickets](https://dice.fm/event/6b11e995954484000155976f) [info](https://dice.fm/event/6b11e995954484000155976f)
+
+## Friday, January 29, 2027
+
+- **Gates Of Dawn** · 19:00 · unknown · $10 · [tickets](https://link.dice.fm/a3bc7ae84797?utm_source=jambase) [info](https://www.jambase.com/show/gates-of-dawn-underground-music-venue-cafe-20270129) [spotify](https://open.spotify.com/artist/1Kd9ptj3PTltF8ZytpIYi1)
+
+## Saturday, January 30, 2027
+
+- **Victory Reunion Show w/ The Uncouth, more!** · 19:00 · unknown · $25.97 · [tickets](https://dice.fm/event/6b2b0754d94271000176f679) [info](https://dice.fm/event/6b2b0754d94271000176f679)
+
+## Saturday, February 6, 2027
+
+- **The 99ers** · 19:00 · unknown · $12 · [tickets](https://link.dice.fm/zd2c7bd50698?utm_source=jambase) [info](https://www.jambase.com/show/the-99ers-underground-music-venue-cafe-20270206) [spotify](https://open.spotify.com/artist/6c4g31LJkC5cnitcQUSVem)
+
+## Friday, March 5, 2027
+
+- **Billy Marchiafava** · 18:00 · unknown · $20 · POSTPONED · [tickets](https://link.dice.fm/G143d4bd2ad7?utm_source=jambase) [info](https://www.jambase.com/show/billy-marchiafava-underground-music-venue-cafe-20270305) [spotify](https://open.spotify.com/artist/27foDL8SBDLivhZNlDsAza)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

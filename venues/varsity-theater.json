@@ -1,244 +1,14 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Varsity Theater",
  "city": "Minneapolis",
- "count": 21,
+ "count": 24,
  "shows": [
-  {
-   "id": "5495db45dfc3",
-   "headliner": "Absolutely Yours",
-   "openers": [
-    "Agnes Uncaged",
-    "Dilly Dally Alley",
-    "Kiernan"
-   ],
-   "date": "2026-11-18",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "pop",
-   "price": "$18.50",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-11-18-2026/event/0600654DEC184A5E",
-   "source": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-11-18-2026/event/0600654DEC184A5E",
-   "spotify": "https://open.spotify.com/artist/7Cm6Z98cAhI70GCdPTEoJu"
-  },
-  {
-   "id": "0e108e37f5d7",
-   "headliner": "Front & Center - Local MN Artist Showcase",
-   "openers": [],
-   "date": "2026-11-18",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "tickets": "https://www.livenation.com/event/vv17bZ_fGkMik7tr/front-center-local-mn-artist-showcase",
-   "source": "https://www.livenation.com/event/vv17bZ_fGkMik7tr/front-center-local-mn-artist-showcase"
-  },
-  {
-   "id": "5fd036a21719",
-   "headliner": "Dax",
-   "openers": [
-    "Gifted Hands"
-   ],
-   "date": "2026-11-19",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "price": "$35.15",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_1DnDzqu/dax-the-anger-management-tour",
-   "source": "https://www.livenation.com/event/vvG1bZ_1DnDzqu/dax-the-anger-management-tour",
-   "spotify": "https://open.spotify.com/artist/5icKdCmMhNMYoAzVBAWt39"
-  },
-  {
-   "id": "aff00e1b31be",
-   "headliner": "Giant Rooks",
-   "openers": [
-    "Gatlin"
-   ],
-   "date": "2026-11-20",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "pop",
-   "price": "$41.85",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_1hAgNyR/giant-rooks",
-   "source": "https://www.livenation.com/event/vvG1bZ_1hAgNyR/giant-rooks",
-   "spotify": "https://open.spotify.com/artist/5wD0owYApRtYmjPWavWKvb"
-  },
-  {
-   "id": "0c6c1c052fb8",
-   "headliner": "Russian Circles",
-   "openers": [
-    "Primitive Man"
-   ],
-   "date": "2026-11-21",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "price": "$35.65",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_u1XLrYH/russian-circles",
-   "source": "https://www.livenation.com/event/vvG1bZ_u1XLrYH/russian-circles",
-   "spotify": "https://open.spotify.com/artist/0AZ3VR0YbFcS0Kgei7L2QF"
-  },
-  {
-   "id": "8765b0935d75",
-   "headliner": "Matt Hansen",
-   "openers": [
-    "Avery Lynch",
-    "Conall Cafferty"
-   ],
-   "date": "2026-11-22",
-   "start_time": "18:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "pop",
-   "price": "$33.15",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_59CDmeI/matt-hansen-the-orchid-tour",
-   "source": "https://www.livenation.com/event/vvG1bZ_59CDmeI/matt-hansen-the-orchid-tour",
-   "spotify": "https://open.spotify.com/artist/6wlhqnATSJIc0NQ64VxOVJ"
-  },
-  {
-   "id": "dda5f33c2eb4",
-   "headliner": "Insomnium",
-   "openers": [
-    "Amorphis",
-    "Hinayana"
-   ],
-   "date": "2026-11-24",
-   "start_time": "18:30",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "metal/punk",
-   "price": "$39.85",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vv1AkZkfbGkeX1W0U/insomnium-amorphis",
-   "source": "https://www.livenation.com/event/vv1AkZkfbGkeX1W0U/insomnium-amorphis",
-   "spotify": "https://open.spotify.com/artist/3uIgLG971oRM5fe6v8lvQS"
-  },
-  {
-   "id": "df23b8560570",
-   "headliner": "bleood",
-   "openers": [],
-   "date": "2026-11-27",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "price": "$33.15",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vv1AkZkf3Gkd3F4Vg/bleood-kill-your-idols-tour",
-   "source": "https://www.livenation.com/event/vv1AkZkf3Gkd3F4Vg/bleood-kill-your-idols-tour",
-   "spotify": "https://open.spotify.com/artist/41GfvEtCZu3KXaThpF01c1"
-  },
-  {
-   "id": "d9b6952c0d14",
-   "headliner": "Gimme Gimme Disco",
-   "openers": [],
-   "date": "2026-11-28",
-   "start_time": "20:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "pop",
-   "hidden_category": "dj_night",
-   "tickets": "https://www.livenation.com/event/vv17bZ_3GkVPHA1I/gimme-gimme-disco",
-   "source": "https://www.livenation.com/event/vv17bZ_3GkVPHA1I/gimme-gimme-disco"
-  },
-  {
-   "id": "3ba59ccd4657",
-   "headliner": "Rhye",
-   "openers": [],
-   "date": "2026-12-04",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "pop",
-   "price": "$45",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_GKWHeTy/rhye-joy-tour",
-   "source": "https://www.livenation.com/event/vvG1bZ_GKWHeTy/rhye-joy-tour",
-   "spotify": "https://open.spotify.com/artist/2AcUPzkVWo81vumdzeLLRN"
-  },
-  {
-   "id": "1764bcd918b3",
-   "headliner": "Decent Criminal",
-   "openers": [],
-   "date": "2026-12-10",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "source": "https://www.songkick.com/concerts/43431665-decent-criminal-at-varsity-theater?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6lJSu1HwPKz6sUgUkPfii2"
-  },
-  {
-   "id": "90ea71b9dff8",
-   "headliner": "House of Heavy",
-   "openers": [],
-   "date": "2026-12-11",
-   "start_time": "20:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "hidden_category": "dj_night",
-   "tickets": "https://www.ticketmaster.com/house-of-heavy-minneapolis-minnesota-12-11-2026/event/06006545EEB717BA",
-   "source": "https://www.livenation.com/event/vv1AkZk4AGkdmcsrB/house-of-heavy",
-   "spotify": "https://open.spotify.com/artist/2rhAt6ujpEoKucvM3CWxOZ"
-  },
-  {
-   "id": "77ea74d5ddb7",
-   "headliner": "R&B Only",
-   "openers": [],
-   "date": "2026-12-18",
-   "start_time": "20:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "tickets": "https://www.livenation.com/event/vv17bZ_oGkRp-lc8/r-b-only",
-   "source": "https://www.livenation.com/event/vv17bZ_oGkRp-lc8/r-b-only",
-   "spotify": "https://open.spotify.com/artist/48zrLqRRtFQ7jAeWNs1j7F"
-  },
-  {
-   "id": "fe59631d6454",
-   "headliner": "Meredith Marks",
-   "openers": [],
-   "date": "2026-12-19",
-   "start_time": "19:00",
-   "venue": "Varsity Theater",
-   "venue_slug": "varsity-theater",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "hidden_category": "dj_night",
-   "price": "$49.50",
-   "is_free": false,
-   "tickets": "https://www.livenation.com/event/vv17bZ_3Gkl6IicO/dj-meredith-marks-you-can-dance-tour",
-   "source": "https://www.livenation.com/event/vv17bZ_3Gkl6IicO/dj-meredith-marks-you-can-dance-tour",
-   "spotify": "https://open.spotify.com/artist/2INGu695yMTjsEfkDQlHpv"
-  },
   {
    "id": "e6fb66691dad",
    "headliner": "Reventón NYE 2027",
@@ -252,7 +22,9 @@
    "city": "Minneapolis",
    "genre": "Latin",
    "hidden_category": "dj_night",
-   "tickets": "https://www.ticketmaster.com/reventon-nye-2027-with-cristian-baca-minneapolis-minnesota-12-31-2026/event/0600656209693C60",
+   "price": "$26.35",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1FbZ_pFaQKZdu6v/reventon-nye-2027-with-cristian-baca",
    "source": "https://www.livenation.com/event/vv1FbZ_pFaQKZdu6v/reventon-nye-2027-with-cristian-baca"
   },
   {
@@ -273,6 +45,39 @@
    "tickets": "https://www.livenation.com/event/vvG1bZ_u1znuXP/know-good-against-all-odds-tour",
    "source": "https://www.livenation.com/event/vvG1bZ_u1znuXP/know-good-against-all-odds-tour",
    "spotify": "https://open.spotify.com/artist/4iogDJBJ2BO2jl8OkPrfpx"
+  },
+  {
+   "id": "7c00332c0898",
+   "headliner": "Conzemius",
+   "openers": [
+    "Mahfouz",
+    "SoulFlower",
+    "Woolly Mack"
+   ],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$16",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-01-20-2027/event/06006588F588E80D",
+   "source": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-01-20-2027/event/06006588F588E80D",
+   "spotify": "https://open.spotify.com/artist/1WHuI1qdQkLVMHcy2L0EME"
+  },
+  {
+   "id": "8ec236544cb0",
+   "headliner": "Front & Center - Local MN Artist Showcase",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.livenation.com/event/vv1AkZkpFGkdgxCOu/front-center-local-mn-artist-showcase",
+   "source": "https://www.livenation.com/event/vv1AkZkpFGkdgxCOu/front-center-local-mn-artist-showcase"
   },
   {
    "id": "46a68a517320",
@@ -357,6 +162,277 @@
    "tickets": "https://www.livenation.com/event/vv1AkZkfNGkdwKd1p/corey-kent-s-heartland-rock-and-roll-tour-2027",
    "source": "https://www.livenation.com/event/vv1AkZkfNGkdwKd1p/corey-kent-s-heartland-rock-and-roll-tour-2027",
    "spotify": "https://open.spotify.com/artist/3sUpZrkehiGBaMzs2h9Mmc"
+  },
+  {
+   "id": "c0f06a60f92a",
+   "headliner": "Ashley Cooke",
+   "openers": [
+    "Hannah McFarland"
+   ],
+   "date": "2027-02-12",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$34.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_KGkzNDcg1/ashley-cooke-the-baby-blues-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_KGkzNDcg1/ashley-cooke-the-baby-blues-tour",
+   "spotify": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+  },
+  {
+   "id": "bb17cb6a657e",
+   "headliner": "Eluveitie",
+   "openers": [
+    "NiNi",
+    "Illumishade",
+    "nini music"
+   ],
+   "date": "2027-02-19",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$45",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_3GkiarD53/eluveitie",
+   "source": "https://www.livenation.com/event/vv17bZ_3GkiarD53/eluveitie",
+   "spotify": "https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT"
+  },
+  {
+   "id": "001b919dc8af",
+   "headliner": "Pecos & The Rooftops",
+   "openers": [],
+   "date": "2027-02-20",
+   "start_time": "18:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$33.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1kbZ_p0JG7Dn1p/pecos-the-rooftops",
+   "source": "https://www.livenation.com/event/vv1kbZ_p0JG7Dn1p/pecos-the-rooftops",
+   "spotify": "https://open.spotify.com/artist/5KbiLoVLLIHM5vZ0RM9WMU"
+  },
+  {
+   "id": "4849967f735b",
+   "headliner": "Caskets",
+   "openers": [
+    "Nerv",
+    "True North"
+   ],
+   "date": "2027-02-21",
+   "start_time": "18:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$33.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_4GkM9hi3L/caskets",
+   "source": "https://www.livenation.com/event/vv17bZ_4GkM9hi3L/caskets",
+   "spotify": "https://open.spotify.com/artist/2XIbOWDT5vZPW7jNyzdfcK"
+  },
+  {
+   "id": "a11d27262caf",
+   "headliner": "Twin Temple",
+   "openers": [
+    "Nuovo Testamento"
+   ],
+   "date": "2027-02-24",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_KGkY1MxwQ/twin-temple-doomed-lovers-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_KGkY1MxwQ/twin-temple-doomed-lovers-tour",
+   "spotify": "https://open.spotify.com/artist/5NYEE4kgrEZPlM3DxUsTyc"
+  },
+  {
+   "id": "df21a70e2209",
+   "headliner": "Pigeons Playing Ping Pong",
+   "openers": [
+    "Hot Like Mars"
+   ],
+   "date": "2027-03-03",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong",
+   "source": "https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong",
+   "spotify": "https://open.spotify.com/artist/52NOvMXEjgf8MQl0qop2dl"
+  },
+  {
+   "id": "d8fe499fd112",
+   "headliner": "Usama Siddiquee",
+   "openers": [],
+   "date": "2027-03-05",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee",
+   "source": "https://www.livenation.com/event/vvG1bZ_CliU3gX/usama-siddiquee"
+  },
+  {
+   "id": "22c607788e17",
+   "headliner": "Mod Sun",
+   "openers": [
+    "Public Works"
+   ],
+   "date": "2027-03-06",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour",
+   "spotify": "https://open.spotify.com/artist/3u2R8st1bb6zfBqNWceRXG"
+  },
+  {
+   "id": "36d2963667e8",
+   "headliner": "Northlane",
+   "openers": [
+    "Allt",
+    "Aviana",
+    "Reliqa"
+   ],
+   "date": "2027-03-07",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$33.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1kbZ_KG0G7MBf_/northlane-the-anemoia-tour",
+   "source": "https://www.livenation.com/event/vv1kbZ_KG0G7MBf_/northlane-the-anemoia-tour",
+   "spotify": "https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9"
+  },
+  {
+   "id": "4d4c295b0589",
+   "headliner": "Beast In Black",
+   "openers": [
+    "Gloryhammer"
+   ],
+   "date": "2027-03-08",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk4pGkdRJeqE/beast-in-black-north-american-tour-2027",
+   "source": "https://www.livenation.com/event/vv1AkZk4pGkdRJeqE/beast-in-black-north-american-tour-2027",
+   "spotify": "https://open.spotify.com/artist/0rEuaTPLMhlViNCJrg3NEH"
+  },
+  {
+   "id": "b09469170c19",
+   "headliner": "Escape The Fate",
+   "openers": [
+    "The Word Alive",
+    "Eyes Set To Kill",
+    "The Haunt",
+    "Renesans"
+   ],
+   "date": "2027-03-09",
+   "start_time": "17:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$37.65",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_9GkMN-5oK/escape-the-fate-the-last-goodbye-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_9GkMN-5oK/escape-the-fate-the-last-goodbye-tour",
+   "spotify": "https://open.spotify.com/artist/5ojhEavq6altxW8fWIlLum"
+  },
+  {
+   "id": "79748c7e5603",
+   "headliner": "Blondshell",
+   "openers": [
+    "Prewn"
+   ],
+   "date": "2027-03-11",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "status": "postponed",
+   "price": "$40.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour",
+   "source": "https://www.livenation.com/event/vvG1bZ_1DoDKri/blondshell-scaring-strangers-tour",
+   "spotify": "https://open.spotify.com/artist/7qrEXiLLnWkkYHhadZ1Oij"
+  },
+  {
+   "id": "a30aa32fd44c",
+   "headliner": "Jay Jurden",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "18:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "status": "postponed",
+   "tickets": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
+   "source": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
+   "spotify": "https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f"
+  },
+  {
+   "id": "b24abbe37055",
+   "headliner": "Boundaries",
+   "openers": [
+    "Spite",
+    "The Callous Daoboys",
+    "Your Spirit Dies"
+   ],
+   "date": "2027-03-16",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$37.65",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1kbZ_pfNG7MZcq/boundaries",
+   "source": "https://www.livenation.com/event/vv1kbZ_pfNG7MZcq/boundaries",
+   "spotify": "https://open.spotify.com/artist/7a29ko2je7GUMrbmwn4t3I"
+  },
+  {
+   "id": "e29c0839fc20",
+   "headliner": "Sasha Keable",
+   "openers": [
+    "EJ Ross"
+   ],
+   "date": "2027-03-22",
+   "start_time": "17:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "price": "$112.10",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour",
+   "source": "https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour",
+   "spotify": "https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf"
   }
  ]
 }

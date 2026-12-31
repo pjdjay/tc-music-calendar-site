@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -10,18 +10,19 @@
  "count": 1,
  "shows": [
   {
-   "id": "4794ab59c04f",
-   "headliner": "Drake Walters",
-   "openers": [],
-   "date": "2026-12-11",
-   "start_time": "18:00",
+   "id": "43f0347e4264",
+   "headliner": "AC Slater",
+   "openers": [
+    "Westend"
+   ],
+   "date": "2027-01-23",
+   "start_time": "13:00",
    "venue": "Buck '54 Bar & Grill",
    "venue_slug": "buck-54-bar-grill",
    "city": "Burnsville",
    "genre": "unknown",
-   "price": "Free",
-   "is_free": true,
-   "source": "https://buckhill.com/events/free-live-music-w-drake-walters/"
+   "source": "https://www.jambase.com/show/ac-slater-buck-hill-ski-snowboard-20270123",
+   "spotify": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
   }
  ]
 }

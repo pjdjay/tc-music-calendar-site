@@ -1,26 +1,81 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-16",
- "count": 8,
+ "count": 32,
  "shows": [
   {
-   "id": "2dabbc624e74",
-   "headliner": "Minnesota Orchestra: Amadeus Live with the Minnesota Orchestra",
-   "openers": [],
+   "id": "17adedfa12d8",
+   "headliner": "Sammie Jean Cohen",
+   "openers": [
+    "Catfish Troy"
+   ],
    "date": "2027-01-16",
-   "start_time": "19:00",
-   "venue": "Orchestra Hall",
-   "venue_slug": "orchestra-hall",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/sammie-jean-cohen/",
+   "spotify": "https://open.spotify.com/artist/2UEwAXDWJPq5HkliXuUD1e"
+  },
+  {
+   "id": "47a1b84f9584",
+   "headliner": "Dead of Winter Festival",
+   "openers": [
+    "Barns Courtney",
+    "Ron Gallo",
+    "Good Boy Daisy",
+    "Landon Conrath",
+    "Miguel Dakota",
+    "Nate Amor"
+   ],
+   "date": "2027-01-16",
+   "start_time": "16:00",
+   "venue": "State Theatre",
+   "venue_slug": "state-theatre",
    "city": "Minneapolis",
-   "genre": "classical",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7xpFI",
-   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+   "genre": "pop",
+   "price": "$37.95",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/dead-of-winter-music-festival-minneapolis-minnesota-01-16-2027/event/06006583DC7A1483",
+   "source": "https://www.ticketmaster.com/dead-of-winter-music-festival-minneapolis-minnesota-01-16-2027/event/06006583DC7A1483"
+  },
+  {
+   "id": "8331c3f1574d",
+   "headliner": "St. Paul Peterson",
+   "openers": [
+    "Jesse Johnson",
+    "The Mpls Funk All Stars"
+   ],
+   "date": "2027-01-16",
+   "start_time": "18:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$41.95",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/55166967/stpaul-perterson-mpls-funk-allstars-minneapolis-dakota",
+   "source": "https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/1/"
+  },
+  {
+   "id": "112ee2643484",
+   "headliner": "Trellis",
+   "openers": [
+    "Searchlights"
+   ],
+   "date": "2027-01-16",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/trellis/"
   },
   {
    "id": "2a74d42dd503",
@@ -32,9 +87,25 @@
    "venue_slug": "fillmore-minneapolis",
    "city": "Minneapolis",
    "genre": "pop",
+   "price": "$77",
+   "is_free": false,
    "tickets": "https://www.ticketmaster.com/wonho-2027-world-tour-noche-minneapolis-minnesota-01-16-2027/event/06006563E70FEC76",
    "source": "https://www.ticketmaster.com/wonho-2027-world-tour-noche-minneapolis-minnesota-01-16-2027/event/06006563E70FEC76",
    "spotify": "https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D"
+  },
+  {
+   "id": "5695a3726007",
+   "headliner": "Romance After Dark",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "age": "18+",
+   "tickets": "https://www.etix.com/ticket/p/55288960/hot-reads-and-sweethearts-presents-romance-after-dark-saint-paul-amsterdam-bar-hall?partner_id=100",
+   "source": "https://events.amsterdambarandhall.com/event/hot-reads-and-sweethearts-presents-romance-after-dark/amsterdam-bar-hall/saint-paul-minnesota/"
   },
   {
    "id": "802a9f68fac6",
@@ -48,8 +119,93 @@
    "venue_slug": "underground-music-venue",
    "city": "Minneapolis",
    "genre": "hip-hop/R&B",
-   "source": "https://www.songkick.com/concerts/43495052-thouxanbanfauni-at-underground-music-venue?utm_medium=organic&utm_source=microformat",
+   "price": "$40",
+   "is_free": false,
+   "tickets": "https://www.eventbrite.com/e/2004175508898?aff=ebdijbjambase&utm_source=jambase",
+   "source": "https://www.jambase.com/show/thouxanbanfauni-underground-music-venue-event-space-20270116",
    "spotify": "https://open.spotify.com/artist/1O8X4zxUh4AdAPFttOTlLr"
+  },
+  {
+   "id": "269a055a3c22",
+   "headliner": "Gathering Darkness IV",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Uptown VFW",
+   "venue_slug": "uptown-vfw",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "tickets": "https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613?default_theme=true",
+   "source": "https://app.opendate.io/e/gathering-darkness-iv-january-16-2027-815613?default_theme=true"
+  },
+  {
+   "id": "277f484150c8",
+   "headliner": "Regulator Watts",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Zhora Darling",
+   "venue_slug": "zhora-darling",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25.38",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/wc3913577b5d?utm_source=jambase",
+   "source": "https://dice.fm/event/6af7abc0f8e0850001c81273",
+   "spotify": "https://open.spotify.com/artist/0f25FkcqlNxQjUtlq05BQ5"
+  },
+  {
+   "id": "5b66da964c3e",
+   "headliner": "Porchlight Trio",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-porchlight-trio-2/"
+  },
+  {
+   "id": "ef4f7c5f7fb6",
+   "headliner": "Ryan Stevenson and Presence Music",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Heart of the City",
+   "venue_slug": "heart-of-the-city",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://heartofthecity.org/go/events/6825175?feature_id=480644&occurrence_id=789689280&popup=1"
+  },
+  {
+   "id": "5b39c930698d",
+   "headliner": "Saturday Night Jazz – S1 E3 – Marianna Trench",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/saturday-night-jazz-s1-e3-marianna-trench/"
+  },
+  {
+   "id": "dc4a8e877965",
+   "headliner": "Shuge",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "price": "Advance $15 Day of Show $17",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-shuge-1-16-2027",
+   "spotify": "https://open.spotify.com/artist/6K0YGX255v474682p6eZnf"
   },
   {
    "id": "c422a4cba444",
@@ -69,15 +225,112 @@
   {
    "id": "6e569f160c60",
    "headliner": "Lissie",
-   "openers": [],
+   "openers": [
+    "Sounding Arrow"
+   ],
    "date": "2027-01-16",
    "start_time": "19:30",
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
    "genre": "rock/indie",
-   "source": "https://www.songkick.com/concerts/43512376-lissie-at-parkway-theater?utm_medium=organic&utm_source=microformat",
+   "price": "$39 Advance / $44 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/55406493/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/lissie-2027-2",
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
+  },
+  {
+   "id": "7d97ae885b6c",
+   "headliner": "Daybreak Trio",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$15",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/daybreak-trio-january-2027"
+  },
+  {
+   "id": "2caee23a0c05",
+   "headliner": "School of Rock",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:30",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
+   "spotify": "https://open.spotify.com/artist/7eyKwkXx17LSDi5WrrooGe"
+  },
+  {
+   "id": "b8851f546753",
+   "headliner": "Antje Duvekot",
+   "openers": [
+    "David Berkeley"
+   ],
+   "date": "2027-01-16",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$15.40",
+   "is_free": false,
+   "source": "https://www.jambase.com/show/antje-duvekot-the-cedar-20270116",
+   "spotify": "https://open.spotify.com/artist/31XQG7XFy8NkgA1ZLPZM3S"
+  },
+  {
+   "id": "8348a4f25a55",
+   "headliner": "Sallyforth Album Release",
+   "openers": [
+    "Fend",
+    "Lake Davi"
+   ],
+   "date": "2027-01-16",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1710122/sallyforth-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-sallyforth/",
+   "spotify": "https://open.spotify.com/artist/4dsL73qY2lBh4bwHNYItNk"
+  },
+  {
+   "id": "54cfd326e31d",
+   "headliner": "Swirlies",
+   "openers": [
+    "Tuffie"
+   ],
+   "date": "2027-01-16",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-swirlies/"
+  },
+  {
+   "id": "63fe2e3b79d4",
+   "headliner": "Waking Murphy",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "20:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/waking-murphy/?lre_date=2027-01-16"
   },
   {
    "id": "17a74f4086e8",
@@ -97,6 +350,21 @@
    "tickets": "https://www.livenation.com/event/vvG1bZ_u1znuXP/know-good-against-all-odds-tour",
    "source": "https://www.livenation.com/event/vvG1bZ_u1znuXP/know-good-against-all-odds-tour",
    "spotify": "https://open.spotify.com/artist/4iogDJBJ2BO2jl8OkPrfpx"
+  },
+  {
+   "id": "5bdf579d0897",
+   "headliner": "St. Paul Peterson",
+   "openers": [
+    "Jesse Johnson",
+    "The Mpls Funk All Stars"
+   ],
+   "date": "2027-01-16",
+   "start_time": "20:30",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "source": "https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/2/"
   },
   {
    "id": "6ff990588b39",
@@ -129,6 +397,119 @@
    "age": "18+",
    "tickets": "https://www.axs.com/events/1672946/crimewave-a-goth-post-punk-darkwave-party-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-crimewave/"
+  },
+  {
+   "id": "f09ab9c9b9c1",
+   "headliner": "Richard Finger",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43534045-richard-finger-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/6RpTSnRCbiGgArzdMeklj7"
+  },
+  {
+   "id": "3e062328b1ce",
+   "headliner": "JET LAG – Bakarii’s Homecoming",
+   "openers": [
+    "EP Release Party"
+   ],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "price": "$18 adv / $25 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/V8kOTvWxFCKaryI0x0V1/dates/XZl7gLOWNJMZ6Ry1zTx7?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ozone-creations-20270116",
+   "source": "https://www.icehousempls.com/shows/ozone-creations-presents-jet-lag-bakariis-homecoming-ep-release-party/"
+  },
+  {
+   "id": "debcf2bcbd0b",
+   "headliner": "ERRL",
+   "openers": [
+    "Witch Tree",
+    "Northern Hammer"
+   ],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-17",
+   "source": "https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/"
+  },
+  {
+   "id": "d9e5d823ffc3",
+   "headliner": "Hoang",
+   "openers": [
+    "Free Entry 21+ Til 10:30Pm"
+   ],
+   "date": "2027-01-16",
+   "start_time": "22:00",
+   "venue": "Myth Live",
+   "venue_slug": "myth-live",
+   "city": "Maplewood",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "price": "$26.33",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/78213879/hoang-wtwlght-maplewood-myth-live?partner_id=100",
+   "source": "https://mythlive.com/event/hoang-w-twlght/myth-live/st-paul-minnesota/",
+   "spotify": "https://open.spotify.com/artist/2KjxvxgJvbwweNVRMSuIRG"
+  },
+  {
+   "id": "6dda94da3b62",
+   "headliner": "Not That Innocent (2000's Party)",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "22:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "22:00",
+   "age": "21+",
+   "tickets": "https://tickets.venuepilot.com/e/not-that-innocent-2000-s-party-2027-01-16-green-room-minneapolis-fef877",
+   "source": "https://www.greenroommn.com/events#/events/208329"
+  },
+  {
+   "id": "e38d036bab1f",
+   "headliner": "The Del-Viles",
+   "openers": [
+    "Robyn Jamner",
+    "Gill Weather"
+   ],
+   "date": "2027-01-16",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thedelviles?vrfl=MWRscTRmNnczYmt3eA=="
+  },
+  {
+   "id": "796678dad900",
+   "headliner": "Late Night Lounge: Radio Pocho",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "22:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "22:30",
+   "hidden_category": "dj_night",
+   "price": "$5 at the Door",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/radio-pocho-jan-2027"
   }
  ]
 }

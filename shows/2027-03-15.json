@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-15",
+ "count": 1,
+ "shows": [
+  {
+   "id": "8932d38c1ee7",
+   "headliner": "Avi Kaplan",
+   "openers": [
+    "Jaguar Sun"
+   ],
+   "date": "2027-03-15",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$45 Advance / $50 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/63826428/avi-kaplan-with-special-guest-jaguar-sun-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/avi-kaplan",
+   "spotify": "https://open.spotify.com/artist/179MtpbgyNgeNnwNVqnn4p"
+  }
+ ]
+}

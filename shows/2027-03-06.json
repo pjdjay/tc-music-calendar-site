@@ -1,0 +1,108 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-06",
+ "count": 6,
+ "shows": [
+  {
+   "id": "3d0ed03c640f",
+   "headliner": "Crowe Boys",
+   "openers": [
+    "Gareth"
+   ],
+   "date": "2027-03-06",
+   "start_time": "18:45",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1676100/crowe-boys-gareth-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-crowe-boys-gareth/",
+   "spotify": "https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id"
+  },
+  {
+   "id": "d45dfebb2364",
+   "headliner": "Jeff Arcuri",
+   "openers": [],
+   "date": "2027-03-06",
+   "start_time": "19:00",
+   "venue": "State Theatre",
+   "venue_slug": "state-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43293269-jeff-arcuri-at-state-theatre?utm_medium=organic&utm_source=microformat"
+  },
+  {
+   "id": "22c607788e17",
+   "headliner": "Mod Sun",
+   "openers": [
+    "Public Works"
+   ],
+   "date": "2027-03-06",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_pGkT16j0H/mod-sun-don-t-be-a-poet-tour",
+   "spotify": "https://open.spotify.com/artist/3u2R8st1bb6zfBqNWceRXG"
+  },
+  {
+   "id": "b450d253e06b",
+   "headliner": "Capstan",
+   "openers": [
+    "Fire from the Gods",
+    "Midwinter"
+   ],
+   "date": "2027-03-06",
+   "start_time": "19:30",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "metal/punk",
+   "doors_time": "18:30",
+   "price": "$35.25",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://www.ticketmaster.com/event/06006566DFAF680F",
+   "source": "https://events.amsterdambarandhall.com/event/capstan/amsterdam-bar-hall/saint-paul-minnesota/",
+   "spotify": "https://open.spotify.com/artist/3cb9CRWtkBQNjVLQNLP9FE"
+  },
+  {
+   "id": "879c3a1ae01c",
+   "headliner": "Guster",
+   "openers": [],
+   "date": "2027-03-06",
+   "start_time": "20:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70-70",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70-70",
+   "spotify": "https://open.spotify.com/artist/34XlPCFfB4vT7P1ekWq9Jc"
+  },
+  {
+   "id": "0327a6a5e75b",
+   "headliner": "Angrybaby",
+   "openers": [],
+   "date": "2027-03-06",
+   "start_time": "22:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43534387-angrybaby-at-loft-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/5TAU3fcCF32FqKMrdbXfRr"
+  }
+ ]
+}

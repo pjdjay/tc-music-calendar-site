@@ -1,0 +1,61 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-31",
+ "count": 3,
+ "shows": [
+  {
+   "id": "11c5d8bb3b05",
+   "headliner": "Jason Carter",
+   "openers": [],
+   "date": "2027-01-31",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://theparkwaytheater.com/all-events/carter-cleveland",
+   "source": "https://www.jambase.com/show/jason-carter-the-parkway-theater-20270131",
+   "spotify": "https://open.spotify.com/artist/3qg6YysLbvZgzhzKcTAf4r"
+  },
+  {
+   "id": "6e7dedf1ed54",
+   "headliner": "Carter",
+   "openers": [
+    "Cleveland"
+   ],
+   "date": "2027-01-31",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$59 Advance / $69 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/36161555/carter-cleveland-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/carter-cleveland"
+  },
+  {
+   "id": "dcaace2f584e",
+   "headliner": "BabyTron",
+   "openers": [
+    "Kasher Quon"
+   ],
+   "date": "2027-01-31",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1705103/babytron-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-01-babytron/",
+   "spotify": "https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk"
+  }
+ ]
+}

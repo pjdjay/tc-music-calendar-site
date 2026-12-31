@@ -1,0 +1,59 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-14",
+ "count": 3,
+ "shows": [
+  {
+   "id": "2bc0435687c1",
+   "headliner": "Voces8",
+   "openers": [],
+   "date": "2027-02-14",
+   "start_time": null,
+   "venue": "Bethlehem Lutheran Church Twin Cities (Bethlehem Music Series)",
+   "venue_slug": "bethlehem-lutheran-church-twin-cities-bethlehem-music-series",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.bethlehemmusicseries.org/upcoming-events/",
+   "spotify": "https://open.spotify.com/artist/32nW8kGbs65y8CSlIvREuc"
+  },
+  {
+   "id": "6a97dd9d3bc7",
+   "headliner": "Pink Martini",
+   "openers": [],
+   "date": "2027-02-14",
+   "start_time": "14:00",
+   "venue": "Pantages Theatre",
+   "venue_slug": "pantages-theatre",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$57.95",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/pink-martini-minneapolis-minnesota-02-14-2027/event/06006505B197CBF5",
+   "source": "https://www.ticketmaster.com/pink-martini-minneapolis-minnesota-02-14-2027/event/06006505B197CBF5",
+   "spotify": "https://open.spotify.com/artist/6KyUat70qaniuiZq63HzFZ"
+  },
+  {
+   "id": "7c7fc763d0fc",
+   "headliner": "Hans Williams",
+   "openers": [
+    "phin"
+   ],
+   "date": "2027-02-14",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1642791/hans-williams-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-hans-williams/",
+   "spotify": "https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj"
+  }
+ ]
+}

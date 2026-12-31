@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2026-12-31",
- "count": 7,
+ "count": 36,
  "shows": [
   {
-   "id": "6efd21622c11",
-   "headliner": "New Year’s",
+   "id": "56ccd8a1eb27",
+   "headliner": "New Year’s Eve: Party Under the Stars",
    "openers": [],
    "date": "2026-12-31",
    "start_time": null,
@@ -18,8 +18,172 @@
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
    "genre": "unknown",
-   "source": "https://mysticlake.com/shows-and-events/new-years",
-   "spotify": "https://open.spotify.com/artist/2pHlr7VUi2CUHOkZh6ihTd"
+   "source": "https://mysticlake.com/shows-and-events/new-years/"
+  },
+  {
+   "id": "40b9ddcfea1d",
+   "headliner": "YOOKiE",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": null,
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/yookie-skyway-theatre-20261231",
+   "spotify": "https://open.spotify.com/artist/26RHyTSsP5JoS4udf8txU5"
+  },
+  {
+   "id": "9c6d7b164f97",
+   "headliner": "New Year's Eve",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "11:00",
+   "venue": "201 Tavern",
+   "venue_slug": "201-tavern",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events"
+  },
+  {
+   "id": "57524e1dc364",
+   "headliner": "Taproom Open 12:00-6:00",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "12:00",
+   "venue": "56 Brewing",
+   "venue_slug": "56-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://56brewing.com/event/taproom-open-1200-600-2/"
+  },
+  {
+   "id": "acbd480fb576",
+   "headliner": "Utepils Brewing's European New Year's Eve",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "14:00",
+   "venue": "Utepils Brewing",
+   "venue_slug": "utepils-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/"
+  },
+  {
+   "id": "a4ce92e24e3b",
+   "headliner": "Potters Pasties",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "16:00",
+   "venue": "Utepils Brewing",
+   "venue_slug": "utepils-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://utepilsbrewing.com/series/potters-pasties/"
+  },
+  {
+   "id": "65a89002759a",
+   "headliner": "Nye At Abc",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "16:00",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://animalesbbq.com/calendar/new-years-eve-2027"
+  },
+  {
+   "id": "b512fe8312cb",
+   "headliner": "New Year’s Eve",
+   "openers": [
+    "Laeton Olaleye",
+    "Xavier Johnson Ryan"
+   ],
+   "date": "2026-12-31",
+   "start_time": "16:15",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "NO COVER",
+   "is_free": true,
+   "source": "https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan"
+  },
+  {
+   "id": "78eea330d74e",
+   "headliner": "Davina and The Vagabonds",
+   "openers": [
+    "New Year's Eve"
+   ],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$201.70",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/event/new-years-eve-w-davina-and-the-vagabonds-dec31-2026/2026-12-31/1/",
+   "spotify": "https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd"
+  },
+  {
+   "id": "d69aad4e2711",
+   "headliner": "Fever Pitch",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/fever-pitch/"
+  },
+  {
+   "id": "c13b285adc76",
+   "headliner": "Jake La Botz",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "hidden_category": "residency",
+   "recurrence": "every other Thursday",
+   "source": "https://thedublinerpub.com/show/jake-la-botz/?lre_date=2026-12-31",
+   "spotify": "https://open.spotify.com/artist/7pHtidPDRlqg71cTcwjWQX"
+  },
+  {
+   "id": "f8dffb7e0f92",
+   "headliner": "New Year’s Eve",
+   "openers": [
+    "Steve Kenny Quintet Play Coltrane"
+   ],
+   "date": "2026-12-31",
+   "start_time": "18:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$150",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/steve-kenny-quintet-play-coltrane-nye-2026"
+  },
+  {
+   "id": "4febcb4c60a2",
+   "headliner": "Twin Peaks The Return",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "price": "Advance $15 Day of Show $17",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-peephole-presents-twin-peaks-the-return-12-31-2026"
   },
   {
    "id": "17d7bb5504d9",
@@ -38,6 +202,47 @@
    "spotify": "https://open.spotify.com/artist/746tZ75FIMngviowpCuCEj"
   },
   {
+   "id": "c5e1059f85df",
+   "headliner": "NYE 2027",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "tickets": "https://events.leapevents.com/event/nye-2027",
+   "source": "https://skywaytheatre.com/event/nye-2027/"
+  },
+  {
+   "id": "b637fade23d0",
+   "headliner": "New Years Eve Party",
+   "openers": [
+    "Generation Radio"
+   ],
+   "date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "201 Tavern",
+   "venue_slug": "201-tavern",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://www.201tavern.com/anoka-201-tavern-beer-garden-and-grill-events",
+   "spotify": "https://open.spotify.com/artist/62XSGh4Ka6uj2IwhnbaO4X"
+  },
+  {
+   "id": "f020c6f71105",
+   "headliner": "New Year’s Eve at Troubadour",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "Troubadour",
+   "venue_slug": "troubadour",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://troubadourwinebar.com/events"
+  },
+  {
    "id": "a0712ae77bb6",
    "headliner": "New Years Eve Celebration",
    "openers": [],
@@ -46,9 +251,22 @@
    "venue": "Orchestra Hall",
    "venue_slug": "orchestra-hall",
    "city": "Minneapolis",
-   "genre": "classical",
+   "genre": "unknown",
    "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_",
    "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7JZ1_"
+  },
+  {
+   "id": "1952c4941943",
+   "headliner": "Y2GAY: an exclusively sapphic NYE party",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "20:30",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/y2gay-an-exclusively-sapphic-nye-party-december-31-2026-711898"
   },
   {
    "id": "955aac1f2709",
@@ -63,7 +281,7 @@
    "venue_slug": "armory",
    "city": "Minneapolis",
    "genre": "electronic",
-   "price": "$76.55",
+   "price": "$147.20",
    "is_free": false,
    "tickets": "https://www.livenation.com/event/vv17bZ_3GkD0tTSd/gryffin",
    "source": "https://www.livenation.com/event/vv17bZ_3GkD0tTSd/gryffin",
@@ -90,7 +308,9 @@
   {
    "id": "3f6e356530cb",
    "headliner": "FINAL DROP ⏤ House & Techno NYE Party",
-   "openers": [],
+   "openers": [
+    "Lucky The Unfortunate • Ray Callahan • Just10 • Omeba"
+   ],
    "date": "2026-12-31",
    "start_time": "21:00",
    "venue": "Fine Line",
@@ -102,6 +322,20 @@
    "age": "18+",
    "tickets": "https://www.axs.com/events/1690335/final-drop-house-techno-nye-party-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2026-12-final-drop-house-techno-nye-party/"
+  },
+  {
+   "id": "ed8972dfa504",
+   "headliner": "New Year’s Eve GAGA BALL",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "age": "18+",
+   "tickets": "https://www.etix.com/ticket/p/83044744/new-years-eve-gaga-ball-saint-paul-amsterdam-bar-hall?partner_id=100",
+   "source": "https://events.amsterdambarandhall.com/event/new-years-eve-gaga-ball/amsterdam-bar-hall/saint-paul-minnesota/"
   },
   {
    "id": "e6fb66691dad",
@@ -116,8 +350,202 @@
    "city": "Minneapolis",
    "genre": "Latin",
    "hidden_category": "dj_night",
-   "tickets": "https://www.ticketmaster.com/reventon-nye-2027-with-cristian-baca-minneapolis-minnesota-12-31-2026/event/0600656209693C60",
+   "price": "$26.35",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1FbZ_pFaQKZdu6v/reventon-nye-2027-with-cristian-baca",
    "source": "https://www.livenation.com/event/vv1FbZ_pFaQKZdu6v/reventon-nye-2027-with-cristian-baca"
+  },
+  {
+   "id": "bcdd041c7f28",
+   "headliner": "Ultimate New Years Eve Party",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Cabooze",
+   "venue_slug": "cabooze",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.etix.com/ticket/p/58914169/ultimate-new-years-eve-party-minneapolis-the-cabooze?partner_id=100",
+   "source": "https://cabooze.com/event/ultimate-new-years-eve-party/the-cabooze/"
+  },
+  {
+   "id": "3d2951e32e24",
+   "headliner": "All Tomorrow's Petty",
+   "openers": [
+    "Tramps Like Us (Bruce Springsteen Tribute)",
+    "Your Smith DJ Set",
+    "Your Smith"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-thu/"
+  },
+  {
+   "id": "bcd0a8dae392",
+   "headliner": "InMotion: NYE Extravaganza",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$20 adv / $30 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/4bttWz7q8BY5dsaciDnZ/dates/SPwl8zzSanbCRds4sQ61?utm_source=icehousempls.com&utm_medium=website&utm_campaign=inmotion-20261231",
+   "source": "https://www.icehousempls.com/shows/inmotion-nye-extravaganza/"
+  },
+  {
+   "id": "74f929abc230",
+   "headliner": "Internet Kids ⏤ New Year’s Eve ⏤ Hyperpop Dance Party",
+   "openers": [
+    "backtothemoney • Materia Girl • djfoxxtrot • Evilsoundguy • live visuals from Visa_Card • Wizard.Imma • 100bees"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "hidden_category": "dj_night",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1730997/internet-kids-new-years-eve-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2026-12-internet-kids-new-years-eve/"
+  },
+  {
+   "id": "6686f6b89ac1",
+   "headliner": "New Years Eve Party",
+   "openers": [
+    "DJ Hampster Dance"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "21+",
+   "tickets": "https://tickets.venuepilot.com/e/new-years-eve-party-w-dj-hampster-dance-2026-12-31-green-room-minneapolis-77823e",
+   "source": "https://www.greenroommn.com/events#/events/201020",
+   "spotify": "https://open.spotify.com/artist/62XSGh4Ka6uj2IwhnbaO4X"
+  },
+  {
+   "id": "a9c0134983a9",
+   "headliner": "New Year’s Eve at Quinlan Room",
+   "openers": [
+    "Andrew Walesch",
+    "His Orchestra"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$108.90+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/andrew-walesch/new-years-eve-at-quinlan-room/2026-12-31/"
+  },
+  {
+   "id": "e86577e1dac9",
+   "headliner": "Circle Circle",
+   "openers": [
+    "Arrows At Dawn",
+    "The Handsome Traveler"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-01",
+   "source": "https://whitesquirrelbar.com/event/circle-circle/"
+  },
+  {
+   "id": "96b6588664de",
+   "headliner": "Tim On Tap",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/tim-on-tap/?lre_date=2026-12-31"
+  },
+  {
+   "id": "2479c95fc37e",
+   "headliner": "The Crimson Boys",
+   "openers": [
+    "Jawkneevee",
+    "Lazy Scorsese"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thecrimsonboys?vrfl=YXRmeHJsMHpqeXI5",
+   "spotify": "https://open.spotify.com/artist/7nxEXf8TW2XAsCea5R0RKp"
+  },
+  {
+   "id": "72bd69673eeb",
+   "headliner": "New Year’s Eve",
+   "openers": [
+    "Mike Pifer",
+    "Grady (Not Grady)"
+   ],
+   "date": "2026-12-31",
+   "start_time": "22:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$30 PRESALE",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/new-years-eve-2026-dj-set-minneapolis-mike-pifer-grady-not-grady-yl9er"
+  },
+  {
+   "id": "9d9b00963381",
+   "headliner": "Davina and The Vagabonds",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "23:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "source": "https://www.dakotacooks.com/event/new-years-eve-w-davina-and-the-vagabonds-dec31-2026/2026-12-31/3/",
+   "spotify": "https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd"
+  },
+  {
+   "id": "bf3267ce030b",
+   "headliner": "Kiss Me ⏤ A 90s New Year's Eve",
+   "openers": [
+    "You Oughta Know"
+   ],
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "status": "canceled",
+   "age": "18+",
+   "source": "https://first-avenue.com/event/2026-12-kiss-me-you-oughta-know/"
   }
  ]
 }

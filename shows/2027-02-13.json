@@ -1,0 +1,110 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-13",
+ "count": 6,
+ "shows": [
+  {
+   "id": "29d74306c717",
+   "headliner": "Houndmouth",
+   "openers": [
+    "Oliver Hazard"
+   ],
+   "date": "2027-02-13",
+   "start_time": "19:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$41.25",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
+   "source": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
+   "spotify": "https://open.spotify.com/artist/7EGwUS3c5dXduO4sMyLWC5"
+  },
+  {
+   "id": "083c41ed8072",
+   "headliner": "Valley",
+   "openers": [
+    "Moody Joody"
+   ],
+   "date": "2027-02-13",
+   "start_time": "19:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1597776/valley-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-valley/",
+   "spotify": "https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc"
+  },
+  {
+   "id": "ca0f4065a463",
+   "headliner": "Trombone Shorty & Orleans Avenue",
+   "openers": [],
+   "date": "2027-02-13",
+   "start_time": "20:00",
+   "venue": "Mystic Lake Showroom",
+   "venue_slug": "mystic-lake-showroom",
+   "city": "Prior Lake",
+   "genre": "unknown",
+   "tickets": "https://www.ticketmaster.com/event/06006548DA38F81F?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_TROMBONESHORTY",
+   "source": "https://mysticlake.com/shows-and-events/trombone-shorty/"
+  },
+  {
+   "id": "2b75e96f6dfc",
+   "headliner": "Johnnyswim",
+   "openers": [],
+   "date": "2027-02-13",
+   "start_time": "20:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$69 Advance / $79 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/B63c68b5d7bb",
+   "source": "https://theparkwaytheater.com/all-events/johnnyswim",
+   "spotify": "https://open.spotify.com/artist/4igDSX1kgfWbVTDCywcBGm"
+  },
+  {
+   "id": "6224f1373f8b",
+   "headliner": "Pink Martini",
+   "openers": [],
+   "date": "2027-02-13",
+   "start_time": "20:00",
+   "venue": "Pantages Theatre",
+   "venue_slug": "pantages-theatre",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$63.10",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/pink-martini-minneapolis-minnesota-02-13-2027/event/06006505B192CBF1",
+   "source": "https://www.ticketmaster.com/pink-martini-minneapolis-minnesota-02-13-2027/event/06006505B192CBF1",
+   "spotify": "https://open.spotify.com/artist/6KyUat70qaniuiZq63HzFZ"
+  },
+  {
+   "id": "abb3e5c5c6fc",
+   "headliner": "⏤ Perreo360",
+   "openers": [
+    "DJ Cristian Baca"
+   ],
+   "date": "2027-02-13",
+   "start_time": "21:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-reventon-presents-perreo360/"
+  }
+ ]
+}

@@ -1,90 +1,101 @@
 # Icehouse (Minneapolis): upcoming shows
 
-24 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+26 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, December 30, 2026
 
-- **Rachel Ries Residency: Saint Grandma’s Garage** · 16:00 · country/folk/Americana · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13411/2026-11-15?utm_source=icehousempls.com&utm_medium=website&utm_campaign=rachel-ries-20261115) [info](https://www.icehousempls.com/shows/rachel-ries-residency-saint-grandmas-garage-icehouse/)
-- **Obi Original and The Black Atlantics** · 21:00 · hip-hop/R&B · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/tt-44654/dates/H0SRBEaHAKRMr2qBhM7p?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-and-the-black-atlantics-20261115) [info](https://www.icehousempls.com/shows/obi-original-and-the-black-atlantics-15/)
+- **Soul Town Sounds: Winter Soulstice** · 20:00 · unknown · $15 adv / $20 door · 21+ · [tickets](https://tix.gobo.show/events/event/pFnmkRZVF28MAV30dQNk/dates/9ZbJdHqpYI54vblRphqG?utm_source=icehousempls.com&utm_medium=website&utm_campaign=jada-brown-20261230) [info](https://www.icehousempls.com/shows/soul-town-sounds-winter-soulstice/)
 
-## Monday, November 16, 2026
+## Thursday, December 31, 2026
 
-- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/TR4j5VDMBfXou2nm1EHT?utm_source=icehousempls.com&utm_medium=website&utm_campaign=l-a-s-monday-nights-20261116) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-18/)
+- **InMotion: NYE Extravaganza** · 21:00 · unknown · $20 adv / $30 door · 21+ · [tickets](https://tix.gobo.show/events/event/4bttWz7q8BY5dsaciDnZ/dates/SPwl8zzSanbCRds4sQ61?utm_source=icehousempls.com&utm_medium=website&utm_campaign=inmotion-20261231) [info](https://www.icehousempls.com/shows/inmotion-nye-extravaganza/)
 
-## Wednesday, November 18, 2026
+## Saturday, January 2, 2027
 
-- **Mike Baggetta w/ Winnie, Eli Winter** · 20:00 · jazz/blues · $15 adv / $22 door · 21+ · [tickets](https://icehouse.turntabletickets.com/shows/12493/2026-11-18?utm_source=icehousempls.com&utm_medium=website&utm_campaign=mike-baggetta-eli-winter-20261118) [info](https://www.icehousempls.com/shows/mike-baggetta-eli-winter-double-solos-tour-at-icehouse-minneapolis/) [spotify](https://open.spotify.com/artist/1Rf2dSdjhyLSXRzatVwdFX)
+- **Tree & Co w/ Witness (Mpls), Willow Waters** · 18:00 · unknown · [info](https://www.songkick.com/concerts/43565794-tree-and-co-at-icehouse?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6i3asHb8rGBrI7r4CgP1aT)
+- **Tree & Co’s Single Release Show, Joined by Willow Waters and Witness** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14218/2027-01-02?utm_source=icehousempls.com&utm_medium=website&utm_campaign=tree-co-20270102) [info](https://www.icehousempls.com/shows/tree-cos-single-release-show-joined-by-willow-waters-and-witness/)
 
-## Thursday, November 19, 2026
+## Monday, January 4, 2027
 
-- **Elsa Krantz Debut Album Release w/ Nikki Lemire Quartet** · 20:00 · unknown · $20 adv / $27 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13368/2026-11-19?utm_source=icehousempls.com&utm_medium=website&utm_campaign=elsa-krantz-20261119) [info](https://www.icehousempls.com/shows/elsa-krantz-debut-album-release-with-nikki-lemire-quartet/)
+- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/aV81kd4tpmV4yqfBlt75?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270104) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-28/)
 
-## Friday, November 20, 2026
+## Tuesday, January 5, 2027
 
-- **Callback & Scorched Waves (co-headline) w/ Pullstring, Call Me Fritz** · 20:00 · unknown · $12 adv / $20 door · 18+ · [tickets](https://tix.gobo.show/events/event/mqo0SBEZkxhNxfruuDJS/dates/OTIQLqFOYZkT63zLyn2R?utm_source=icehousempls.com&utm_medium=website&utm_campaign=callback-20261120) [info](https://www.icehousempls.com/shows/callback-scorched-waves-co-headline-w-pullstring-and-call-me-fritz/)
+- **We Belong To Each Other: Sarah Morris w/ the Sometimes Guys, Live** · 19:00 · unknown · $15 adv / $22 door · 18+ · every Tuesday · residency · [tickets](https://icehouse.turntabletickets.com/shows/13918/2027-01-05?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270105) [info](https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live/)
 
-## Sunday, November 22, 2026
+## Wednesday, January 6, 2027
 
-- **Rachel Ries Residency: Her Crooked Heart (New works!), Alec Watson opens** · 16:00 · country/folk/Americana · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13412/2026-11-22?utm_source=icehousempls.com&utm_medium=website&utm_campaign=rachel-ries-20261122) [info](https://www.icehousempls.com/shows/rachel-ries-residency-her-crooked-heart-new-works-alec-watson-opens-icehouse/)
-- **Obi Original and The Black Atlantics** · 21:00 · hip-hop/R&B · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/tt-44654/dates/PVCEpDPmYYGaPhfvD9JA?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-and-the-black-atlantics-20261122) [info](https://www.icehousempls.com/shows/obi-original-and-the-black-atlantics-16/)
+- **Matt McIntyre Trio** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/14042/2027-01-06?utm_source=icehousempls.com&utm_medium=website&utm_campaign=matt-mcintyre-trio-20270106) [info](https://www.icehousempls.com/shows/matt-mcintyre-trio/)
 
-## Monday, November 23, 2026
+## Thursday, January 7, 2027
 
-- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/CgcdEO7CUWHD9J9yUpzc?utm_source=icehousempls.com&utm_medium=website&utm_campaign=l-a-s-monday-nights-20261123) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-15/)
+- **Ben Mulwana w/ Solana, Osa Derae** · 20:00 · unknown · $10 adv / $15 door · 21+ · [tickets](https://tix.gobo.show/events/event/0d31DXqHEbTUk3nsqJQP/dates/CIE3zHUTWu2PzlxR8leC?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ben-mulwana-20270107) [info](https://www.icehousempls.com/shows/ben-mulwana-with-solana-and-osa-derae/) [spotify](https://open.spotify.com/artist/7BOE4o5SNtgN1haacNadIP)
 
-## Wednesday, November 25, 2026
+## Friday, January 8, 2027
 
-- **DonFest 2** · 20:00 · unknown · $13 adv / $20 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13329/2026-11-25?utm_source=icehousempls.com&utm_medium=website&utm_campaign=haters-club-20261125) [info](https://www.icehousempls.com/shows/donfest-2/)
+- **Circles: Dean Magraw w/ Suwal Singh ft. Fairooz Nazifa, Jordan Sarkis, Rob Lehmann** · 18:00 · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/9JiYWEKh8rMTiIOeQY7c/dates/LDveDoEcvieDVTACleux?utm_source=icehousempls.com&utm_medium=website&utm_campaign=dean-magraw-20270108) [info](https://www.icehousempls.com/shows/circles-dean-magraw-suwal-singh-ft-fairooz-nazifa-jordan-sarkis-rob-lehmann/)
+- **Lowdown Brass Band w/ Brandyn Lee Tulloch** · 20:30 · unknown · $18 adv / $23 door · 21+ · [tickets](https://tix.gobo.show/events/event/bzijbPjxjnMM3l0nYvQF/dates/2exG32UXmaBj0TQvadYt?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lowdown-brass-band-20261218) [info](https://www.icehousempls.com/shows/lowdown-brass-band/) [spotify](https://open.spotify.com/artist/0DccOPSJ5LcC4HDiDZl17u)
 
-## Friday, November 27, 2026
+## Saturday, January 9, 2027
 
-- **Phantom Fears and Synchronicities – Tribute to Rush and the Police** · 20:00 · rock/indie · $25 adv / $32 door · 21+ · [tickets](https://tix.gobo.show/events/event/w6RTN8KZEuNguHGhPREJ/dates/RjsifBYBHgOIETgbYbV1?utm_source=icehousempls.com&utm_medium=website&utm_campaign=phantom-fears-20261127) [info](https://www.icehousempls.com/shows/phantom-fears-and-synchronicities-tribute-to-rush-and-the-police/)
+- **Mpls Meltdown: International Reggae AllStars** · 20:00 · unknown · $20 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/AKU35xvxGDjvX2iQmm8Y/dates/OdS8iirPElEyZc3rOHpN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=international-reggae-all-stars-20261209) [info](https://www.icehousempls.com/shows/mpls-meltdown/)
 
-## Saturday, November 28, 2026
+## Sunday, January 10, 2027
 
-- **Scott Laurent – Somewhere Along The Line Record Release** · 19:00 · unknown · $18 adv / $25 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13703/2026-11-28?utm_source=icehousempls.com&utm_medium=website&utm_campaign=scott-laurent-20261128) [info](https://www.icehousempls.com/shows/scott-laurent-somewhere-along-the-line-record-release/)
+- **Charanga Tropical Sunday Salsa Matinee** · 17:00 · unknown · $15 · 21+ · monthly on Sunday · residency · [tickets](https://tix.gobo.show/events/event/VAAcACJDjeqQAbxdu0hv/dates/o4EkeHJvCYNM4jkCdwXF?utm_source=icehousempls.com&utm_medium=website&utm_campaign=charanga-tropical-20270110) [info](https://www.icehousempls.com/shows/charanga-tropical-sunday-salsa-matinee/)
+- **Afrodisia** · 21:00 · unknown · $10 adv / $15 door · 21+ · every other Sunday · residency · [tickets](https://tix.gobo.show/events/event/ICPOKlLRAXe6fhWa2l3w/dates/T33WTBZMrfN2nsbmt6zw?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-20270110) [info](https://www.icehousempls.com/shows/every-sunday-night-obi-original-and-the-black-atlantics-2/) [spotify](https://open.spotify.com/artist/7C5rI47FzjSP8kYSStjE3X)
 
-## Sunday, November 29, 2026
+## Monday, January 11, 2027
 
-- **Tim Sparks and Ben Abrahamson** · 17:00 · country/folk/Americana · No cover · 21+ · [info](https://www.icehousempls.com/shows/tim-sparks-and-ben-abrahamson/)
-- **Obi Original and The Black Atlantics** · 21:00 · hip-hop/R&B · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/tt-44654/dates/XXhTsioeYehbGX5vmuPx?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-and-the-black-atlantics-20261129) [info](https://www.icehousempls.com/shows/obi-original-and-the-black-atlantics-17/)
+- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/3JGe1zN7D0HZ3Vh2sJKg?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270111) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-35/)
 
-## Monday, November 30, 2026
+## Wednesday, January 13, 2027
 
-- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/jmESJqMsKk8VXFDiW6jj?utm_source=icehousempls.com&utm_medium=website&utm_campaign=l-a-s-monday-nights-20261130) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-9/)
+- **Nü Müsiq: Lady Midnight w/ White Dune** · 20:00 · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/NZftenO8ktf7nhgEAlTd/dates/AdOPyQe6JCcGH8NKdv2U?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lady-midnight-20270113) [info](https://www.icehousempls.com/shows/nu-musiq-lady-midnight-w-white-dune/)
 
-## Wednesday, December 2, 2026
+## Thursday, January 14, 2027
 
-- **Starlight Vinyl Night w/ DJ Shane Kramer** · 20:00 · unknown · No cover · 21+ · dj night · [info](https://www.icehousempls.com/shows/starlight-vinyl-night-with-dj-shane-kramer/)
+- **Audrey Q w/ Ted Godbout’s Janus Ensemble** · 20:00 · pop · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13805/2027-01-14?utm_source=icehousempls.com&utm_medium=website&utm_campaign=audrey-q-ted-godbouts-janus-ensemble-20270114) [info](https://www.icehousempls.com/shows/audrey-q-ted-godbouts-janus-ensemble/) [spotify](https://open.spotify.com/artist/48PT8mpQTyGdb5NvVV7hA4)
 
-## Thursday, December 3, 2026
+## Friday, January 15, 2027
 
-- **Rachel Ries Residency: Her Crooked Heart Live at Hive EP Release Show** · 20:00 · country/folk/Americana · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13466/2026-12-03?utm_source=icehousempls.com&utm_medium=website&utm_campaign=rachel-ries-20261203) [info](https://www.icehousempls.com/shows/rachel-ries-residency-her-crooked-heart-live-at-hive-ep-release-show/)
+- **EssJay’s Raw A$$ Variety Show** · 21:00 · unknown · $18 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/m0cnF8vlHORIrlZ3ocrZ/dates/aBigdQKMtT5o040EsykN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=essjay-theafrocentricratchet-20270115) [info](https://www.icehousempls.com/shows/essjays-raw-a-variety-show/)
 
-## Friday, December 4, 2026
+## Saturday, January 16, 2027
 
-- **Willy Porter and The Humans in a Room Quartet** · 20:00 · country/folk/Americana · $30 adv / $37 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13280/2026-12-04?utm_source=icehousempls.com&utm_medium=website&utm_campaign=willy-porter-20261204) [info](https://www.icehousempls.com/shows/willy-porter-and-the-humans-in-a-room-quartet/)
+- **JET LAG – Bakarii’s Homecoming w/ EP Release Party** · 21:00 · unknown · $18 adv / $25 door · 21+ · [tickets](https://tix.gobo.show/events/event/V8kOTvWxFCKaryI0x0V1/dates/XZl7gLOWNJMZ6Ry1zTx7?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ozone-creations-20270116) [info](https://www.icehousempls.com/shows/ozone-creations-presents-jet-lag-bakariis-homecoming-ep-release-party/)
 
-## Saturday, December 5, 2026
+## Sunday, January 17, 2027
 
-- **Mature Content: Cuffing Season** · 19:00 · unknown · $15 · 21+ · [tickets](https://tix.gobo.show/events/event/u79eHwlOs64mWbUdbWCd/dates/Kc2d32qEXNHC8Hugq77X?utm_source=icehousempls.com&utm_medium=website&utm_campaign=grrrl-scout-20261205) [info](https://www.icehousempls.com/shows/mature-content-cuffing-season/)
+- **Meghan & Diane are TWIN** · 20:00 · unknown · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/kEGaIfMtlcnutRyBIroV/dates/Iktl3PDEnKeBJ8AInlTp?utm_source=icehousempls.com&utm_medium=website&utm_campaign=diane-20270117) [info](https://www.icehousempls.com/shows/meghan-diane-are-twin/)
 
-## Sunday, December 6, 2026
+## Monday, January 18, 2027
 
-- **Twin Cities Flamenco Collective: Holiday Show** · 17:00 · Latin · $20 adv / $25 door · all ages · [tickets](https://icehouse.turntabletickets.com/shows/9411/2026-12-06?utm_source=icehousempls.com&utm_medium=website&utm_campaign=twin-cities-flamenco-collective-20261206) [info](https://www.icehousempls.com/shows/twin-cities-flamenco-collective-at-icehouse-minneapolis-2/)
-- **Obi Original and The Black Atlantics** · 21:00 · hip-hop/R&B · $10 · 21+ · [tickets](https://tix.gobo.show/events/event/tt-44654/dates/SLs6pdDfisCUewaUExK0?utm_source=icehousempls.com&utm_medium=website&utm_campaign=obi-original-and-the-black-atlantics-20261206) [info](https://www.icehousempls.com/shows/obi-original-and-the-black-atlantics-18/)
+- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/79ry7cMEx6xrRAD74x2e?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270118) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-29/)
 
-## Monday, December 7, 2026
+## Wednesday, January 20, 2027
 
-- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/Qe0MdveeIvQPQ61ZkhuC?utm_source=icehousempls.com&utm_medium=website&utm_campaign=l-a-s-monday-nights-20261207) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-13/)
+- **Making Music w/ Chris Osgood** · 19:00 · unknown · No cover · 18+ · [info](https://www.icehousempls.com/shows/making-music-with-chris-osgood/) [spotify](https://open.spotify.com/artist/3klr4JMA6ZmVTDD3QlUURd)
 
-## Wednesday, December 9, 2026
+## Thursday, January 21, 2027
 
-- **cool nel d and Ciao Bello** · 20:00 · unknown · $15 adv / $20 door · 21+ · [tickets](https://tix.gobo.show/events/event/zpw0phWZap161NFPmOss/dates/4AGJzX8WGlqOtGHX5urF?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ciao-bello-20261209) [info](https://www.icehousempls.com/shows/cool-ned-d-and-ciao-bello/)
+- **The Night Shift w/ Jackson Hurst, Abha K., B n’ the Spice Cabinet** · 20:00 · unknown · $18 adv / $24 door · 21+ · [tickets](https://tix.gobo.show/events/event/Gp2Xl38kmmmbPoVulb7Y/dates/XLJHAbkWjDliVyGqaN9H?utm_source=icehousempls.com&utm_medium=website&utm_campaign=b-n-the-spice-cabinet-20270121) [info](https://www.icehousempls.com/shows/the-night-shift-featuring-jackson-hurst-abha-k-b-n-the-spice-cabinet/)
 
-## Friday, December 11, 2026
+## Friday, January 22, 2027
 
-- **The Seasons Show** · 20:00 · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/42gKPBbQOFaWYBlqUBCh/dates/YseogTXYWNVbrkqsBwyJ?utm_source=icehousempls.com&utm_medium=website&utm_campaign=kion-rose-20261211) [info](https://www.icehousempls.com/shows/kion-rose-presents-the-seasons-show/)
+- **Sean Anonymous Birthday Show! w/ Nur-D, more** · 20:00 · unknown · $15 adv / $20 door · 21+ · [tickets](https://tix.gobo.show/events/event/I2p4I51Xuf8HMYDFoRnC/dates/RQ52NP1qn8mKg3yn0BtW?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sean-anonymous-20270122) [info](https://www.icehousempls.com/shows/sean-anonymous-birthday-show-feat-nur-d-more/)
+
+## Saturday, January 23, 2027
+
+- **Greg Volker Album Release** · 20:00 · unknown · $15 adv / $22 door · 18+ · [tickets](https://icehouse.turntabletickets.com/shows/13944/2027-01-23?utm_source=icehousempls.com&utm_medium=website&utm_campaign=greg-volker-20270123) [info](https://www.icehousempls.com/shows/greg-volker-album-release/) [spotify](https://open.spotify.com/artist/2TgcLDyKgeU6AcNJKaVpob)
+
+## Sunday, January 24, 2027
+
+- **Cameron Wright w/ Ozone Creations** · 17:00 · unknown · $15 adv / $22 door · 21+ · [tickets](https://tix.gobo.show/events/event/kqWp6oWH07Vlq5tN93Yq/dates/KNkOHItd51opZyAfmlmj?utm_source=icehousempls.com&utm_medium=website&utm_campaign=cameron-wright-20270124) [info](https://www.icehousempls.com/shows/cameron-wright-with-ozone-creations/)
+
+## Monday, January 25, 2027
+
+- **L.A.’s Monday Nights** · 20:00 · unknown · $10 · 18+ · [tickets](https://tix.gobo.show/events/event/tt-43268/dates/BqevIkb2hZ7DxaAWkq6b?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270125) [info](https://www.icehousempls.com/shows/l-a-s-monday-nights-32/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -1,32 +1,135 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-09",
- "count": 6,
+ "count": 29,
  "shows": [
   {
-   "id": "7ac8b7e71b72",
-   "headliner": "Minnesota Orchestra: Mozart, Haydn and Shostakovich",
+   "id": "e49ba9932f6b",
+   "headliner": "The Falderals",
+   "openers": [
+    "Mother Banjo",
+    "Joe Soss"
+   ],
+   "date": "2027-01-09",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/the-falderals/",
+   "spotify": "https://open.spotify.com/artist/0covrL0P8EKMHBtYk3Vejj"
+  },
+  {
+   "id": "dcbf42a05b20",
+   "headliner": "Warrior Dog Rescue Adoption Event",
    "openers": [],
    "date": "2027-01-09",
-   "start_time": "19:00",
-   "venue": "Orchestra Hall",
-   "venue_slug": "orchestra-hall",
+   "start_time": "13:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
+  },
+  {
+   "id": "bdd8be534d64",
+   "headliner": "Early Evening Jazz: Callum Schultz / Harry Scott",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "16:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
    "city": "Minneapolis",
-   "genre": "classical",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdOz",
-   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+   "genre": "unknown",
+   "price": "NO COVER",
+   "is_free": true,
+   "source": "https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027"
+  },
+  {
+   "id": "e0d61b353c73",
+   "headliner": "Fresh Wax",
+   "openers": [
+    "John Klick"
+   ],
+   "date": "2027-01-09",
+   "start_time": "17:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
+   "spotify": "https://open.spotify.com/artist/02fFsYbfsLeys3lPhtf1wv"
+  },
+  {
+   "id": "07d2274ca55e",
+   "headliner": "The Shabby Road Orchestra",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "18:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$30.62",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/38129104/the-shabby-road-orchestra-minneapolis-dakota",
+   "source": "https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/1/"
+  },
+  {
+   "id": "2a3a44250872",
+   "headliner": "Mike Poot Band",
+   "openers": [
+    "Bella Poot Band"
+   ],
+   "date": "2027-01-09",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/mike-poot-band-2/"
+  },
+  {
+   "id": "7d6b2398f97d",
+   "headliner": "Candlelight: 90s Hip-Hop on Strings",
+   "openers": [
+    "Uptown Lobby Dining"
+   ],
+   "date": "2027-01-09",
+   "start_time": "18:30",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-with-uptown-lobby-dining-tickets-2003097151502",
+   "source": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-with-uptown-lobby-dining-tickets-2003097151502"
+  },
+  {
+   "id": "532649be63ea",
+   "headliner": "New Jazz Underground",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "18:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027",
+   "spotify": "https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD"
   },
   {
    "id": "5783e4e086d4",
    "headliner": "Ninajirachi",
    "openers": [
-    "iKeda"
+    "Ikeda",
+    "mgna crrrta"
    ],
    "date": "2027-01-09",
    "start_time": "19:00",
@@ -34,13 +137,55 @@
    "venue_slug": "fillmore-minneapolis",
    "city": "Minneapolis",
    "genre": "electronic",
-   "source": "https://www.jambase.com/show/ninajirachi-the-fillmore-minneapolis-20270109",
+   "source": "https://www.songkick.com/concerts/43427154-ninajirachi-at-fillmore-minneapolis?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
+  },
+  {
+   "id": "e9e1701cfabf",
+   "headliner": "Luke Bakken",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-luke-bakken-11/",
+   "spotify": "https://open.spotify.com/artist/44Qrb8B5bjJ6ASuP613Zx5"
+  },
+  {
+   "id": "79dae80c74e3",
+   "headliner": "Saturday Night Jazz @ MEtroNOME – S1 E2",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e2/"
+  },
+  {
+   "id": "dd98c76fc223",
+   "headliner": "Twin Level Events",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "19:00",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "price": "Advance $15 Day of Show $17",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-twin-level-events-1-9-2027"
   },
   {
    "id": "0cd39537af29",
    "headliner": "Lissie",
-   "openers": [],
+   "openers": [
+    "Jeni Grouws"
+   ],
    "date": "2027-01-09",
    "start_time": "19:30",
    "venue": "Parkway Theater",
@@ -49,15 +194,29 @@
    "genre": "rock/indie",
    "price": "$39 Advance / $44 At The Door",
    "is_free": false,
-   "source": "https://theparkwaytheater.com/all-events/lissie-2027",
+   "tickets": "https://www.etix.com/ticket/p/31816445/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/lissie-2027-1",
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
+  },
+  {
+   "id": "a4baab12eb30",
+   "headliner": "Honky Tonk Night",
+   "openers": [
+    "Cole Diamond"
+   ],
+   "date": "2027-01-09",
+   "start_time": "19:30",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://animalesbbq.com/calendar/honky-tonk-night-cole-diamond-january-9-2027"
   },
   {
    "id": "18f0813e058c",
    "headliner": "Ninajirachi",
    "openers": [
-    "Ikeda",
-    "mgna crrrta"
+    "iKeda"
    ],
    "date": "2027-01-09",
    "start_time": "20:00",
@@ -65,7 +224,7 @@
    "venue_slug": "armory",
    "city": "Minneapolis",
    "genre": "electronic",
-   "tickets": "https://www.livenation.com/event/vv17bZ_KGkSmDCzH/ninajirachi-s-i-love-my-computer-and-it-loves-me-tour",
+   "tickets": "https://www.ticketmaster.com/ninajirachis-i-love-my-computer-and-minneapolis-minnesota-01-09-2027/event/0600653CEEECEE3C",
    "source": "https://www.livenation.com/event/vv17bZ_KGkSmDCzH/ninajirachi-s-i-love-my-computer-and-it-loves-me-tour",
    "spotify": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
   },
@@ -102,6 +261,192 @@
    "age": "18+",
    "tickets": "https://www.etix.com/ticket/p/63038696/emo-nighthosted-by-back-to-the-scene-saint-paul-amsterdam-bar-hall?partner_id=100",
    "source": "https://events.amsterdambarandhall.com/event/emo-night-hosted-by-back-to-the-scene/amsterdam-bar-hall/saint-paul-minnesota/"
+  },
+  {
+   "id": "d75bad8d1eca",
+   "headliner": "Clay Fulton & The Lost Forty",
+   "openers": [
+    "Nick Elstad Trio",
+    "LaPlant Road"
+   ],
+   "date": "2027-01-09",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1690314/clay-fulton-the-lost-forty-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-clay-fulton-the-lost-forty/",
+   "spotify": "https://open.spotify.com/artist/0Qji2TfLSXn3bkV0VtLt8J"
+  },
+  {
+   "id": "fa3f9dd4bbed",
+   "headliner": "Mpls Meltdown: International Reggae AllStars",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$20 adv / $25 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/AKU35xvxGDjvX2iQmm8Y/dates/OdS8iirPElEyZc3rOHpN?utm_source=icehousempls.com&utm_medium=website&utm_campaign=international-reggae-all-stars-20261209",
+   "source": "https://www.icehousempls.com/shows/mpls-meltdown/"
+  },
+  {
+   "id": "8b28105a83fc",
+   "headliner": "Trompe Le Monde",
+   "openers": [
+    "747s"
+   ],
+   "date": "2027-01-09",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-kars-4-skids-trompe-le-monde-747s/"
+  },
+  {
+   "id": "7f09ad3ff343",
+   "headliner": "The Langer’s Ball",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "20:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/the-langers-ball/?lre_date=2027-01-09",
+   "spotify": "https://open.spotify.com/artist/1OwkUsd7vzrmPKCddzxXm8"
+  },
+  {
+   "id": "f48400066a66",
+   "headliner": "The Shabby Road Orchestra",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "20:30",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "source": "https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/2/"
+  },
+  {
+   "id": "a5471ebfea93",
+   "headliner": "Candlelight: Tribute to Fleetwood Mac - Uptown Lobby Dining Available",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "20:45",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-uptown-lobby-dining-available-tickets-2004408197877",
+   "source": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-uptown-lobby-dining-available-tickets-2004408197877"
+  },
+  {
+   "id": "0c62b6bbaa5e",
+   "headliner": "Drake Night ⏤ A DJay Mando Dedication Experience",
+   "openers": [
+    "dj izzie p"
+   ],
+   "date": "2027-01-09",
+   "start_time": "21:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-01-djay-mando/"
+  },
+  {
+   "id": "8bfa96512ad1",
+   "headliner": "Tazu",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "21:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "tickets": "https://events.leapevents.com/event/tazu-1-9-27",
+   "source": "https://skywaytheatre.com/event/tazu/",
+   "spotify": "https://open.spotify.com/artist/4KhVcChycCrUyVGBbX3xmD"
+  },
+  {
+   "id": "4a0f1bcb988f",
+   "headliner": "Matthew Thomas & Wounded Wing",
+   "openers": [
+    "Queen Jeanne",
+    "Francis Emil Johnson"
+   ],
+   "date": "2027-01-09",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-10",
+   "source": "https://whitesquirrelbar.com/event/matthew-thomas-wounded-wing/",
+   "spotify": "https://open.spotify.com/artist/7GUYYXZ1NVNPA1jiDCxZ8f"
+  },
+  {
+   "id": "8e748d2dba19",
+   "headliner": "C*NT O'CLOCK: Club Transformers",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "22:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "22:00",
+   "age": "18+",
+   "tickets": "https://tickets.venuepilot.com/e/c-nt-o-clock-club-transformers-2027-01-09-green-room-minneapolis-8f3b3e",
+   "source": "https://www.greenroommn.com/events#/events/209387"
+  },
+  {
+   "id": "d10acc5e942b",
+   "headliner": "Mike Gunther & the Total Crapshoot",
+   "openers": [
+    "Chemistry Set",
+    "Meg Ashling"
+   ],
+   "date": "2027-01-09",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/share/1HhHJ8Z31M/?mibextid=wwXIfr"
+  },
+  {
+   "id": "cc8d683c6b92",
+   "headliner": "Late Night Lounge: Zoom",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "22:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "22:30",
+   "hidden_category": "dj_night",
+   "price": "$5 at the Door",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/zoom-jan-2027"
   }
  ]
 }

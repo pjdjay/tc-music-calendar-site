@@ -1,0 +1,44 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-23",
+ "count": 2,
+ "shows": [
+  {
+   "id": "a5544b12370f",
+   "headliner": "Isaac Brock",
+   "openers": [
+    "Kevin Morby"
+   ],
+   "date": "2027-03-23",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/isaac-brock-fitzgerald-theater-20270323",
+   "spotify": "https://open.spotify.com/artist/5wELYBathlnqivJfG5ddWw"
+  },
+  {
+   "id": "3761080773e0",
+   "headliner": "Mr. Brock of Modest Mouse",
+   "openers": [
+    "Kevin Morby (solo)"
+   ],
+   "date": "2027-03-23",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/"
+  }
+ ]
+}

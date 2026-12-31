@@ -1,38 +1,47 @@
 # 10K Brewing (Anoka): upcoming shows
 
-8 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+11 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Friday, January 1, 2027
 
-- **Chris Holm Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-chris-holm-residency-15/)
+- **Axel & Betty** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-axel-betty-12/) [spotify](https://open.spotify.com/artist/5Bri0Ob3pkOAOmTEfphNbG)
 
-## Friday, November 20, 2026
+## Saturday, January 2, 2027
 
-- **The Jugsluggers** · 19:00 · country/folk/Americana · [info](https://10kbrew.com/event/live-music-the-jugsluggers-9/) [spotify](https://open.spotify.com/artist/701Fj1kq5QXYOLYaVjKkw4)
+- **Josh & Kailey Clutter** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-josh-kailey-clutter/)
 
-## Saturday, November 21, 2026
+## Sunday, January 3, 2027
 
-- **St. Peter Street Stompers** · 19:00 · jazz/blues · [info](https://10kbrew.com/event/live-music-st-peter-street-stompers-4/)
+- **Taproom Hours: 12pm-5pm** · 12:00 · unknown · [info](https://10kbrew.com/event/taproom-hours-12pm-5pm/)
+- **Zachary Scot Johnson Residency** · 15:00 · unknown · every Sunday · residency · [info](https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/)
 
-## Sunday, November 22, 2026
+## Tuesday, January 5, 2027
 
-- **Chris Holm Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-chris-holm-residency-16/)
+- **Old Fashioned Tuesday!** · 16:00 · unknown · $6 · every Tuesday · residency · [info](https://10kbrew.com/event/6-old-fashioned-tuesday-6/)
 
-## Wednesday, November 25, 2026
+## Friday, January 8, 2027
 
-- **Kevin James and the Weary** · 19:00 · country/folk/Americana · [info](https://10kbrew.com/event/kevin-james-the-weary-6/) [spotify](https://open.spotify.com/artist/7c2a7VChP7B5a5GlmewJhd)
+- **Eli Gardiner** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-eli-gardiner-2/) [spotify](https://open.spotify.com/artist/4dWSQZqsKeLc9MOCyM5AVZ)
 
-## Friday, November 27, 2026
+## Saturday, January 9, 2027
 
-- **Clay Fulton** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-clay-fulton-3/)
+- **Luke Bakken** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-luke-bakken-11/) [spotify](https://open.spotify.com/artist/44Qrb8B5bjJ6ASuP613Zx5)
 
-## Saturday, November 28, 2026
+## Friday, January 15, 2027
 
-- **Colton Warren** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-colton-warren-5/) [spotify](https://open.spotify.com/artist/6yfT2hvhdehQdSMOZz8ewf)
+- **Kid Dakota** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-kid-dakota-3/) [spotify](https://open.spotify.com/artist/3JcR6CNZ9T6YSBoJngBQ7p)
 
-## Sunday, November 29, 2026
+## Saturday, January 16, 2027
 
-- **Chris Holm Residency** · 16:00 · unknown · [info](https://10kbrew.com/event/live-music-chris-holm-residency-17/)
+- **Porchlight Trio** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-porchlight-trio-2/)
+
+## Friday, January 22, 2027
+
+- **Colton Warren** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-colton-warren-6/) [spotify](https://open.spotify.com/artist/6yfT2hvhdehQdSMOZz8ewf)
+
+## Saturday, January 23, 2027
+
+- **Severio Mancieri** · 19:00 · unknown · [info](https://10kbrew.com/event/live-music-severio-mancieri-5/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

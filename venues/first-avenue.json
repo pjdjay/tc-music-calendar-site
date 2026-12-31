@@ -1,299 +1,14 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "First Avenue",
  "city": "Minneapolis",
- "count": 25,
+ "count": 24,
  "shows": [
-  {
-   "id": "1f66e5a25930",
-   "headliner": "Hurricane Wisdom",
-   "openers": [
-    "DJ Hitman",
-    "Quantrell",
-    "Sqweez"
-   ],
-   "date": "2026-11-15",
-   "start_time": "19:30",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "18:30",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1566065/hurricane-wisdom-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-hurricane-wisdom/",
-   "spotify": "https://open.spotify.com/artist/4PooHx6BstbetDtBMrLyV7"
-  },
-  {
-   "id": "ecbdd18b9f2f",
-   "headliner": "The Living Tombstone",
-   "openers": [
-    "Waitress"
-   ],
-   "date": "2026-11-19",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1351173/the-living-tombstone-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-the-living-tombstone/",
-   "spotify": "https://open.spotify.com/artist/0I6yADrmeyvw66g7yjkqIF"
-  },
-  {
-   "id": "06c199e6a325",
-   "headliner": "Slow Pulp",
-   "openers": [
-    "Her New Knife"
-   ],
-   "date": "2026-11-20",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1437482/slow-pulp-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-slow-pulp/",
-   "spotify": "https://open.spotify.com/artist/2JFTRDi5v7JtqoouVe1z5D"
-  },
-  {
-   "id": "a5773dcd48c7",
-   "headliner": "Porch Light",
-   "openers": [
-    "Mother Soki",
-    "Mike Kota",
-    "Lana Leone"
-   ],
-   "date": "2026-11-21",
-   "start_time": "18:45",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "18:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1547847/porch-light-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-porch-light/",
-   "spotify": "https://open.spotify.com/artist/71gxkPYviG8kwEzEZGM1FH"
-  },
-  {
-   "id": "11a58ac23c76",
-   "headliner": "Bonobo",
-   "openers": [
-    "Anish Kumar"
-   ],
-   "date": "2026-11-24",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1476249/bonobo-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-bonobo/",
-   "spotify": "https://open.spotify.com/artist/0cmWgDlu9CwTgxPhf403hb"
-  },
-  {
-   "id": "ba89009aff85",
-   "headliner": "The Ike Reilly Assassination",
-   "openers": [
-    "Tommy Stinson",
-    "Flamin' Oh's"
-   ],
-   "date": "2026-11-25",
-   "start_time": "19:15",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "18:30",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1613792/the-ike-reilly-assassination-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-the-ike-reilly-assassination/",
-   "spotify": "https://open.spotify.com/artist/0SkowJJkVMZrHRIYRXidTH"
-  },
-  {
-   "id": "cce77d8d89f8",
-   "headliner": "Night Moves",
-   "openers": [
-    "Solid Gold",
-    "Agnes Uncaged"
-   ],
-   "date": "2026-11-28",
-   "start_time": "19:30",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "doors_time": "18:30",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1634173/night-moves-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-11-night-moves/",
-   "spotify": "https://open.spotify.com/artist/6Pled8lBAODAviS574l1Q4"
-  },
-  {
-   "id": "332d856e9d30",
-   "headliner": "Angine de Poitrine",
-   "openers": [
-    "zouz"
-   ],
-   "date": "2026-12-01",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1496246/angine-de-poitrine-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-angine-de-poitrine-tue/",
-   "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2"
-  },
-  {
-   "id": "15e4969b35b0",
-   "headliner": "Angine de Poitrine",
-   "openers": [
-    "zouz"
-   ],
-   "date": "2026-12-02",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1442847/angine-de-poitrine-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-angine-de-poitrine/",
-   "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2"
-  },
-  {
-   "id": "aa4fdbbd3947",
-   "headliner": "Hot in Herre: 2000s Dance Party",
-   "openers": [],
-   "date": "2026-12-04",
-   "start_time": "21:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "doors_time": "21:00",
-   "hidden_category": "dj_night",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1644101/hot-in-herre-2000s-dance-party-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-hot-in-herre-2000s-dance-party/"
-  },
-  {
-   "id": "e6c6d53160aa",
-   "headliner": "Pert Near Sandstone",
-   "openers": [
-    "Feed the Dog",
-    "Buffalo Galaxy",
-    "Molly Brandt"
-   ],
-   "date": "2026-12-05",
-   "start_time": "19:30",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1637360/pert-near-sandstone-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-pert-near-sandstone/",
-   "spotify": "https://open.spotify.com/artist/5EKtYMQpAdMk23Or1eHCvW"
-  },
-  {
-   "id": "0fa714ca38fd",
-   "headliner": "Emo Nite",
-   "openers": [],
-   "date": "2026-12-11",
-   "start_time": "21:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "21:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1656704/emo-nite-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-emo-nite/",
-   "spotify": "https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU"
-  },
-  {
-   "id": "1efdab20724e",
-   "headliner": "Earlybirds Club",
-   "openers": [],
-   "date": "2026-12-12",
-   "start_time": "18:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "doors_time": "18:00",
-   "hidden_category": "dj_night",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1642801/earlybirds-club-90s-vs-2000s-party-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-earlybirds-club-90s-vs-00s/"
-  },
-  {
-   "id": "fa3514a130a1",
-   "headliner": "Viva Knievel",
-   "openers": [],
-   "date": "2026-12-18",
-   "start_time": "20:30",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "19:30",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1640210/viva-knievel-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-viva-knievel/"
-  },
-  {
-   "id": "7e8c44043f65",
-   "headliner": "The Big Wu",
-   "openers": [
-    "Saltydog"
-   ],
-   "date": "2026-12-19",
-   "start_time": "20:00",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1644894/the-big-wu-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-the-big-wu/",
-   "spotify": "https://open.spotify.com/artist/2IQLjVQHKnzSQAVAkeCcQ0"
-  },
-  {
-   "id": "aa7e54d1e8e1",
-   "headliner": "Soul Asylum",
-   "openers": [],
-   "date": "2026-12-26",
-   "start_time": "19:30",
-   "venue": "First Avenue",
-   "venue_slug": "first-avenue",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "doors_time": "18:30",
-   "age": "18+",
-   "tickets": "https://www.axs.com/events/1668732/soul-asylum-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2026-12-soul-asylum/",
-   "spotify": "https://open.spotify.com/artist/02da1vDJ2hWqfK7aJL6SJm"
-  },
   {
    "id": "a5ad57148ac7",
    "headliner": "Back to the Future ⏤ New Year's Eve A time-traveling party through the decades",
@@ -315,7 +30,9 @@
   {
    "id": "7746a5bdc166",
    "headliner": "An Extra Special Tribute to Dolly Parton",
-   "openers": [],
+   "openers": [
+    "Kerry Alexander (Bad Bad Hats) • Faith Boblett • Molly Brandt • Kathy Callahan (Gully Boys) • Rachel Calvert (Triple Fiddle/Barbaro) • Maria Coyne • DJ Hampster Dance • Laura Hugo • Mickey Mahoney • Sarah"
+   ],
    "date": "2027-01-08",
    "start_time": "20:00",
    "venue": "First Avenue",
@@ -399,6 +116,23 @@
    "source": "https://first-avenue.com/event/2027-01-dumb-nathan-fielder-rave/"
   },
   {
+   "id": "01de7c4885dd",
+   "headliner": "First Avenue’s Best New Bands of 2026",
+   "openers": [
+    "Bunny Blood • Lana Leone • Obadiah Gamble • Panel • Thomas Sticha • Tuffie • Uchaye • with hosts Jill Riley (The Current) • Krista Wax (KFAI) • Sean McPherson (City Cast) • Liza Scott (Radio K) ★ Local Show"
+   ],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-best-new-bands-of-2026/"
+  },
+  {
    "id": "ba940275eb73",
    "headliner": "Can't Feel My Face: 2010s Dance Party",
    "openers": [],
@@ -417,7 +151,9 @@
   {
    "id": "8aba8c0c2869",
    "headliner": "The Womack Sisters",
-   "openers": [],
+   "openers": [
+    "The Charities"
+   ],
    "date": "2027-01-30",
    "start_time": "20:00",
    "venue": "First Avenue",
@@ -429,6 +165,22 @@
    "tickets": "https://www.axs.com/events/1640636/the-womack-sisters-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-the-womack-sisters/",
    "spotify": "https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s"
+  },
+  {
+   "id": "203fa9f55cd0",
+   "headliner": "HEATED DANCE PARTY: The Ultimate Rivalry Night",
+   "openers": [],
+   "date": "2027-02-05",
+   "start_time": "21:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "hidden_category": "dj_night",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1718696/heated-dance-party-the-ultimate-rivalry-night-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-heated-rivalry-dance-party/"
   },
   {
    "id": "206cd4ea5a39",
@@ -445,7 +197,237 @@
    "doors_time": "19:00",
    "age": "18+",
    "tickets": "https://www.axs.com/events/1675984/josh-meloy-tickets?skin=firstavenue",
-   "source": "https://first-avenue.com/event/2027-02-josh-meloy/"
+   "source": "https://first-avenue.com/event/2027-02-josh-meloy/",
+   "spotify": "https://open.spotify.com/artist/3EVsC9ZK7QMDuK4FPcZaEq"
+  },
+  {
+   "id": "f4f0b0c9707e",
+   "headliner": "Atmosphere",
+   "openers": [
+    "Souls of Mischief",
+    "Mac Lethal",
+    "Blueprint"
+   ],
+   "date": "2027-02-07",
+   "start_time": "18:45",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "doors_time": "18:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1616960/atmosphere-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-atmosphere/",
+   "spotify": "https://open.spotify.com/artist/1GAS0rb4L8VTPvizAx2O9J"
+  },
+  {
+   "id": "e2942984fb69",
+   "headliner": "Sweetheart of the Rodeo",
+   "openers": [
+    "Dave Boquist (Sun Volt) • Justin Bruhn (Pert Near Sandstone) • Chris Castino (The Big Wu) • Gregg Hall (The Wrecking Ball/White Iron Band) • Noah Levy (Brian Setzer/Soul Asylum/Golden Smog/The Ho"
+   ],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-sweetheart-of-the-rodeo/"
+  },
+  {
+   "id": "abb3e5c5c6fc",
+   "headliner": "⏤ Perreo360",
+   "openers": [
+    "DJ Cristian Baca"
+   ],
+   "date": "2027-02-13",
+   "start_time": "21:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1752352/reventon-presents-perreo360-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-reventon-presents-perreo360/"
+  },
+  {
+   "id": "b81b5a23e286",
+   "headliner": "Buffalo Traffic Jam",
+   "openers": [
+    "Jack Van Cleaf"
+   ],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1659853/buffalo-traffic-jam-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-buffalo-traffic-jam/",
+   "spotify": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
+  },
+  {
+   "id": "2a8005be483d",
+   "headliner": "Hot in Herre: 2000s Dance Party",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "21:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "doors_time": "21:00",
+   "hidden_category": "dj_night",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1737210/hot-in-herre-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-hot-in-herre/"
+  },
+  {
+   "id": "e5423c82f8f6",
+   "headliner": "Dinosaur Jr.",
+   "openers": [
+    "Starcrawler"
+   ],
+   "date": "2027-03-04",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1583419/dinosaur-jr-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-dinosaur-jr/",
+   "spotify": "https://open.spotify.com/artist/267VY6GX5LyU5c9M85ECZQ"
+  },
+  {
+   "id": "d242f052bb83",
+   "headliner": "Underscores",
+   "openers": [
+    "umru"
+   ],
+   "date": "2027-03-05",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1690479/underscores-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-underscores/",
+   "spotify": "https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7"
+  },
+  {
+   "id": "92904ca2b51f",
+   "headliner": "Vacations",
+   "openers": [
+    "Twen"
+   ],
+   "date": "2027-03-07",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-vacations/",
+   "spotify": "https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4"
+  },
+  {
+   "id": "71cd816c814d",
+   "headliner": "Boy Throb",
+   "openers": [],
+   "date": "2027-03-10",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1683710/boy-throbs-real-tour-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-boy-throb/",
+   "spotify": "https://open.spotify.com/artist/1bHaCRcLdMLvc9yLWqZhOK"
+  },
+  {
+   "id": "861b2c72546d",
+   "headliner": "Michael Shannon",
+   "openers": [
+    "Jason Narducy",
+    "Friends Play R E M S Document"
+   ],
+   "date": "2027-03-11",
+   "start_time": "19:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1629574/michael-shannon-jason-narducy-and-friends-play-rems-document-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-michael-shannon-jason-narducy-and-friends/",
+   "spotify": "https://open.spotify.com/artist/2OlqaV8zhR61Koqs94cC89"
+  },
+  {
+   "id": "164086f5aeda",
+   "headliner": "The Strike",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-the-strike/",
+   "spotify": "https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj"
+  },
+  {
+   "id": "0e183f20f64a",
+   "headliner": "Mýa",
+   "openers": [
+    "Janine"
+   ],
+   "date": "2027-03-14",
+   "start_time": "20:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1712269/mya-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-mya/",
+   "spotify": "https://open.spotify.com/artist/6lHL3ubAMgSasKjNqKb8HF"
+  },
+  {
+   "id": "fdefa7cffcdd",
+   "headliner": "Silversun Pickups",
+   "openers": [
+    "Hannah Cole"
+   ],
+   "date": "2027-03-17",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1681441/silversun-pickups-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-silversun-pickups/",
+   "spotify": "https://open.spotify.com/artist/6qyi8X6MdP1lu6B1K6yh3h"
   }
  ]
 }

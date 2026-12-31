@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Troubadour",
  "city": "Minneapolis",
- "count": 7,
+ "count": 8,
  "shows": [
   {
-   "id": "d098e9bc04bd",
-   "headliner": "Music by Phil Berbig!",
+   "id": "cd0fa617d068",
+   "headliner": "🎶 Live Music This Wednesday - Berette McNaught 🎶",
    "openers": [],
-   "date": "2026-11-16",
+   "date": "2026-12-30",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -22,10 +22,22 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "0325392a7751",
-   "headliner": "🎶 Live Music Wednesday - Berrette McNaught 🎶",
+   "id": "f020c6f71105",
+   "headliner": "New Year’s Eve at Troubadour",
    "openers": [],
-   "date": "2026-11-18",
+   "date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "Troubadour",
+   "venue_slug": "troubadour",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://troubadourwinebar.com/events"
+  },
+  {
+   "id": "d57029a5bbff",
+   "headliner": "🎤 Saturday Night Live: John Kerns at Troubadour",
+   "openers": [],
+   "date": "2027-01-02",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -34,10 +46,10 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "289cfdd9fde6",
+   "id": "926b1d782b69",
    "headliner": "Music by Phil Berbig!",
    "openers": [],
-   "date": "2026-11-23",
+   "date": "2027-01-04",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -51,7 +63,7 @@
    "openers": [
     "Steven Stoehr"
    ],
-   "date": "2026-11-24",
+   "date": "2027-01-05",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -63,10 +75,10 @@
    "spotify": "https://open.spotify.com/artist/0rjG5Um5dZLaDogS8VWp9G"
   },
   {
-   "id": "1465c6683236",
+   "id": "5c85b12e1ecd",
    "headliner": "Music by Phil Berbig!",
    "openers": [],
-   "date": "2026-11-30",
+   "date": "2027-01-11",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -75,10 +87,10 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "a264f0ae8d7b",
+   "id": "7d320762a58d",
    "headliner": "Music by Phil Berbig!",
    "openers": [],
-   "date": "2026-12-07",
+   "date": "2027-01-18",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",
@@ -87,10 +99,10 @@
    "source": "https://troubadourwinebar.com/events"
   },
   {
-   "id": "0639d576d16e",
-   "headliner": "🎶 Live Music Friday: Aaron Blazich at Troubadour 🎶",
+   "id": "91520f3cee4d",
+   "headliner": "Music by Phil Berbig!",
    "openers": [],
-   "date": "2026-12-11",
+   "date": "2027-01-25",
    "start_time": "19:00",
    "venue": "Troubadour",
    "venue_slug": "troubadour",

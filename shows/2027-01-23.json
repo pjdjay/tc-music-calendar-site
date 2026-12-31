@@ -1,40 +1,255 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-23",
- "count": 6,
+ "count": 31,
  "shows": [
   {
-   "id": "021054ae9ae9",
-   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "id": "55436916e160",
+   "headliner": "Andrew Brady Plays Mozart’s Bassoon Concerto",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/andrew-brady-bassoon/"
+  },
+  {
+   "id": "43f0347e4264",
+   "headliner": "AC Slater",
    "openers": [
-    "Sergey Khachatryan"
+    "Westend"
+   ],
+   "date": "2027-01-23",
+   "start_time": "13:00",
+   "venue": "Buck '54 Bar & Grill",
+   "venue_slug": "buck-54-bar-grill",
+   "city": "Burnsville",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/ac-slater-buck-hill-ski-snowboard-20270123",
+   "spotify": "https://open.spotify.com/artist/6EqFMCnVGBRNmwPlk2f3Uc"
+  },
+  {
+   "id": "21bb7b157fc2",
+   "headliner": "Greenvale Manitou",
+   "openers": [
+    "Loop Th3ory",
+    "Landfilharmonik"
+   ],
+   "date": "2027-01-23",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/tba-3/",
+   "spotify": "https://open.spotify.com/artist/4WaOTJ3sg1x1hOeSDfzdGk"
+  },
+  {
+   "id": "4bb0f780a768",
+   "headliner": "Ryan Picone",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/ryan-picone-quartet-album-release-january-23-2027-758173"
+  },
+  {
+   "id": "f3423109ff20",
+   "headliner": "The Stinging Nettles",
+   "openers": [
+    "Jesse",
+    "The Jay Boys Family Band"
+   ],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/the-stinging-nettles-with-jesse-and-the-jay-boys-family-band-january-23-2027-816070",
+   "spotify": "https://open.spotify.com/artist/0wl81iJhXtnk9PCWuEjlnF"
+  },
+  {
+   "id": "0011b11d8347",
+   "headliner": "Jesse Irwin",
+   "openers": [
+    "The Hip Shakers"
+   ],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/jesse-irwin/",
+   "spotify": "https://open.spotify.com/artist/1N9TvtUbYIzrvOM8tqLruW"
+  },
+  {
+   "id": "f1b2a9f80051",
+   "headliner": "Candlelight: Queen vs. ABBA",
+   "openers": [
+    "Uptown Lobby dining available"
+   ],
+   "date": "2027-01-23",
+   "start_time": "18:30",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-queen-vs-abba-with-uptown-lobby-dining-available-tickets-2003636547851",
+   "source": "https://www.eventbrite.com/e/candlelight-queen-vs-abba-with-uptown-lobby-dining-available-tickets-2003636547851"
+  },
+  {
+   "id": "01de7c4885dd",
+   "headliner": "First Avenue’s Best New Bands of 2026",
+   "openers": [
+    "Bunny Blood • Lana Leone • Obadiah Gamble • Panel • Thomas Sticha • Tuffie • Uchaye • with hosts Jill Riley (The Current) • Krista Wax (KFAI) • Sean McPherson (City Cast) • Liza Scott (Radio K) ★ Local Show"
    ],
    "date": "2027-01-23",
    "start_time": "19:00",
-   "venue": "Orchestra Hall",
-   "venue_slug": "orchestra-hall",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
    "city": "Minneapolis",
-   "genre": "classical",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjg",
-   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1712249/first-avenues-best-new-bands-of-2026-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-best-new-bands-of-2026/"
+  },
+  {
+   "id": "8ba5d656f9d4",
+   "headliner": "Comehelpmae Minneapolis",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Underground Music Venue",
+   "venue_slug": "underground-music-venue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$28.57",
+   "is_free": false,
+   "tickets": "https://dice.fm/event/6b11e995954484000155976f",
+   "source": "https://dice.fm/event/6b11e995954484000155976f"
+  },
+  {
+   "id": "8c7dd3d685b4",
+   "headliner": "Amelia Day",
+   "openers": [
+    "Sarah Gross",
+    "Sunny K"
+   ],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Zhora Darling",
+   "venue_slug": "zhora-darling",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$19.06",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/l0a6d7d467b9?utm_source=jambase",
+   "source": "https://dice.fm/event/6af7af69cf06d60001423f24",
+   "spotify": "https://open.spotify.com/artist/53DjiwdQhw5LbqB0LHDd5y"
+  },
+  {
+   "id": "f67ed6a44d44",
+   "headliner": "The Rolling Stoners",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$35.77+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/the-rolling-stoners/2027-01-23/"
+  },
+  {
+   "id": "f66e411927eb",
+   "headliner": "Saturday Night Jazz @ MetroNOME – S1 E4",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e4/"
+  },
+  {
+   "id": "53a9e930481c",
+   "headliner": "Severio Mancieri",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-severio-mancieri-5/"
+  },
+  {
+   "id": "041b56d0cba3",
+   "headliner": "The Common Place",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "price": "Advance $15 Day of Show $17",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-the-common-place-1-23-2027",
+   "spotify": "https://open.spotify.com/artist/28yDeK3g1zxEV0hM7WXcc2"
+  },
+  {
+   "id": "ca4e741718c5",
+   "headliner": "Winter Sol",
+   "openers": [
+    "Lost Island Society",
+    "Space Monkey Mafia",
+    "Linus",
+    "Haihli"
+   ],
+   "date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "56 Brewing",
+   "venue_slug": "56-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "18+",
+   "source": "https://56brewing.com/event/live-music-winter-sol-w-lost-island-society-space-monkey-mafia-linus-haihlai/"
   },
   {
    "id": "2e72dd404d2c",
    "headliner": "Lissie",
-   "openers": [],
+   "openers": [
+    "Hannah Connolly"
+   ],
    "date": "2027-01-23",
    "start_time": "19:30",
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
    "genre": "rock/indie",
-   "source": "https://www.songkick.com/concerts/43512377-lissie-at-parkway-theater?utm_medium=organic&utm_source=microformat",
+   "price": "$39 Advance / $44 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/83282092/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/lissie-2027-3",
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
   },
   {
@@ -55,8 +270,8 @@
    "source": "https://www.livenation.com/event/vv16kZk4FApZAu162G/red-not-chili-peppers"
   },
   {
-   "id": "6e8fd477cf5a",
-   "headliner": "The 22nd Annual The Last Waltz Tribute",
+   "id": "26a815765374",
+   "headliner": "The Last Waltz Tribute",
    "openers": [
     "Big Pink with The Northside Horns with The Belfast Cowboys"
    ],
@@ -72,11 +287,24 @@
    "source": "https://first-avenue.com/event/2027-01-last-waltz-tribute/"
   },
   {
+   "id": "510634296fc7",
+   "headliner": "Alpha Consumer",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "19:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/alpha-consumer-january-2027",
+   "spotify": "https://open.spotify.com/artist/039bQjLJCMmDeESN3WwFmn"
+  },
+  {
    "id": "86c1d85ac4f8",
    "headliner": "Flyleaf",
-   "openers": [
-    "Lacey Sturm"
-   ],
+   "openers": [],
    "date": "2027-01-23",
    "start_time": "20:00",
    "venue": "Mystic Lake Showroom",
@@ -84,7 +312,7 @@
    "city": "Prior Lake",
    "genre": "rock/indie",
    "tickets": "https://www.ticketmaster.com/flyleaf-with-lacey-sturm-prior-lake-minnesota-01-23-2027/event/06006565C20DF0C0?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_FLYLEAF",
-   "source": "https://mysticlake.com/shows-and-events/flyleaf",
+   "source": "https://mysticlake.com/shows-and-events/flyleaf/",
    "spotify": "https://open.spotify.com/artist/4IliztYDlfMvzQzbx50o60"
   },
   {
@@ -104,6 +332,165 @@
    "tickets": "https://www.axs.com/events/1640204/jess-williamson-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-jess-williamson/",
    "spotify": "https://open.spotify.com/artist/4pTZeUJcsPHpo8wlPC0uLL"
+  },
+  {
+   "id": "b0b934253a42",
+   "headliner": "Benny Everett and the Best Intentions",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1716966/benny-everett-and-the-best-intentions-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-benny-everett-and-the-best-intentions/"
+  },
+  {
+   "id": "33113341017e",
+   "headliner": "Call Me Fritz",
+   "openers": [
+    "Syncline",
+    "The Daüggers"
+   ],
+   "date": "2027-01-23",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1706348/call-me-fritz-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-call-me-fritz/",
+   "spotify": "https://open.spotify.com/artist/3LdzV1mN1MxIZ9guiq7TCo"
+  },
+  {
+   "id": "61ec9e4fef8d",
+   "headliner": "Greg Volker Album Release",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13944/2027-01-23?utm_source=icehousempls.com&utm_medium=website&utm_campaign=greg-volker-20270123",
+   "source": "https://www.icehousempls.com/shows/greg-volker-album-release/",
+   "spotify": "https://open.spotify.com/artist/2TgcLDyKgeU6AcNJKaVpob"
+  },
+  {
+   "id": "7f81a6d2530f",
+   "headliner": "On A Winter's Night",
+   "openers": [
+    "Cliff Eberhardt",
+    "John Gorka",
+    "Lucy Kaplansky",
+    "Patty Larkin"
+   ],
+   "date": "2027-01-23",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "tickets": "https://www.etix.com/ticket/p/91295465/on-a-winters-night-featuring-cliff-eberhardtjohn-gorkalucy-kaplanskypatty-larkin-minneapolis-the-cedar",
+   "source": "https://www.thecedar.org/events/on-a-winters-night"
+  },
+  {
+   "id": "dc378a852771",
+   "headliner": "Bedlam",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "20:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/bedlam/?lre_date=2027-01-23"
+  },
+  {
+   "id": "f3e6747352b0",
+   "headliner": "Candlelight: Favorite Anime Themes Lobby Dining open",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "20:45",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984",
+   "source": "https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984"
+  },
+  {
+   "id": "561520b3250f",
+   "headliner": "Chalant",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "21:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "18+",
+   "tickets": "https://tickets.venuepilot.com/e/mi-casa-party-presents-chalant-2026-11-13-green-room-minneapolis-6302f7",
+   "source": "https://www.greenroommn.com/events#/events/188640"
+  },
+  {
+   "id": "b4c824dd7a42",
+   "headliner": "Venus Yevu",
+   "openers": [
+    "Merrick Henry",
+    "justHANO"
+   ],
+   "date": "2027-01-23",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-24",
+   "source": "https://whitesquirrelbar.com/event/venus-yevu-2/",
+   "spotify": "https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP"
+  },
+  {
+   "id": "15ee7aa3ee0c",
+   "headliner": "ditch pigeon",
+   "openers": [
+    "ShugE",
+    "Mississippi ïMosaic"
+   ],
+   "date": "2027-01-23",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "source": "https://www.instagram.com/ditchpigeon?psln=cjEwMG9lY2U5cjl3"
+  },
+  {
+   "id": "1381a98d8eb3",
+   "headliner": "Late Night Lounge: Kaya",
+   "openers": [],
+   "date": "2027-01-23",
+   "start_time": "22:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "22:30",
+   "hidden_category": "dj_night",
+   "price": "$5 at the Door",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/kaya-jan-2027"
   }
  ]
 }

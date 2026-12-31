@@ -1,148 +1,20 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Fillmore Minneapolis",
  "city": "Minneapolis",
- "count": 11,
+ "count": 10,
  "shows": [
-  {
-   "id": "2a31388aef77",
-   "headliner": "Saosin",
-   "openers": [
-    "Silent Planet",
-    "Like Moths To Flames",
-    "Save Us"
-   ],
-   "date": "2026-11-18",
-   "start_time": "18:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "price": "$48.25",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/saosin-20-years-of-selftitled-minneapolis-minnesota-11-18-2026/event/060064A49AA4AD20",
-   "source": "https://www.ticketmaster.com/saosin-20-years-of-selftitled-minneapolis-minnesota-11-18-2026/event/060064A49AA4AD20",
-   "spotify": "https://open.spotify.com/artist/1NUOfvAhA9AvsF1ISMkgHX"
-  },
-  {
-   "id": "784d216b48a1",
-   "headliner": "Fetty Wap",
-   "openers": [],
-   "date": "2026-11-21",
-   "start_time": "19:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "price": "$288.50",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/fetty-wap-nostalgia-tour-minneapolis-minnesota-11-21-2026/event/060064ABC4911EC3",
-   "source": "https://www.ticketmaster.com/fetty-wap-nostalgia-tour-minneapolis-minnesota-11-21-2026/event/060064ABC4911EC3",
-   "spotify": "https://open.spotify.com/artist/6PXS4YHDkKvl1wkIl4V8DL"
-  },
-  {
-   "id": "7f39b7699771",
-   "headliner": "Whitechapel",
-   "openers": [
-    "Chelsea Grin",
-    "The Acacia Strain",
-    "Netherwalker"
-   ],
-   "date": "2026-11-29",
-   "start_time": "17:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "metal/punk",
-   "price": "$45.75",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/whitechapel-20th-anniversary-tour-minneapolis-minnesota-11-29-2026/event/060064C4A3F1924C",
-   "source": "https://www.ticketmaster.com/whitechapel-20th-anniversary-tour-minneapolis-minnesota-11-29-2026/event/060064C4A3F1924C",
-   "spotify": "https://open.spotify.com/artist/5274obTQJjzjyycRyJlfml"
-  },
-  {
-   "id": "fe642e5f2eb5",
-   "headliner": "Blue October",
-   "openers": [
-    "Jess Woodland"
-   ],
-   "date": "2026-12-04",
-   "start_time": "19:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "price": "$64",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/blue-october-foiled-20th-anniversary-world-minneapolis-minnesota-12-04-2026/event/06006472DC001BE4",
-   "source": "https://www.ticketmaster.com/blue-october-foiled-20th-anniversary-world-minneapolis-minnesota-12-04-2026/event/06006472DC001BE4",
-   "spotify": "https://open.spotify.com/artist/1TJbmc7jTpw78GKCiMpvDh"
-  },
-  {
-   "id": "5e184ffc312b",
-   "headliner": "DragonForce",
-   "openers": [
-    "Ensiferum",
-    "Rhapsody of Fire"
-   ],
-   "date": "2026-12-06",
-   "start_time": "17:30",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "metal/punk",
-   "price": "$52.85",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/dragonforce-inhuman-rampage-20th-anniversary-minneapolis-minnesota-12-06-2026/event/060064B3C859F67F",
-   "source": "https://www.ticketmaster.com/dragonforce-inhuman-rampage-20th-anniversary-minneapolis-minnesota-12-06-2026/event/060064B3C859F67F",
-   "spotify": "https://open.spotify.com/artist/2pH3wEn4eYlMMIIQyKPbVR"
-  },
-  {
-   "id": "0908ef651e91",
-   "headliner": "Imminence",
-   "openers": [
-    "Dying Wish",
-    "Gaerea"
-   ],
-   "date": "2026-12-07",
-   "start_time": "17:30",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "metal/punk",
-   "price": "$51.85",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-minneapolis-minnesota-12-07-2026/event/060064CBD3AA28FD",
-   "source": "https://www.ticketmaster.com/imminence-axis-mundi-tour-north-america-minneapolis-minnesota-12-07-2026/event/060064CBD3AA28FD",
-   "spotify": "https://open.spotify.com/artist/7rqJQQxuUOCk052MK5kLsH"
-  },
-  {
-   "id": "7acade8b7541",
-   "headliner": "6LACK",
-   "openers": [
-    "Eem Triplin"
-   ],
-   "date": "2026-12-11",
-   "start_time": "19:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "status": "canceled",
-   "tickets": "https://www.ticketmaster.com/10-years-of-6lack-tour-minneapolis-minnesota-12-11-2026/event/060064B5363DCB87",
-   "source": "https://www.ticketmaster.com/10-years-of-6lack-tour-minneapolis-minnesota-12-11-2026/event/060064B5363DCB87",
-   "spotify": "https://open.spotify.com/artist/4IVAbR2w4JJNJDDRFP3E83"
-  },
   {
    "id": "5783e4e086d4",
    "headliner": "Ninajirachi",
    "openers": [
-    "iKeda"
+    "Ikeda",
+    "mgna crrrta"
    ],
    "date": "2027-01-09",
    "start_time": "19:00",
@@ -150,7 +22,7 @@
    "venue_slug": "fillmore-minneapolis",
    "city": "Minneapolis",
    "genre": "electronic",
-   "source": "https://www.jambase.com/show/ninajirachi-the-fillmore-minneapolis-20270109",
+   "source": "https://www.songkick.com/concerts/43427154-ninajirachi-at-fillmore-minneapolis?utm_medium=organic&utm_source=microformat",
    "spotify": "https://open.spotify.com/artist/3MekbRujJg5VZThubOlrkR"
   },
   {
@@ -172,20 +44,6 @@
    "spotify": "https://open.spotify.com/artist/5JHw4x1RYIlwNfCq6FNXxf"
   },
   {
-   "id": "e8b26622ebaa",
-   "headliner": "Denny Love",
-   "openers": [],
-   "date": "2027-01-15",
-   "start_time": "18:00",
-   "venue": "Fillmore Minneapolis",
-   "venue_slug": "fillmore-minneapolis",
-   "city": "Minneapolis",
-   "genre": "hip-hop/R&B",
-   "tickets": "https://www.ticketmaster.com/denny-love-show-love-tour-minneapolis-minnesota-01-15-2027/event/060064BDA02687E6",
-   "source": "https://www.ticketmaster.com/denny-love-show-love-tour-minneapolis-minnesota-01-15-2027/event/060064BDA02687E6",
-   "spotify": "https://open.spotify.com/artist/5jFKNogr2MCla7uSN1GHBa"
-  },
-  {
    "id": "2a74d42dd503",
    "headliner": "Wonho",
    "openers": [],
@@ -195,9 +53,133 @@
    "venue_slug": "fillmore-minneapolis",
    "city": "Minneapolis",
    "genre": "pop",
+   "price": "$77",
+   "is_free": false,
    "tickets": "https://www.ticketmaster.com/wonho-2027-world-tour-noche-minneapolis-minnesota-01-16-2027/event/06006563E70FEC76",
    "source": "https://www.ticketmaster.com/wonho-2027-world-tour-noche-minneapolis-minnesota-01-16-2027/event/06006563E70FEC76",
    "spotify": "https://open.spotify.com/artist/6pC3vnUgNVITdYMMXefi6D"
+  },
+  {
+   "id": "bfc8bbae99a1",
+   "headliner": "Alexandra Kay",
+   "openers": [
+    "Abbie Callahan"
+   ],
+   "date": "2027-02-16",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$48.25",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/alexandra-kay-the-one-woman-show-minneapolis-minnesota-02-16-2027/event/0600655BC997A54F",
+   "source": "https://www.ticketmaster.com/alexandra-kay-the-one-woman-show-minneapolis-minnesota-02-16-2027/event/0600655BC997A54F",
+   "spotify": "https://open.spotify.com/artist/67ZcPnEGiAlCx2O3sQarWV"
+  },
+  {
+   "id": "b1f3c3c53f56",
+   "headliner": "Chelsea Cutler",
+   "openers": [
+    "googly eyes"
+   ],
+   "date": "2027-02-23",
+   "start_time": "18:30",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$51.35",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-minneapolis-minnesota-02-23-2027/event/0600653CFDC312DC",
+   "source": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-minneapolis-minnesota-02-23-2027/event/0600653CFDC312DC",
+   "spotify": "https://open.spotify.com/artist/5JMLG56F1X5mFmWNmS0iAp"
+  },
+  {
+   "id": "cf087967e4c1",
+   "headliner": "Flatland Cavalry",
+   "openers": [
+    "Dasher",
+    "Bella McCormick",
+    "Dasher The Band"
+   ],
+   "date": "2027-02-25",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$48.25",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/flatland-cavalry-minneapolis-minnesota-02-25-2027/event/06006582B85EA7DF",
+   "source": "https://www.ticketmaster.com/flatland-cavalry-minneapolis-minnesota-02-25-2027/event/06006582B85EA7DF",
+   "spotify": "https://open.spotify.com/artist/4SfGzWmeoNPKIOmiyc7Pav"
+  },
+  {
+   "id": "731d0ed6bbf4",
+   "headliner": "Bethel Music",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "18:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "tickets": "https://www.ticketmaster.com/bethel-music-2027-tour-minneapolis-minnesota-02-27-2027/event/06006557AFFAD16D",
+   "source": "https://www.ticketmaster.com/bethel-music-2027-tour-minneapolis-minnesota-02-27-2027/event/06006557AFFAD16D",
+   "spotify": "https://open.spotify.com/artist/26T4yOaOoFJvUvxR87Y9HO"
+  },
+  {
+   "id": "6631208ca65b",
+   "headliner": "Currents",
+   "openers": [
+    "Vana",
+    "Stick to Your Guns",
+    "Dreamwake"
+   ],
+   "date": "2027-02-28",
+   "start_time": "18:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$38.75",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/currents-our-fates-lie-in-tandem-minneapolis-minnesota-02-28-2027/event/0600655DBBD29CC9",
+   "source": "https://www.ticketmaster.com/currents-our-fates-lie-in-tandem-minneapolis-minnesota-02-28-2027/event/0600655DBBD29CC9",
+   "spotify": "https://open.spotify.com/artist/5pqvAI85RMxL9K0xHvSwGu"
+  },
+  {
+   "id": "33f7b15d4ee4",
+   "headliner": "Dashboard Confessional",
+   "openers": [],
+   "date": "2027-03-13",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$59.50",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
+   "source": "https://www.ticketmaster.com/dashboard-confessional-unplugged-25th-anniversary-minneapolis-minnesota-03-13-2027/event/06006565B5CBD783",
+   "spotify": "https://open.spotify.com/artist/4ERtgeBbWRkFzIz6LaFCeY"
+  },
+  {
+   "id": "8e0c371f5196",
+   "headliner": "Gaelic Storm",
+   "openers": [],
+   "date": "2027-03-16",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "world/other",
+   "price": "$48.25",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/gaelic-storm-minneapolis-minnesota-03-16-2027/event/06006557B11DD3FE",
+   "source": "https://www.ticketmaster.com/gaelic-storm-minneapolis-minnesota-03-16-2027/event/06006557B11DD3FE",
+   "spotify": "https://open.spotify.com/artist/5dlzTgw97q5k5ws89Ww1UK"
   }
  ]
 }

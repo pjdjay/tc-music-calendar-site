@@ -1,74 +1,75 @@
 # Turf Club (St. Paul): upcoming shows
 
-17 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+18 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Tuesday, November 17, 2026
+## Wednesday, December 30, 2026
 
-- **Nicole Atkins w/ John Gallagher Jr., Emily Bjorke** · 20:00 · rock/indie · 21+ · [tickets](https://www.axs.com/events/1496406/nicole-atkins-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-nicole-atkins/) [spotify](https://open.spotify.com/artist/4ab2tQaaTr2TnairelOwvO)
+- **All Tomorrow's Petty w/ Thomas Sticha, DJ Katie Thornton** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/)
 
-## Wednesday, November 18, 2026
+## Thursday, December 31, 2026
 
-- **Ghostwoman w/ Croaker** · 20:00 · rock/indie · 21+ · [tickets](https://www.axs.com/events/1462571/ghostwoman-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-ghostwoman/) [spotify](https://open.spotify.com/artist/4IEpQR24sUgq6BQw2MdZIy)
+- **All Tomorrow's Petty w/ Tramps Like Us (Bruce Springsteen Tribute), Your Smith DJ Set, Your Smith** · 21:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-all-tomorrows-petty-thu/)
 
-## Thursday, November 19, 2026
+## Saturday, January 2, 2027
 
-- **A Twin Cities All-Star ‘90s Tribute w/ Jennifer Eckes • Annie Enneking • Matthew French • Ted Hajnasiewicz • Zachary Scot Johnson • Leslie Rich • Colleen Somerville • Lydia Sophia • The Twins of Franklin • Katy Vernon • Nic** · 20:00 · rock/indie · 21+ · [tickets](https://www.axs.com/events/1670872/a-twin-cities-all-star-90s-tribute-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-twin-cities-all-star-90s-tribute/)
+- **Sir Psycho (Red Hot Chili Peppers Tribute), Cake Walk (CAKE Tribute) and American Idiots (Green Day Tribute) Triple Threat Tribute Night** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1657015/triple-threat-tribute-night-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-triple-threat-tribute/)
 
-## Friday, November 20, 2026
+## Sunday, January 3, 2027
 
-- **Them Coulee Boys w/ Good Morning Bedlam** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1457094/them-coulee-boys-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-them-coulee-boys/) [spotify](https://open.spotify.com/artist/0rHOjcy9iMdgpJMq0kPf08)
+- **Charlie Parr w/ Bass** · 12:00 · unknown · [info](https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
+- **Charlie Parr w/ Dave Simonett, Bass** · 19:30 · unknown · 21+ · [tickets](https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk1/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 
-## Saturday, November 21, 2026
+## Monday, January 4, 2027
 
-- **Erik Koskinen Band w/ Nieves del Norte** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1634216/erik-koskinen-band-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-erik-koskinen-band/)
+- **The Cactus Blossoms w/ Rich Mattson, Germaine Gemberling** · 19:30 · unknown · 21+ · every Monday · residency · [tickets](https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/) [spotify](https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S)
 
-## Sunday, November 22, 2026
+## Thursday, January 7, 2027
 
-- **The Mainliners w/ The Nu-Viles** · 19:30 · metal/punk · 21+ · [tickets](https://www.axs.com/events/1620740/the-mainliners-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-the-mainliners/)
+- **New Fashioned Honky Tonk Country & Western Dance Night w/ lessons, DJs all night!** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/)
 
-## Monday, November 23, 2026
+## Friday, January 8, 2027
 
-- **Devil Master w/ Baazlvaat, Jail, Glorious Descent** · 19:30 · metal/punk · 21+ · [tickets](https://www.axs.com/events/1599390/devil-master-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-devil-master/) [spotify](https://open.spotify.com/artist/4AMKnzwsd1nq6EjUdVNi4i)
+- **The Glenrustles ⏤ Reunion Show w/ Sunken Planes, Dashed, Customers** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1644878/the-glenrustles-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-the-glenrustles/)
 
-## Wednesday, November 25, 2026
+## Saturday, January 9, 2027
 
-- **Cole Diamond’s Twangsgiving w/ Tropical Depression ( Alan Jackson Tribute ) with Thomas Sticha, Cowboy Thoughts, Molly Maher** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1613782/cole-diamonds-twangsgiving-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-cole-diamonds-twangsgiving/)
+- **Trompe Le Monde w/ 747s** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-kars-4-skids-trompe-le-monde-747s/)
 
-## Friday, November 27, 2026
+## Sunday, January 10, 2027
 
-- **World’s Forgotten Boys (Stooges Tribute w/ members of Impaler, Dumpster Juice, Extermination Day) with GOO GOO MUCKS, Cretin Avenue Hop (Ramones Tribute)** · 20:00 · metal/punk · 21+ · [tickets](https://www.axs.com/events/1619542/worlds-forgotten-boys-stooges-tribute-with-goo-goo-mucks-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-11-worlds-forgotten-boys/)
+- **Charlie Parr w/ Tony Polecastro** · 19:30 · unknown · 21+ · [tickets](https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk2/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 
-## Saturday, November 28, 2026
+## Thursday, January 14, 2027
 
-- **Al Church w/ Cindy Lawson, Curtiss A** · 19:30 · unknown · [tickets](https://www.axs.com/events/1646475/a-tribute-to-the-replacements-tickets?cid=usaffjambase&utm_source=jambase) [info](https://www.jambase.com/show/al-church-turf-club-20261128) [spotify](https://open.spotify.com/artist/4mdO4WUFRc1RVp3nYYR80g)
+- **shrimp olympics LP Release w/ Muun Bato, MüLLET** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1695438/shrimp-olympics-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-shrimp-olympics/)
 
-## Thursday, December 3, 2026
+## Friday, January 15, 2027
 
-- **Joe Pug w/ Dillon Warnek** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1587780/joe-pug-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-joe-pug/) [spotify](https://open.spotify.com/artist/17cssIaAwAcgC9nZZliixv)
+- **Adam Brandt w/ Samuel John Band, mily** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1699939/adam-brandt-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-adam-brandt/)
 
-## Friday, December 4, 2026
+## Saturday, January 16, 2027
 
-- **Dillinger Four w/ Mary Jam, Nato Coles, the Blue Diamond Band, Visual Learner** · 20:00 · metal/punk · 21+ · [tickets](https://www.axs.com/events/1670867/dillinger-four-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-dillinger-four-fri/) [spotify](https://open.spotify.com/artist/4YAN46l70QV0PGXlMg0iHi)
+- **Swirlies w/ Tuffie** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-swirlies/)
 
-## Saturday, December 5, 2026
+## Sunday, January 17, 2027
 
-- **Dillinger Four w/ Constant Insult, Nature Boys, Toilet Rats, more!** · 20:00 · metal/punk · 21+ · [tickets](https://www.axs.com/events/1670869/dillinger-four-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-dillinger-four-sat/) [spotify](https://open.spotify.com/artist/4YAN46l70QV0PGXlMg0iHi)
+- **Charlie Parr w/ Pieta Brown, Bass** · 19:30 · unknown · 21+ · [tickets](https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk3/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 
-## Sunday, December 6, 2026
+## Thursday, January 21, 2027
 
-- **The 4th Annual Magical Holiday Gala w/ Noah Sonie • David Jambor • Mike Davis • Annmarie Thomas • Morgan May •, more!** · 18:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1663214/the-4th-annual-magical-holiday-gala-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-magical-holiday-gala/)
+- **Dead Man Winter** · 20:15 · unknown · 21+ · [tickets](https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-dead-man-winter/) [spotify](https://open.spotify.com/artist/3S3wKbKQc3QdCKExlBBzxw)
 
-## Thursday, December 10, 2026
+## Friday, January 22, 2027
 
-- **The Steel Wheels w/ Bobcat Opossum** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1568174/the-steel-wheels-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-the-steel-wheels/) [spotify](https://open.spotify.com/artist/0J95YxeoXi3Um0VpxTwDhn)
+- **House of Heavy w/ Metalcore Night** · 21:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1632181/house-of-heavy-nu-metal-metalcore-night-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-house-of-heavy/) [spotify](https://open.spotify.com/artist/2rhAt6ujpEoKucvM3CWxOZ)
 
-## Friday, December 11, 2026
+## Saturday, January 23, 2027
 
-- **Temples w/ GIFT, DJ Jake Rudh** · 20:00 · rock/indie · 21+ · [tickets](https://www.axs.com/events/1405649/temples-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-temples/) [spotify](https://open.spotify.com/artist/4ogwGU9VPWrnVBs1GEwZVV)
+- **Benny Everett and the Best Intentions** · 20:00 · unknown · 21+ · [tickets](https://www.axs.com/events/1716966/benny-everett-and-the-best-intentions-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-benny-everett-and-the-best-intentions/)
 
-## Saturday, December 12, 2026
+## Sunday, January 24, 2027
 
-- **Church of Cash w/ Kinda Fonda Wanda** · 20:00 · country/folk/Americana · 21+ · [tickets](https://www.axs.com/events/1617104/church-of-cash-tickets?skin=turfclub) [info](https://first-avenue.com/event/2026-12-church-of-cash/)
+- **Charlie Parr w/ The Spine Stealers** · 19:30 · unknown · 21+ · [tickets](https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub) [info](https://first-avenue.com/event/2027-01-charlie-parr-wk4/) [spotify](https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

@@ -1,0 +1,217 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-07",
+ "count": 13,
+ "shows": [
+  {
+   "id": "3a45ff390e8f",
+   "headliner": "Pop Wagner",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "17:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://thedublinerpub.com/show/pop-wagner/?lre_date=2027-01-07",
+   "spotify": "https://open.spotify.com/artist/1sFxQhVtg7yStQLFhS9OlY"
+  },
+  {
+   "id": "8b50995f73d7",
+   "headliner": "A Emmy Woods Cuntry Club",
+   "openers": [
+    "Monica"
+   ],
+   "date": "2027-01-07",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/a-emmy-woods-cuntry-club-w-monica/"
+  },
+  {
+   "id": "442c0eeb5177",
+   "headliner": "Living Bloom",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "Advance $12 Day of Show $15",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-living-bloom-1-7-2027"
+  },
+  {
+   "id": "2dfe7b7ee019",
+   "headliner": "Southside Aces",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$25.47+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/southside-aces/a-night-in-new-orleans/2027-01-07/",
+   "spotify": "https://open.spotify.com/artist/50JseMNeq8nMjeqVCP20kQ"
+  },
+  {
+   "id": "15b86ec7d686",
+   "headliner": "League Night – Free!",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/league-night-free-2/"
+  },
+  {
+   "id": "c51e594ca169",
+   "headliner": "Witching Hour",
+   "openers": [
+    "Sylvia"
+   ],
+   "date": "2027-01-07",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$15",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/witching-hour-january-2026"
+  },
+  {
+   "id": "4a3eac8e8b79",
+   "headliner": "Critterthing",
+   "openers": [
+    "Admiral Fox",
+    "Third Date",
+    "One Big Quilt"
+   ],
+   "date": "2027-01-07",
+   "start_time": "19:30",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1684145/critterthing-admiral-fox-third-date-and-one-big-quilt-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-critterthing-admiral-fox-third-date-and-one-big-quilt/",
+   "spotify": "https://open.spotify.com/artist/0euj99yIiDxFjxk7h4zUH2"
+  },
+  {
+   "id": "b01003abea72",
+   "headliner": "Ben Mulwana",
+   "openers": [
+    "Solana",
+    "Osa Derae"
+   ],
+   "date": "2027-01-07",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$10 adv / $15 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/0d31DXqHEbTUk3nsqJQP/dates/CIE3zHUTWu2PzlxR8leC?utm_source=icehousempls.com&utm_medium=website&utm_campaign=ben-mulwana-20270107",
+   "source": "https://www.icehousempls.com/shows/ben-mulwana-with-solana-and-osa-derae/",
+   "spotify": "https://open.spotify.com/artist/7BOE4o5SNtgN1haacNadIP"
+  },
+  {
+   "id": "b9845750d0f9",
+   "headliner": "New Fashioned Honky Tonk Country & Western Dance Night",
+   "openers": [
+    "lessons",
+    "DJs all night!"
+   ],
+   "date": "2027-01-07",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/"
+  },
+  {
+   "id": "f973bf01d6c4",
+   "headliner": "Late Night Irish",
+   "openers": [
+    "Laura MacKenzie",
+    "Ben Yats",
+    "Brian Miller!"
+   ],
+   "date": "2027-01-07",
+   "start_time": "20:30",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "bbacbe850114",
+   "headliner": "Sela Runn",
+   "openers": [
+    "Nick Hensley",
+    "Shane Akers"
+   ],
+   "date": "2027-01-07",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-08",
+   "source": "https://whitesquirrelbar.com/event/sela-runn/",
+   "spotify": "https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB"
+  },
+  {
+   "id": "cc12247b74b4",
+   "headliner": "Northeast Invitational",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every first Thursday",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "cbe644b24c57",
+   "headliner": "Crates: \"The Practice of Love\" by Jenny Hval",
+   "openers": [],
+   "date": "2027-01-07",
+   "start_time": "22:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "NO COVER",
+   "is_free": true,
+   "source": "https://www.berlinmpls.com/calendar/crates-the-practice-of-love-by-jenny-hval"
+  }
+ ]
+}

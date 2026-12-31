@@ -1,38 +1,79 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-29",
- "count": 3,
+ "count": 7,
  "shows": [
   {
+   "id": "b5fc17709804",
+   "headliner": "Gates Of Dawn",
+   "openers": [],
+   "date": "2027-01-29",
+   "start_time": "19:00",
+   "venue": "Underground Music Venue",
+   "venue_slug": "underground-music-venue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$10",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/a3bc7ae84797?utm_source=jambase",
+   "source": "https://www.jambase.com/show/gates-of-dawn-underground-music-venue-cafe-20270129",
+   "spotify": "https://open.spotify.com/artist/1Kd9ptj3PTltF8ZytpIYi1"
+  },
+  {
    "id": "0426a01d95af",
-   "headliner": "Ben Em Mua Xuan",
+   "headliner": "Bên Em Mùa Xuân",
    "openers": [],
    "date": "2027-01-29",
    "start_time": "19:30",
    "venue": "Mystic Lake Showroom",
    "venue_slug": "mystic-lake-showroom",
    "city": "Prior Lake",
-   "genre": "world/other",
+   "genre": "unknown",
    "tickets": "https://www.ticketmaster.com/event/06006567CE0A38F5?CAMEFROM=CFC_MLCASINO_WEB_BUTTON_BENEMMUAXUAN",
-   "source": "https://mysticlake.com/shows-and-events/ben-em-mua-xuan"
+   "source": "https://mysticlake.com/shows-and-events/ben-em-mua-xuan/"
   },
   {
    "id": "977ef3278061",
    "headliner": "Lissie",
-   "openers": [],
+   "openers": [
+    "Simon Cropp"
+   ],
    "date": "2027-01-29",
    "start_time": "19:30",
    "venue": "Parkway Theater",
    "venue_slug": "parkway-theater",
    "city": "Minneapolis",
    "genre": "rock/indie",
-   "source": "https://www.songkick.com/concerts/43512380-lissie-at-parkway-theater?utm_medium=organic&utm_source=microformat",
+   "price": "$39 Advance / $44 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/57814694/lissie-4th-annual-winter-residency-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/lissie-2027-4",
    "spotify": "https://open.spotify.com/artist/3j4FHbC5zwmYGJ7r0ZgaMt"
+  },
+  {
+   "id": "15295e4a3c9b",
+   "headliner": "Space Laces",
+   "openers": [
+    "Moody Good",
+    "Automhate"
+   ],
+   "date": "2027-01-29",
+   "start_time": "20:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "electronic",
+   "price": "$36.25",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://www.livenation.com/event/vv1AkZkpdGkeN4_ba/space-laces-18",
+   "source": "https://www.livenation.com/event/vv1AkZkpdGkeN4_ba/space-laces-18",
+   "spotify": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP"
   },
   {
    "id": "ba940275eb73",
@@ -49,6 +90,34 @@
    "age": "18+",
    "tickets": "https://www.axs.com/events/1683684/cant-feel-my-face-2010s-dance-party-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-cant-feel-my-face-2010s-dance-party/"
+  },
+  {
+   "id": "cd59b7229502",
+   "headliner": "BOMJAVERSARY – BOMJA 007: Denim After Dark II",
+   "openers": [],
+   "date": "2027-01-29",
+   "start_time": "21:00",
+   "venue": "Cabooze",
+   "venue_slug": "cabooze",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.etix.com/ticket/p/68444792/bomjaversary-bomja-007denim-after-dark-ii-minneapolis-the-cabooze?partner_id=100",
+   "source": "https://cabooze.com/event/bomjaversary-bomja-007-denim-after-dark-ii/the-cabooze/"
+  },
+  {
+   "id": "5c166b5d10ab",
+   "headliner": "The TRL Party",
+   "openers": [],
+   "date": "2027-01-29",
+   "start_time": "21:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "20:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1727315/the-trl-party-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-01-the-trl-party/"
   }
  ]
 }

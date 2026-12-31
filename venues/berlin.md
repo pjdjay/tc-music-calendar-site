@@ -1,65 +1,90 @@
 # Berlin (Minneapolis): upcoming shows
 
-23 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+30 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, December 30, 2026
 
-- **Marquis Hill (Beautifulism) Sweet Surrender** · 18:30 · jazz/blues · $35 · [info](https://www.berlinmpls.com/calendar/marquis-hill-november-2026)
+- **Carpel / Hurtado / Kaviraj: Ballads, Mostly** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/carpel-hurtado-kaviraj-december-2026)
 
-## Wednesday, November 18, 2026
+## Thursday, December 31, 2026
 
-- **David Feily (Live EP Release)** · 19:00 · jazz/blues · $20 · [info](https://www.berlinmpls.com/calendar/david-feily-ep-release-nov-2026) [spotify](https://open.spotify.com/artist/4kydTVshiKvEeuiealqhOo)
+- **New Year’s Eve w/ Laeton Olaleye, Xavier Johnson Ryan** · 16:15 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/nye-early-evening-jazz-laeton-olaleye-xavier-johnson-ryan)
+- **New Year’s Eve w/ Steve Kenny Quintet Play Coltrane** · 18:30 · unknown · $150 · [info](https://www.berlinmpls.com/calendar/steve-kenny-quintet-play-coltrane-nye-2026)
+- **New Year’s Eve w/ Mike Pifer, Grady (Not Grady)** · 22:30 · unknown · $30 PRESALE · [info](https://www.berlinmpls.com/calendar/new-years-eve-2026-dj-set-minneapolis-mike-pifer-grady-not-grady-yl9er)
 
-## Thursday, November 19, 2026
+## Saturday, January 2, 2027
 
-- **Effy & Kwey Present: Off Wax (feat. Barrister)** · 19:00 · hip-hop/R&B · $15 ADV / $20 DOS · [info](https://www.berlinmpls.com/calendar/off-wax-feat-barrister-november-2026)
-- **Crates: "We Got It From Here... Thank You 4 Your Service" by A Tribe Called Quest** · 22:00 · hip-hop/R&B · NO COVER · [info](https://www.berlinmpls.com/calendar/crates-listening-party-we-got-it-from-here-thank-you-4-your-service-by-a-tribe-called-quest)
+- **Early Evening Jazz: Patrick Adkins / Charlie Bruber / Ben Ehrlich** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-patrick-adkins-charlie-bruber-ben-ehrlich-jan-2027)
+- **Gold · Harris · Wozniak · Johnson** · 19:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/gold-harris-wozniak-johnson)
+- **Late Night Lounge: Luzia Fuschia** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-luzia-fuschia-jan-2027)
 
-## Friday, November 20, 2026
+## Sunday, January 3, 2027
 
-- **Early Evening Jazz: Robert Lehmann w/ Jordan Sarkis, Suwal Singh** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-robert-lehmann-suwal-singh-jordan-sarkis)
-- **Marvelous (Album Release)** · 19:30 · jazz/blues · $18 ADV / $20 DOS · [info](https://www.berlinmpls.com/calendar/marvelous-album-release-nov-2026)
-- **Late Night Lounge: Dedicated Enemy** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-dedicated-enemy-nov-2026)
+- **BRAINGIVER: Life Is A Blessing That Ends (EP Release)** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-1)
 
-## Saturday, November 21, 2026
+## Wednesday, January 6, 2027
 
-- **Early Evening Jazz: Calvin Caron Trio** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-calvin-caron-trio-nov-2026)
-- **BZ3 Organ Trio** · 19:30 · jazz/blues · $15 at the Door · [info](https://www.berlinmpls.com/calendar/bz3-organ-trio-nov-2026) [spotify](https://open.spotify.com/artist/29ff6FFH474l5fJyepuOLr)
-- **Late Night Lounge: Obi Original** · 22:30 · hip-hop/R&B · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-obi-original-november-2026)
+- **WirBaeck** · 19:00 · unknown · $15 ADV / $18 DOS · [info](https://www.berlinmpls.com/calendar/wirbaeck-january-2027)
 
-## Wednesday, November 25, 2026
+## Thursday, January 7, 2027
 
-- **Hans Fuerst w/ DLC** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/hans-fuerst-dlc-november-2026) [spotify](https://open.spotify.com/artist/1lmPlmV52lOVcQaHb8M1MB)
+- **Witching Hour w/ Sylvia** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/witching-hour-january-2026)
+- **Crates: "The Practice of Love" by Jenny Hval** · 22:00 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/crates-the-practice-of-love-by-jenny-hval)
 
-## Friday, November 27, 2026
+## Friday, January 8, 2027
 
-- **Early Evening Jazz: Harry Scott Trio** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-trio-nov-2026)
-- **Zacc Harris Group** · 19:30 · jazz/blues · $25 · [info](https://www.berlinmpls.com/calendar/zacc-harris-group-november-2026-kmj9n) [spotify](https://open.spotify.com/artist/3iZQtdCUylg6jMnovnCkga)
+- **Early Evening Jazz: Adam Linz / Benny Weinbeck** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-linz-weinbeck-jan-2027)
+- **New Jazz Underground** · 18:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-8-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
+- **Late Night Lounge: Medium Zach** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/medium-zach-jan-2027)
 
-## Saturday, November 28, 2026
+## Saturday, January 9, 2027
 
-- **Early Evening Jazz: Anna Dolde / Klo Vivienne Garoute** · 16:30 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-anna-dolde-klo-vivienne-garoute-november-2026)
-- **Omar Abdulkarim Quartet** · 19:30 · jazz/blues · $30 · [info](https://www.berlinmpls.com/calendar/omar-abdulkarim-quartet-november-2026)
+- **Early Evening Jazz: Callum Schultz / Harry Scott** · 16:30 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-harry-scott-callum-schultz-jan-2027)
+- **New Jazz Underground** · 18:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/new-jazz-underground-jan-9-2027) [spotify](https://open.spotify.com/artist/2yIrk1RE59khwEvVfW0ARD)
+- **Late Night Lounge: Zoom** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/zoom-jan-2027)
 
-## Thursday, December 3, 2026
+## Sunday, January 10, 2027
 
-- **Witching Hour w/ dimmer** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/witching-hour-december-2026)
+- **BRAINGIVER: Life Is A Blessing That Ends (feat. Young Dervish)** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-2)
 
-## Friday, December 4, 2026
+## Thursday, January 14, 2027
 
-- **Mississippi Hot Club** · 19:30 · jazz/blues · $20 · [info](https://www.berlinmpls.com/calendar/mississippi-hot-club-dec-2026)
-- **Late Night Lounge: Rhythm Rotation by DJ McShellen** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-dj-mcshellen-december-2026)
+- **KayCyy** · 19:00 · unknown · $25 ADV / $30 DOS · [info](https://www.berlinmpls.com/calendar/kaycyy-january-2027)
 
-## Saturday, December 5, 2026
+## Friday, January 15, 2027
 
-- **Blue Earth Sound** · 19:30 · unknown · $20 · [info](https://www.berlinmpls.com/calendar/blue-earth-sound-december-2026) [spotify](https://open.spotify.com/artist/4PnTOlwNb4uJPI4aWVXQrE)
-- **Late Night Lounge: DJ Maracuya** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-dj-maracuya-december-2026)
+- **Matty Harris Quartet** · 19:30 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/matty-harris-quartet-jan-2027)
 
-## Friday, December 11, 2026
+## Saturday, January 16, 2027
 
-- **Early Evening Jazz: Adam Harder Nussbaum Trio** · 16:15 · jazz/blues · NO COVER · [info](https://www.berlinmpls.com/calendar/early-evening-jazz-adam-harder-nussbaum-trio-dec-2026)
-- **Jakob Dreyer Quartet w/ Sasha Berliner** · 19:00 · jazz/blues · $30 · [info](https://www.berlinmpls.com/calendar/jakob-dreyer-quartet-december-2026)
-- **Late Night Lounge: Shehrzad** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-shehrzad-dec-2026)
+- **Daybreak Trio** · 19:30 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/daybreak-trio-january-2027)
+- **Late Night Lounge: Radio Pocho** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/radio-pocho-jan-2027)
+
+## Sunday, January 17, 2027
+
+- **BRAINGIVER: Life Is A Blessing That Ends (feat. Andrew Broder)** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-3)
+
+## Wednesday, January 20, 2027
+
+- **Zola Jesus ‘Flexural’ w/ Musicians of SPCO** · 19:00 · unknown · $45 · [info](https://www.berlinmpls.com/calendar/zola-jesus-january-2027) [spotify](https://open.spotify.com/artist/78OKNrjc3BvniYTqvpOp6P)
+
+## Thursday, January 21, 2027
+
+- **Kevin Gamble Quartet** · 19:00 · unknown · NO COVER · [info](https://www.berlinmpls.com/calendar/kevin-gamble-quartet-jan-2027)
+
+## Friday, January 22, 2027
+
+- **Jeremy Ylvisaker & Laurels String Quartet** · 19:30 · unknown · $30 · [info](https://www.berlinmpls.com/calendar/jeremy-ylvisaker-laurels-string-quartet)
+- **Late Night Lounge: Drew Christopherson** · 21:30 · unknown · NO COVER · dj night · [info](https://www.berlinmpls.com/calendar/late-night-lounge-drew-christopherson-january-2027)
+
+## Saturday, January 23, 2027
+
+- **Alpha Consumer** · 19:30 · unknown · $25 · [info](https://www.berlinmpls.com/calendar/alpha-consumer-january-2027) [spotify](https://open.spotify.com/artist/039bQjLJCMmDeESN3WwFmn)
+- **Late Night Lounge: Kaya** · 22:30 · unknown · $5 at the Door · dj night · [info](https://www.berlinmpls.com/calendar/kaya-jan-2027)
+
+## Sunday, January 24, 2027
+
+- **BRAINGIVER: Life Is A Blessing That Ends (feat. Dustin Zahn)** · 19:00 · unknown · $15 · [info](https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-4)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

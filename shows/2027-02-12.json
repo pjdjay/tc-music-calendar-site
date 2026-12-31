@@ -1,0 +1,140 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-12",
+ "count": 8,
+ "shows": [
+  {
+   "id": "2b6b1ce18671",
+   "headliner": "Radu Ratoi Plays Enescu and Bach",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/radu-ratoi/"
+  },
+  {
+   "id": "c0f06a60f92a",
+   "headliner": "Ashley Cooke",
+   "openers": [
+    "Hannah McFarland"
+   ],
+   "date": "2027-02-12",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$34.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_KGkzNDcg1/ashley-cooke-the-baby-blues-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_KGkzNDcg1/ashley-cooke-the-baby-blues-tour",
+   "spotify": "https://open.spotify.com/artist/2qwXeRk8VBAegbUnf3xdyi"
+  },
+  {
+   "id": "56767c1ea3c2",
+   "headliner": "Grace Potter",
+   "openers": [
+    "Pokey LaFarge",
+    "The Trespassers"
+   ],
+   "date": "2027-02-12",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "rock/indie",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1695020/grace-potter-the-trespassers-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-02-grace-potter-the-trespassers/",
+   "spotify": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht"
+  },
+  {
+   "id": "ef1e99f65f7d",
+   "headliner": "Arch Allies & Pop Rocks",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "Myth Live",
+   "venue_slug": "myth-live",
+   "city": "Maplewood",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "tickets": "https://www.etix.com/ticket/p/77087587/arch-allies-pop-rocks-maplewood-myth-live?partner_id=100",
+   "source": "https://mythlive.com/event/arch-allies-pop-rocks/myth-live/st-paul-minnesota/"
+  },
+  {
+   "id": "e2942984fb69",
+   "headliner": "Sweetheart of the Rodeo",
+   "openers": [
+    "Dave Boquist (Sun Volt) • Justin Bruhn (Pert Near Sandstone) • Chris Castino (The Big Wu) • Gregg Hall (The Wrecking Ball/White Iron Band) • Noah Levy (Brian Setzer/Soul Asylum/Golden Smog/The Ho"
+   ],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1727646/sweetheart-of-the-rodeo-the-birth-of-americana-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-sweetheart-of-the-rodeo/"
+  },
+  {
+   "id": "dfc9a48c1d9e",
+   "headliner": "J.F. Harris: Live in St. Paul",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.etix.com/ticket/p/61911655/jfharrislive-in-stpaul-saint-paul-amsterdam-bar-hall?partner_id=100",
+   "source": "https://events.amsterdambarandhall.com/event/j-f-harris-live-in-st-paul/amsterdam-bar-hall/saint-paul-minnesota/"
+  },
+  {
+   "id": "ee1c52ff8341",
+   "headliner": "Marian Hill",
+   "openers": [
+    "Terror Jr"
+   ],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1605466/marian-hill-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-marian-hill/",
+   "spotify": "https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5"
+  },
+  {
+   "id": "5da2107025ac",
+   "headliner": "NEIL! Martin Zellar's Tribute to Neil Diamond",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": "20:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$29 Advance / $39 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/82377972/neilmartin-zellars-tribute-to-neil-diamond-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/neil-tribute-2027"
+  }
+ ]
+}

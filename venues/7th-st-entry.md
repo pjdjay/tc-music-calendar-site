@@ -1,88 +1,60 @@
 # 7th St Entry (Minneapolis): upcoming shows
 
-22 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+15 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Thursday, December 31, 2026
 
-- **Ha Ha Tonka w/ Triple Fiddle** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1590996/ha-ha-tonka-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-ha-ha-tonka/) [spotify](https://open.spotify.com/artist/0V8xaun2So5GLeMAC0fpbW)
+- **Internet Kids ⏤ New Year’s Eve ⏤ Hyperpop Dance Party w/ backtothemoney • Materia Girl • djfoxxtrot • Evilsoundguy • live visuals from Visa\_Card • Wizard.Imma • 100bees** · 21:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1730997/internet-kids-new-years-eve-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-internet-kids-new-years-eve/)
+- **Kiss Me ⏤ A 90s New Year's Eve w/ You Oughta Know** · 21:00 · unknown · 18+ · CANCELED · [info](https://first-avenue.com/event/2026-12-kiss-me-you-oughta-know/)
 
-## Wednesday, November 18, 2026
+## Saturday, January 2, 2027
 
-- **Squirrel Flower w/ Sour Widows** · 19:00 · rock/indie · [info](https://www.songkick.com/concerts/43209744-squirrel-flower-at-7th-st-entry?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni)
-- **Packaging w/ Discus, Products Band** · 20:00 · rock/indie · 18+ · CANCELED · [info](https://first-avenue.com/event/2026-11-packaging/) [spotify](https://open.spotify.com/artist/0Ptdlmg0GmSHwgazEsZFZ0)
+- **Mary Jam w/ Killed by Kiwis, Bunny Blood, Million.point.Million** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1700589/mary-jam-killed-by-kiwis-bunny-blood-and-millionpointmillion-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-mary-jam-killed-by-kiwis-bunny-blood-and-million-point-million/) [spotify](https://open.spotify.com/artist/11v1LoBSex3qvuVGFiPPnx)
 
-## Thursday, November 19, 2026
+## Thursday, January 7, 2027
 
-- **Geordie Kieffer w/ Colin Bracewell** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1591422/geordie-kieffer-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-geordie-kieffer/) [spotify](https://open.spotify.com/artist/4jZfJWTKg0oea9gn2EER4C)
+- **Critterthing w/ Admiral Fox, Third Date, One Big Quilt** · 19:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1684145/critterthing-admiral-fox-third-date-and-one-big-quilt-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-critterthing-admiral-fox-third-date-and-one-big-quilt/) [spotify](https://open.spotify.com/artist/0euj99yIiDxFjxk7h4zUH2)
 
-## Friday, November 20, 2026
+## Friday, January 8, 2027
 
-- **Kelsey Hart w/ Carson Bock** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1602485/kelsey-hart-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-kelsey-hart/) [spotify](https://open.spotify.com/artist/1WKwvWRG8MdHAwHsSv9lXb)
+- **Finick w/ Sophie Hiroko, Anna Devine** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1664167/finick-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-finick/) [spotify](https://open.spotify.com/artist/7EQCItrLxgLASVvQuhgn0I)
 
-## Saturday, November 21, 2026
+## Saturday, January 9, 2027
 
-- **Jady w/ Stephen Stanley** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1493873/jady-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-jady/)
+- **Clay Fulton & The Lost Forty w/ Nick Elstad Trio, LaPlant Road** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1690314/clay-fulton-the-lost-forty-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-clay-fulton-the-lost-forty/) [spotify](https://open.spotify.com/artist/0Qji2TfLSXn3bkV0VtLt8J)
 
-## Sunday, November 22, 2026
+## Thursday, January 14, 2027
 
-- **The Kilans w/ Carver Jones** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1541854/the-kilans-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-the-kilans/) [spotify](https://open.spotify.com/artist/4OyAwz3jcZcejoUd3bc5Qt)
+- **Toadstool w/ Yellow Roses, Aphid** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1730990/toadstool-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-toadstool/)
 
-## Tuesday, November 24, 2026
+## Friday, January 15, 2027
 
-- **Masto w/ 14HunnitVon, Jimmy** · 20:00 · metal/punk · 18+ · [tickets](https://www.axs.com/events/1642674/masto-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-masto/) [spotify](https://open.spotify.com/artist/5aFbadR0TINJ22xzCR995P)
+- **Eleganza! 'View From Nowhere' Record Release w/ The Mighty Mofos, Cheap Glue** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1704385/eleganza-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-eleganza/)
 
-## Wednesday, November 25, 2026
+## Saturday, January 16, 2027
 
-- **Whiskey Rock 'n' Roll Club MPLS** · 18:00 · rock/indie · [info](https://www.songkick.com/concerts/43431240-whiskey-rock-n-roll-club-mpls-at-7th-st-entry?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/42IiosuzL8ne0tzW7CXtlg)
-- **Andy Holmaas’ 40th Birthday Party w/ Count Spookula • Pullstring • The Evening Rig • Whiskey Rock ‘n’ Roll Club MPLS • Sparrowhawk • Razordaisies** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1616972/andy-holmaas-40th-birthday-party-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-andy-holmaas-birthday/)
+- **Sallyforth Album Release w/ Fend, Lake Davi** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1710122/sallyforth-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-sallyforth/) [spotify](https://open.spotify.com/artist/4dsL73qY2lBh4bwHNYItNk)
 
-## Friday, November 27, 2026
+## Sunday, January 17, 2027
 
-- **C\*nt O'Clock Black Friday Edition w/ DJ Ibibaby** · 21:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1619547/cnt-oclock-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-cnt-oclock/)
+- **John Roseboro** · 19:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1700584/john-roseboro-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-john-roseboro/)
 
-## Saturday, November 28, 2026
+## Wednesday, January 20, 2027
 
-- **MAKR AN ERIS 'Lilith' Album Release w/ Effygasm, Truly Humbled Under God** · 20:00 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1634218/makr-an-eris-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-makr-an-eris/) [spotify](https://open.spotify.com/artist/1P94o2cGLGu56xDmuiiOA3)
+- **Third Goodbye w/ Carhearts, Bajellian** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1684719/third-goodbye-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-third-goodbye/) [spotify](https://open.spotify.com/artist/15Lp32lvCgAec5cIVH5AZU)
 
-## Monday, November 30, 2026
+## Thursday, January 21, 2027
 
-- **Daisy Grenade w/ Fiona Hayes** · 19:00 · rock/indie · all ages · [tickets](https://www.axs.com/events/1518387/daisy-grenade-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-11-daisy-grenade/) [spotify](https://open.spotify.com/artist/3Pj6dfWTnH3sYHctX0EZMH)
+- **Jon Spencer** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1631696/jon-spencer-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-jon-spencer/) [spotify](https://open.spotify.com/artist/5q6Nhg9lGUeSjODDdctHvN)
 
-## Wednesday, December 2, 2026
+## Friday, January 22, 2027
 
-- **sahn** · 20:00 · rock/indie · all ages · [tickets](https://www.axs.com/events/1644013/sahn-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-sahn/)
+- **@ (At)** · 19:00 · unknown · [info](https://www.jambase.com/show/at-7th-street-entry-20270122) [spotify](https://open.spotify.com/artist/7rvpfhTy1xCFFEEtmBFc53)
+- **@ w/ Wendy Eisenberg** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1587656/-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-atsign/) [spotify](https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3)
 
-## Thursday, December 3, 2026
+## Saturday, January 23, 2027
 
-- **Hunny Bear w/ Heliocene, Astronomy Town** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1637518/hunny-bear-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-hunny-bear/) [spotify](https://open.spotify.com/artist/17CF3dR6SvWQE1Mk2OJpGt)
-
-## Friday, December 4, 2026
-
-- **Chutes w/ Why Not, bird dog, abalone** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1664602/chutes-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-chutes/)
-
-## Saturday, December 5, 2026
-
-- **Tuffie w/ Virga, berzica, 12th House Sun** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1620050/tuffie-virga-berzica-and-12th-house-sun-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-tuffie-virga-berzica/) [spotify](https://open.spotify.com/artist/4Z5CL1ehkYAGbKD36TxreD)
-
-## Sunday, December 6, 2026
-
-- **Josie Edwards w/ Hudson Ingram** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1597316/josie-edwards-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-josie-edwards/) [spotify](https://open.spotify.com/artist/70876OxjZoMWimkWA2Iduq)
-
-## Wednesday, December 9, 2026
-
-- **Chris Simpson** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1627710/chris-simpson-of-mineral-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-chris-simpson-of-mineral/)
-
-## Thursday, December 10, 2026
-
-- **North Innsbruck w/ wolfbabycup, Cheap Glue, dj shane kramer** · 19:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1649776/north-innsbruck-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-north-innsbruck/) [spotify](https://open.spotify.com/artist/59e5fSGQev3PyHlEkRuHly)
-
-## Friday, December 11, 2026
-
-- **Late Night Thoughts w/ Elias Hix** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1580323/late-night-thoughts-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-late-night-thoughts/)
-
-## Saturday, December 12, 2026
-
-- **Modern Joey** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1620738/jon-sullivan-band-and-modern-joey-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2026-12-jon-sullivan-band-and-modern-joey/)
+- **Call Me Fritz w/ Syncline, The Daüggers** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1706348/call-me-fritz-tickets?skin=firstavenue) [info](https://first-avenue.com/event/2027-01-call-me-fritz/) [spotify](https://open.spotify.com/artist/3LdzV1mN1MxIZ9guiq7TCo)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

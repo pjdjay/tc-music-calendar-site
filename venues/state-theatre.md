@@ -1,26 +1,26 @@
 # State Theatre (Minneapolis): upcoming shows
 
-5 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+5 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Tuesday, November 17, 2026
+## Saturday, January 16, 2027
 
-- **Brandi Carlile** · 20:00 · rock/indie · [tickets](https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-minneapolis-minnesota-11-17-2026/event/06006537E376533E) [info](https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-minneapolis-minnesota-11-17-2026/event/06006537E376533E) [spotify](https://open.spotify.com/artist/2sG4zTOLvjKG1PSoOyf5Ej)
+- **Dead of Winter Festival w/ Barns Courtney, Ron Gallo, Good Boy Daisy, Landon Conrath, Miguel Dakota, Nate Amor** · 16:00 · pop · $37.95 · [tickets](https://www.ticketmaster.com/dead-of-winter-music-festival-minneapolis-minnesota-01-16-2027/event/06006583DC7A1483) [info](https://www.ticketmaster.com/dead-of-winter-music-festival-minneapolis-minnesota-01-16-2027/event/06006583DC7A1483)
 
-## Wednesday, November 18, 2026
+## Tuesday, February 23, 2027
 
-- **Brandi Carlile** · 20:00 · rock/indie · [tickets](https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-minneapolis-minnesota-11-18-2026/event/06006537E37B5348) [info](https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-minneapolis-minnesota-11-18-2026/event/06006537E37B5348) [spotify](https://open.spotify.com/artist/2sG4zTOLvjKG1PSoOyf5Ej)
+- **Sonic** · 19:30 · unknown · [info](https://www.songkick.com/festivals/3804816-sonic-live-in-concert/id/43293750-sonic-live-in-concert-2027?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/77NlgotgHiVpi79fpChUZc)
 
-## Saturday, November 21, 2026
+## Saturday, March 6, 2027
 
-- **The Jayhawks w/ Kathleen Edwards** · 20:00 · country/folk/Americana · $49.75 · all ages · [tickets](https://www.ticketmaster.com/sanctuary-park-tour-celebrating-40-years-minneapolis-minnesota-11-21-2026/event/060064D6A367778F) [info](https://first-avenue.com/event/2026-11-the-jayhawks/) [spotify](https://open.spotify.com/artist/2UDplVRprMbazU74Hq8OLl)
+- **Jeff Arcuri** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43293269-jeff-arcuri-at-state-theatre?utm_medium=organic&utm_source=microformat)
 
-## Friday, December 4, 2026
+## Sunday, March 14, 2027
 
-- **The New Standards** · 20:00 · pop · $70.45 · [tickets](https://www.ticketmaster.com/the-new-standards-holiday-show-minneapolis-minnesota-12-04-2026/event/0600653EEBF84DAE) [info](https://www.ticketmaster.com/the-new-standards-holiday-show-minneapolis-minnesota-12-04-2026/event/0600653EEBF84DAE) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
+- **Nate Jackson** · 19:00 · unknown · [info](https://www.songkick.com/concerts/43523280-nate-jackson-at-state-theatre?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/3jW6htLMwsZugpMze9B9Kp)
 
-## Saturday, December 5, 2026
+## Sunday, March 21, 2027
 
-- **The New Standards** · 16:00 · pop · $45.15 · [tickets](https://www.ticketmaster.com/the-new-standards-holiday-show-minneapolis-minnesota-12-05-2026/event/0600653EEBFF4DB7) [info](https://www.ticketmaster.com/the-new-standards-holiday-show-minneapolis-minnesota-12-05-2026/event/0600653EEBFF4DB7) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
+- **Bryce Crawford** · 19:00 · gospel/Christian · [info](https://travel.ticketmaster.com/tm-event/06006562D77FD4B6?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_Bryce-Crawford-0321)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

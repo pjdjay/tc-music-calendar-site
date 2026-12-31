@@ -1,0 +1,86 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-09",
+ "count": 4,
+ "shows": [
+  {
+   "id": "b09469170c19",
+   "headliner": "Escape The Fate",
+   "openers": [
+    "The Word Alive",
+    "Eyes Set To Kill",
+    "The Haunt",
+    "Renesans"
+   ],
+   "date": "2027-03-09",
+   "start_time": "17:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$37.65",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_9GkMN-5oK/escape-the-fate-the-last-goodbye-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_9GkMN-5oK/escape-the-fate-the-last-goodbye-tour",
+   "spotify": "https://open.spotify.com/artist/5ojhEavq6altxW8fWIlLum"
+  },
+  {
+   "id": "a421b56da245",
+   "headliner": "Jack Kays",
+   "openers": [
+    "Willowake",
+    "Dear Cincinnati"
+   ],
+   "date": "2027-03-09",
+   "start_time": "18:45",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1627864/jack-kays-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-jack-kays/",
+   "spotify": "https://open.spotify.com/artist/24qqDoA4BBXVnPOdHBjT54"
+  },
+  {
+   "id": "8fe6c675e2c0",
+   "headliner": "James McMurtry",
+   "openers": [
+    "BettySoo"
+   ],
+   "date": "2027-03-09",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$30 Advance / $35 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/o1f41f97d956",
+   "source": "https://theparkwaytheater.com/all-events/james-mcmurtry",
+   "spotify": "https://open.spotify.com/artist/52BKc9OtCbQstAAPTIvLGH"
+  },
+  {
+   "id": "dfa34bae0fc5",
+   "headliner": "The Irish Tenors",
+   "openers": [],
+   "date": "2027-03-09",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1719080/the-irish-tenors-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-irish-tenors/",
+   "spotify": "https://open.spotify.com/artist/2QehFI9eDvwgtDxEharMPu"
+  }
+ ]
+}

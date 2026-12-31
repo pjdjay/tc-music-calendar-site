@@ -1,0 +1,223 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-20",
+ "count": 14,
+ "shows": [
+  {
+   "id": "4ed39e19d74f",
+   "headliner": "On Sale 1/20",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": null,
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "tickets": "https://www.etix.com/ticket/p/55260453/the-mothlove-hurts-saint-paul-amsterdam-bar-hall?partner_id=100",
+   "source": "https://www.etix.com/ticket/p/55260453/the-mothlove-hurts-saint-paul-amsterdam-bar-hall?partner_id=100"
+  },
+  {
+   "id": "7c00332c0898",
+   "headliner": "Conzemius",
+   "openers": [
+    "Mahfouz",
+    "SoulFlower",
+    "Woolly Mack"
+   ],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$16",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-01-20-2027/event/06006588F588E80D",
+   "source": "https://www.ticketmaster.com/front-center-local-mn-artist-showcase-minneapolis-minnesota-01-20-2027/event/06006588F588E80D",
+   "spotify": "https://open.spotify.com/artist/1WHuI1qdQkLVMHcy2L0EME"
+  },
+  {
+   "id": "8ec236544cb0",
+   "headliner": "Front & Center - Local MN Artist Showcase",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.livenation.com/event/vv1AkZkpFGkdgxCOu/front-center-local-mn-artist-showcase",
+   "source": "https://www.livenation.com/event/vv1AkZkpFGkdgxCOu/front-center-local-mn-artist-showcase"
+  },
+  {
+   "id": "3782c8db962d",
+   "headliner": "Cole Diamond’s Whiskey Wednesday",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/cole-diamonds-whiskey-wednesday/"
+  },
+  {
+   "id": "2729db01c0e7",
+   "headliner": "Booster Pack",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "Advance $12 Day of Show $15",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-booster-pack-1-20-2027"
+  },
+  {
+   "id": "9d6df3e04009",
+   "headliner": "Making Music",
+   "openers": [
+    "Chris Osgood"
+   ],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "No cover",
+   "is_free": true,
+   "age": "18+",
+   "source": "https://www.icehousempls.com/shows/making-music-with-chris-osgood/",
+   "spotify": "https://open.spotify.com/artist/3klr4JMA6ZmVTDD3QlUURd"
+  },
+  {
+   "id": "9260ba4c9d2e",
+   "headliner": "Peter Asher",
+   "openers": [
+    "Jeremy Clyde"
+   ],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$58.43+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/peter-asher-jeremy-clyde/2027-01-20/",
+   "spotify": "https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5"
+  },
+  {
+   "id": "48c7bcf9077a",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Tony Cuchetti"
+   ],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "57c11b6d5ce2",
+   "headliner": "Pop Wagner & Mumblin' Drew",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "280c125405b8",
+   "headliner": "The Twin Cities Céilí Band",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/the-twin-cities-ceili-band/?lre_date=2027-01-20"
+  },
+  {
+   "id": "cd8a0ca94cf2",
+   "headliner": "Zola Jesus ‘Flexural’",
+   "openers": [
+    "Musicians of SPCO"
+   ],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$45",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/zola-jesus-january-2027",
+   "spotify": "https://open.spotify.com/artist/78OKNrjc3BvniYTqvpOp6P"
+  },
+  {
+   "id": "c2ed1ed08b84",
+   "headliner": "Third Goodbye",
+   "openers": [
+    "Carhearts",
+    "Bajellian"
+   ],
+   "date": "2027-01-20",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1684719/third-goodbye-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-third-goodbye/",
+   "spotify": "https://open.spotify.com/artist/15Lp32lvCgAec5cIVH5AZU"
+  },
+  {
+   "id": "5a7636a5ca35",
+   "headliner": "Lord Jeremy",
+   "openers": [
+    "Boudin Blanc",
+    "Railroad Island"
+   ],
+   "date": "2027-01-20",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-21",
+   "source": "https://whitesquirrelbar.com/event/lords-of-the-universe/"
+  },
+  {
+   "id": "360462767391",
+   "headliner": "The Matt Arthur Contraption",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ=="
+  }
+ ]
+}

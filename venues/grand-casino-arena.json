@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -10,23 +10,21 @@
  "count": 1,
  "shows": [
   {
-   "id": "a6c068986815",
-   "headliner": "Amy Grant",
+   "id": "f432946fac6f",
+   "headliner": "Niall Horan",
    "openers": [
-    "Michael W. Smith",
-    "CeCe Winans"
+    "Cameron Whitcomb"
    ],
-   "date": "2026-12-04",
-   "start_time": "19:00",
+   "date": "2027-03-17",
+   "start_time": "19:30",
    "venue": "Grand Casino Arena",
    "venue_slug": "grand-casino-arena",
    "city": "St. Paul",
    "genre": "pop",
-   "price": "$56.54",
+   "price": "$76.04",
    "is_free": false,
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A7x47_",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A7x47_",
-   "spotify": "https://open.spotify.com/artist/72Nhcx7prNk2ZCxhx0Y5es"
+   "source": "https://www.jambase.com/show/niall-horan-grand-casino-arena-20270317",
+   "spotify": "https://open.spotify.com/artist/1Hsdzj7Dlq2I7tHP7501T4"
   }
  ]
 }

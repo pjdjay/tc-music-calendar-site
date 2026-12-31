@@ -1,0 +1,33 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-08",
+ "count": 1,
+ "shows": [
+  {
+   "id": "3fe73158ab86",
+   "headliner": "2hollis",
+   "openers": [
+    "Lucy Bedroque",
+    "Conceal"
+   ],
+   "date": "2027-02-08",
+   "start_time": "20:00",
+   "venue": "Armory",
+   "venue_slug": "armory",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "doors_time": "18:30",
+   "price": "$65.75",
+   "is_free": false,
+   "age": "all_ages",
+   "tickets": "https://www.livenation.com/event/vv1kvOvP4_GA5599c/2hollis-the-pirouette-tour",
+   "source": "https://first-avenue.com/event/2027-02-2hollis/",
+   "spotify": "https://open.spotify.com/artist/72NhFAGG5Pt91VbheJeEPG"
+  }
+ ]
+}

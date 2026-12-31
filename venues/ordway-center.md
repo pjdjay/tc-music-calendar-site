@@ -1,34 +1,43 @@
 # Ordway Center (St. Paul): upcoming shows
 
-7 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+10 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, January 6, 2027
 
-- **It Wasn't Meant to be Perfect: An Evening w/ Gaelynn Lea, Kevin Kling, freaque** · 19:00 · unknown · [info](https://ordway.org/events/gaelynn-lea/)
+- **Oh, Mary!** · 19:30 · unknown · [info](https://ordway.org/events/oh-mary/)
 
-## Friday, November 27, 2026
+## Sunday, January 10, 2027
 
-- **Williams’ Zodiac Suite w/ the Aaron Diehl Trio** · time TBA · jazz/blues · [info](https://ordway.org/events/williams-zodiac-diehl-trio/)
+- **Duo Pleyel: Richard Egarr and Alexandra Nepomnyashchaya, piano** · time TBA · unknown · [info](https://ordway.org/events/duo-pleyel-richard-egarr-and-alexandra-nepomnyashchaya-piano/)
 
-## Friday, December 4, 2026
+## Monday, January 18, 2027
 
-- **The Hot Sardines** · 19:30 · jazz/blues · [info](https://ordway.org/events/hot-sardines/) [spotify](https://open.spotify.com/artist/7zIBiD6dJ7x0a6BPND2fIy)
+- **41st Annual State of Minnesota Governor’s Council Martin Luther King, Jr. Day Celebration: Threads of Us** · 10:00 · unknown · [info](https://ordway.org/events/mlk-celebration-threads-of-us/)
 
-## Saturday, December 5, 2026
+## Saturday, January 23, 2027
 
-- **Leo Kottke** · 19:00 · country/folk/Americana · [info](https://ordway.org/events/leo-kottke/) [spotify](https://open.spotify.com/artist/6cjuHeJM6CHRUhIhApwFwx)
+- **Andrew Brady Plays Mozart’s Bassoon Concerto** · time TBA · unknown · [info](https://ordway.org/events/andrew-brady-bassoon/)
 
-## Sunday, December 6, 2026
+## Friday, February 12, 2027
 
-- **ACYC Annual Winter Concert** · 13:30 · classical · [info](https://ordway.org/events/angelica-cantanti-youth-choirs/)
+- **Radu Ratoi Plays Enescu and Bach** · time TBA · unknown · [info](https://ordway.org/events/radu-ratoi/)
 
-## Friday, December 11, 2026
+## Friday, February 19, 2027
 
-- **Bach’s Brandenburg Concertos** · time TBA · classical · [info](https://ordway.org/events/bachs-brandenburg/)
+- **Frank’s Sandbox Premiere w/ Mei-Ann Chen** · time TBA · unknown · [info](https://ordway.org/events/franks-sandbox-mei-ann-chen/)
+- **Legally Blonde** · 19:30 · unknown · [info](https://ordway.org/events/legally-blonde/)
 
-## Thursday, December 17, 2026
+## Sunday, February 21, 2027
 
-- **Holiday Concerts: Handel’s Messiah** · time TBA · classical · [info](https://ordway.org/events/handels-messiah/)
+- **Te amo. Te quiero. Te adoro.** · 16:00 · unknown · [info](https://ordway.org/events/border-crossing-te-amo/)
+
+## Tuesday, February 23, 2027
+
+- **Trio Afiori: Anthony McGill w/ clarinet, Fleur Barron, mezzo-soprano, Gloria Chien, piano** · time TBA · unknown · [info](https://ordway.org/events/trio-afiori-anthony-mcgill-clarinet-fleur-barron-mezzo-soprano-and-gloria-chien-piano/)
+
+## Friday, March 12, 2027
+
+- **Mozart’s Linz Symphony w/ Tabea Zimmermann** · time TBA · unknown · [info](https://ordway.org/events/linz-symphony-tabea-zimmermann/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

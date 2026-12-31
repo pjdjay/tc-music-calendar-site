@@ -1,327 +1,331 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Turf Club",
  "city": "St. Paul",
- "count": 17,
+ "count": 18,
  "shows": [
   {
-   "id": "a41a1afc8177",
-   "headliner": "Nicole Atkins",
+   "id": "4a43aa243b48",
+   "headliner": "All Tomorrow's Petty",
    "openers": [
-    "John Gallagher Jr.",
-    "Emily Bjorke"
+    "Thomas Sticha",
+    "DJ Katie Thornton"
    ],
-   "date": "2026-11-17",
+   "date": "2026-12-30",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "rock/indie",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1496406/nicole-atkins-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-nicole-atkins/",
-   "spotify": "https://open.spotify.com/artist/4ab2tQaaTr2TnairelOwvO"
+   "tickets": "https://www.axs.com/events/1688942/all-tomorrows-petty-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-wed/"
   },
   {
-   "id": "89719bc14a8a",
-   "headliner": "Ghostwoman",
+   "id": "3d2951e32e24",
+   "headliner": "All Tomorrow's Petty",
    "openers": [
-    "Croaker"
+    "Tramps Like Us (Bruce Springsteen Tribute)",
+    "Your Smith DJ Set",
+    "Your Smith"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "20:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1689305/all-tomorrows-petty-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2026-12-all-tomorrows-petty-thu/"
+  },
+  {
+   "id": "32d7fb895af6",
+   "headliner": "Sir Psycho (Red Hot Chili Peppers Tribute), Cake Walk (CAKE Tribute) and American Idiots (Green Day Tribute) Triple Threat Tribute Night",
+   "openers": [],
+   "date": "2027-01-02",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "rock/indie",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1462571/ghostwoman-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-ghostwoman/",
-   "spotify": "https://open.spotify.com/artist/4IEpQR24sUgq6BQw2MdZIy"
+   "tickets": "https://www.axs.com/events/1657015/triple-threat-tribute-night-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-triple-threat-tribute/"
   },
   {
-   "id": "be903cf4dd67",
-   "headliner": "A Twin Cities All-Star ‘90s Tribute",
+   "id": "c96e0c828d49",
+   "headliner": "Charlie Parr",
    "openers": [
-    "Jennifer Eckes • Annie Enneking • Matthew French • Ted Hajnasiewicz • Zachary Scot Johnson • Leslie Rich • Colleen Somerville • Lydia Sophia • The Twins of Franklin • Katy Vernon • Nic"
+    "Bass"
    ],
-   "date": "2026-11-19",
-   "start_time": "20:00",
+   "date": "2027-01-03",
+   "start_time": "12:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1670872/a-twin-cities-all-star-90s-tribute-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-twin-cities-all-star-90s-tribute/"
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
-   "id": "4621e79528c0",
-   "headliner": "Them Coulee Boys",
+   "id": "bc49e76ee1dc",
+   "headliner": "Charlie Parr",
    "openers": [
-    "Good Morning Bedlam"
+    "Dave Simonett",
+    "Bass"
    ],
-   "date": "2026-11-20",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1457094/them-coulee-boys-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-them-coulee-boys/",
-   "spotify": "https://open.spotify.com/artist/0rHOjcy9iMdgpJMq0kPf08"
-  },
-  {
-   "id": "9a89ca7d6db0",
-   "headliner": "Erik Koskinen Band",
-   "openers": [
-    "Nieves del Norte"
-   ],
-   "date": "2026-11-21",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1634216/erik-koskinen-band-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-erik-koskinen-band/"
-  },
-  {
-   "id": "e271ce394abb",
-   "headliner": "The Mainliners",
-   "openers": [
-    "The Nu-Viles"
-   ],
-   "date": "2026-11-22",
+   "date": "2027-01-03",
    "start_time": "19:30",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "metal/punk",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk1/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "a08009033834",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Rich Mattson",
+    "Germaine Gemberling"
+   ],
+   "date": "2027-01-04",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
    "doors_time": "18:30",
+   "hidden_category": "residency",
+   "recurrence": "every Monday",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1620740/the-mainliners-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-the-mainliners/"
+   "tickets": "https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
   },
   {
-   "id": "9103e5c0345a",
-   "headliner": "Devil Master",
+   "id": "b9845750d0f9",
+   "headliner": "New Fashioned Honky Tonk Country & Western Dance Night",
    "openers": [
-    "Baazlvaat",
-    "Jail",
-    "Glorious Descent"
+    "lessons",
+    "DJs all night!"
    ],
-   "date": "2026-11-23",
-   "start_time": "19:30",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1599390/devil-master-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-devil-master/",
-   "spotify": "https://open.spotify.com/artist/4AMKnzwsd1nq6EjUdVNi4i"
-  },
-  {
-   "id": "34315bddc5a0",
-   "headliner": "Cole Diamond’s Twangsgiving",
-   "openers": [
-    "Tropical Depression ( Alan Jackson Tribute ) with Thomas Sticha",
-    "Cowboy Thoughts",
-    "Molly Maher"
-   ],
-   "date": "2026-11-25",
+   "date": "2027-01-07",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
+   "genre": "unknown",
+   "doors_time": "20:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1613782/cole-diamonds-twangsgiving-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-cole-diamonds-twangsgiving/"
+   "tickets": "https://www.axs.com/events/1688936/new-fashioned-honky-tonk-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-new-fashioned-honky-tonk/"
   },
   {
-   "id": "1abe2ba38a2e",
-   "headliner": "World’s Forgotten Boys (Stooges Tribute",
+   "id": "d001ebefb126",
+   "headliner": "The Glenrustles ⏤ Reunion Show",
    "openers": [
-    "members of Impaler",
-    "Dumpster Juice",
-    "Extermination Day) with GOO GOO MUCKS",
-    "Cretin Avenue Hop (Ramones Tribute)"
+    "Sunken Planes",
+    "Dashed",
+    "Customers"
    ],
-   "date": "2026-11-27",
+   "date": "2027-01-08",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "metal/punk",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1619542/worlds-forgotten-boys-stooges-tribute-with-goo-goo-mucks-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-11-worlds-forgotten-boys/"
+   "tickets": "https://www.axs.com/events/1644878/the-glenrustles-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-glenrustles/"
   },
   {
-   "id": "1bbf9b0fe013",
-   "headliner": "Al Church",
+   "id": "8b28105a83fc",
+   "headliner": "Trompe Le Monde",
    "openers": [
-    "Cindy Lawson",
-    "Curtiss A"
+    "747s"
    ],
-   "date": "2026-11-28",
+   "date": "2027-01-09",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1662904/kars-4-skids-trompe-le-monde-747s-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-kars-4-skids-trompe-le-monde-747s/"
+  },
+  {
+   "id": "9d67fe05da2b",
+   "headliner": "Charlie Parr",
+   "openers": [
+    "Tony Polecastro"
+   ],
+   "date": "2027-01-10",
    "start_time": "19:30",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
    "genre": "unknown",
-   "tickets": "https://www.axs.com/events/1646475/a-tribute-to-the-replacements-tickets?cid=usaffjambase&utm_source=jambase",
-   "source": "https://www.jambase.com/show/al-church-turf-club-20261128",
-   "spotify": "https://open.spotify.com/artist/4mdO4WUFRc1RVp3nYYR80g"
-  },
-  {
-   "id": "0d36f3d7d356",
-   "headliner": "Joe Pug",
-   "openers": [
-    "Dillon Warnek"
-   ],
-   "date": "2026-12-03",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1587780/joe-pug-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-joe-pug/",
-   "spotify": "https://open.spotify.com/artist/17cssIaAwAcgC9nZZliixv"
+   "tickets": "https://www.axs.com/events/1690403/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk2/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   },
   {
-   "id": "70fcf44643c2",
-   "headliner": "Dillinger Four",
+   "id": "b72e0a842871",
+   "headliner": "shrimp olympics LP Release",
    "openers": [
-    "Mary Jam",
-    "Nato Coles",
-    "the Blue Diamond Band",
-    "Visual Learner"
+    "Muun Bato",
+    "MüLLET"
    ],
-   "date": "2026-12-04",
+   "date": "2027-01-14",
    "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1670867/dillinger-four-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-dillinger-four-fri/",
-   "spotify": "https://open.spotify.com/artist/4YAN46l70QV0PGXlMg0iHi"
-  },
-  {
-   "id": "134fe715bb55",
-   "headliner": "Dillinger Four",
-   "openers": [
-    "Constant Insult",
-    "Nature Boys",
-    "Toilet Rats",
-    "more!"
-   ],
-   "date": "2026-12-05",
-   "start_time": "20:00",
-   "venue": "Turf Club",
-   "venue_slug": "turf-club",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "doors_time": "19:00",
-   "age": "21+",
-   "tickets": "https://www.axs.com/events/1670869/dillinger-four-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-dillinger-four-sat/",
-   "spotify": "https://open.spotify.com/artist/4YAN46l70QV0PGXlMg0iHi"
-  },
-  {
-   "id": "9485341f236b",
-   "headliner": "The 4th Annual Magical Holiday Gala",
-   "openers": [
-    "Noah Sonie • David Jambor • Mike Davis • Annmarie Thomas • Morgan May •",
-    "more!"
-   ],
-   "date": "2026-12-06",
-   "start_time": "18:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
    "genre": "unknown",
-   "doors_time": "18:00",
+   "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1663214/the-4th-annual-magical-holiday-gala-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-magical-holiday-gala/"
+   "tickets": "https://www.axs.com/events/1695438/shrimp-olympics-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-shrimp-olympics/"
   },
   {
-   "id": "89f7619dc375",
-   "headliner": "The Steel Wheels",
+   "id": "98e9e86946d0",
+   "headliner": "Adam Brandt",
    "openers": [
-    "Bobcat Opossum"
+    "Samuel John Band",
+    "mily"
    ],
-   "date": "2026-12-10",
+   "date": "2027-01-15",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "country/folk/Americana",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1568174/the-steel-wheels-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-the-steel-wheels/",
-   "spotify": "https://open.spotify.com/artist/0J95YxeoXi3Um0VpxTwDhn"
+   "tickets": "https://www.axs.com/events/1699939/adam-brandt-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-adam-brandt/"
   },
   {
-   "id": "1dd6392b01a7",
-   "headliner": "Temples",
+   "id": "54cfd326e31d",
+   "headliner": "Swirlies",
    "openers": [
-    "GIFT",
-    "DJ Jake Rudh"
+    "Tuffie"
    ],
-   "date": "2026-12-11",
+   "date": "2027-01-16",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "rock/indie",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1405649/temples-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-temples/",
-   "spotify": "https://open.spotify.com/artist/4ogwGU9VPWrnVBs1GEwZVV"
+   "tickets": "https://www.axs.com/events/1629562/swirlies-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-swirlies/"
   },
   {
-   "id": "9ffde10d3413",
-   "headliner": "Church of Cash",
+   "id": "bcb065910727",
+   "headliner": "Charlie Parr",
    "openers": [
-    "Kinda Fonda Wanda"
+    "Pieta Brown",
+    "Bass"
    ],
-   "date": "2026-12-12",
+   "date": "2027-01-17",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1690418/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk3/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "ec3778fbaa93",
+   "headliner": "Dead Man Winter",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "20:15",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1644903/dead-man-winter-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-dead-man-winter/",
+   "spotify": "https://open.spotify.com/artist/3S3wKbKQc3QdCKExlBBzxw"
+  },
+  {
+   "id": "b5e58960e19b",
+   "headliner": "House of Heavy",
+   "openers": [
+    "Metalcore Night"
+   ],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "20:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1632181/house-of-heavy-nu-metal-metalcore-night-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-house-of-heavy/",
+   "spotify": "https://open.spotify.com/artist/2rhAt6ujpEoKucvM3CWxOZ"
+  },
+  {
+   "id": "b0b934253a42",
+   "headliner": "Benny Everett and the Best Intentions",
+   "openers": [],
+   "date": "2027-01-23",
    "start_time": "20:00",
    "venue": "Turf Club",
    "venue_slug": "turf-club",
    "city": "St. Paul",
-   "genre": "country/folk/Americana",
+   "genre": "unknown",
    "doors_time": "19:00",
    "age": "21+",
-   "tickets": "https://www.axs.com/events/1617104/church-of-cash-tickets?skin=turfclub",
-   "source": "https://first-avenue.com/event/2026-12-church-of-cash/"
+   "tickets": "https://www.axs.com/events/1716966/benny-everett-and-the-best-intentions-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-benny-everett-and-the-best-intentions/"
+  },
+  {
+   "id": "46280a081fdb",
+   "headliner": "Charlie Parr",
+   "openers": [
+    "The Spine Stealers"
+   ],
+   "date": "2027-01-24",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk4/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
   }
  ]
 }

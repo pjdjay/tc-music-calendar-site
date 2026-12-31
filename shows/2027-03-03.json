@@ -1,0 +1,70 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-03",
+ "count": 4,
+ "shows": [
+  {
+   "id": "df21a70e2209",
+   "headliner": "Pigeons Playing Ping Pong",
+   "openers": [
+    "Hot Like Mars"
+   ],
+   "date": "2027-03-03",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong",
+   "source": "https://www.livenation.com/event/vv1FbZ_fObatZdCAC/pigeons-playing-ping-pong",
+   "spotify": "https://open.spotify.com/artist/52NOvMXEjgf8MQl0qop2dl"
+  },
+  {
+   "id": "5aaaf8521985",
+   "headliner": "Harry Waters",
+   "openers": [],
+   "date": "2027-03-03",
+   "start_time": "19:30",
+   "venue": "Orpheum Theatre",
+   "venue_slug": "orpheum-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$49.75",
+   "is_free": false,
+   "source": "https://www.jambase.com/show/roger-waters-orpheum-theatre-20270303",
+   "spotify": "https://open.spotify.com/artist/5ksdQg8MDbNkSmEObpusya"
+  },
+  {
+   "id": "83419e5d9a84",
+   "headliner": "LEGACY - A Pink Floyd Tribute Show",
+   "openers": [],
+   "date": "2027-03-03",
+   "start_time": "19:30",
+   "venue": "Orpheum Theatre",
+   "venue_slug": "orpheum-theatre",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "tickets": "https://www.ticketmaster.com/roger-waters-presents-legacy-a-pink-minneapolis-minnesota-03-03-2027/event/06006538F8193898",
+   "source": "https://www.ticketmaster.com/roger-waters-presents-legacy-a-pink-minneapolis-minnesota-03-03-2027/event/06006538F8193898"
+  },
+  {
+   "id": "32ef75ff66c1",
+   "headliner": "Legacy: A Pink Floyd Show",
+   "openers": [],
+   "date": "2027-03-03",
+   "start_time": "19:30",
+   "venue": "Orpheum Theatre",
+   "venue_slug": "orpheum-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43441728-legacy-a-pink-floyd-show-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+  }
+ ]
+}

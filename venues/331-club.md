@@ -1,125 +1,131 @@
 # 331 Club (Minneapolis): upcoming shows
 
-41 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+41 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, December 30, 2026
+
+- **Harold’s House Party on KFAI w/ Mumblin’ Drew’s Old Fangled Orchestrators** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Lenz and Frenz** · 21:30 · unknown · monthly on Wednesday · residency · [info](https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571)
+
+## Thursday, December 31, 2026
+
+- **The Crimson Boys w/ Jawkneevee, Lazy Scorsese** · 21:30 · unknown · [info](https://www.instagram.com/thecrimsonboys?vrfl=YXRmeHJsMHpqeXI5) [spotify](https://open.spotify.com/artist/7nxEXf8TW2XAsCea5R0RKp)
+
+## Friday, January 1, 2027
+
+- **Piss w/ Wish Wash, Safety Knife** · 22:00 · unknown · [info](https://www.instagram.com/pisswithstyle?vrfl=MW11M2V4Mml2b3c5NA==)
+
+## Saturday, January 2, 2027
+
+- **Chongo Murdertrout w/ Ryan Traster, Danny Morrison** · 22:00 · unknown · [info](https://www.instagram.com/chongo_murdertrout?stkn=YnhnNWU1MjdiYnV4)
+
+## Sunday, January 3, 2027
+
+- **Corpse Reviver** · 15:00 · metal/punk · [info](https://www.facebook.com/share/18HHs2ZLYc/?mibextid=wwXIfr) [spotify](https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu)
+- **Brass Messengers** · 19:00 · jazz/blues · [info](https://www.facebook.com/profile.php?id=100063684781557&mibextid=LQQJ4d)
+
+## Monday, January 4, 2027
+
+- **Soul Trouvère** · 18:00 · unknown · [info](https://www.facebook.com/share/1AFhiYvk34/?mibextid=wwXIfr)
+- **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
+
+## Tuesday, January 5, 2027
+
+- **Worker’s Playtime w/ Steve Brantseg** · 18:00 · unknown · [info](https://331club.com/)
+- **Red Eye Ruby w/ Sawtooth Witch, Caley Factoria, l and Friends** · 21:00 · unknown · every Tuesday · residency · [info](https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5) [spotify](https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO)
+
+## Wednesday, January 6, 2027
+
+- **Harold’s House Party on KFAI w/ Luke Callen** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+
+## Thursday, January 7, 2027
+
+- **Northeast Invitational** · 21:30 · unknown · every first Thursday · residency · [info](https://331club.com/)
+
+## Friday, January 8, 2027
+
+- **The Cameras w/ Hunny Bear, Joan of Profile** · 22:00 · unknown · [info](https://www.instagram.com/the_cameras_music?cplk=cXl5MHk0eHFpbTl1) [spotify](https://open.spotify.com/artist/1yMj8Yko10OKn2QJ5Jxas8)
+
+## Saturday, January 9, 2027
+
+- **Mike Gunther & the Total Crapshoot w/ Chemistry Set, Meg Ashling** · 22:00 · unknown · [info](https://www.facebook.com/share/1HhHJ8Z31M/?mibextid=wwXIfr)
+
+## Sunday, January 10, 2027
+
+- **Dr. Sketchy’s Anti-Art School** · 14:00 · unknown · every second Sunday · residency · [info](https://331club.com/)
+- **Emmy Woods and friends** · 19:00 · unknown · every second Sunday · residency · [info](https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb)
+
+## Monday, January 11, 2027
+
+- **The Get-Up Mondays** · 18:00 · country/folk/Americana · [info](https://www.instagram.com/thegetupmondays?cplk=bXN1c2diYjEyN2Zu) [spotify](https://open.spotify.com/artist/66peCpRR9BsiBFnLg8yOJr)
+- **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
+
+## Tuesday, January 12, 2027
+
+- **Worker’s Playtime w/ Mikkel’s Birthday Show** · 18:00 · unknown · [info](https://331club.com/)
+
+## Wednesday, January 13, 2027
+
+- **Harold’s House Party on KFAI w/ Tom Pevear** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **Tin Can Telephone** · 21:30 · unknown · [info](https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr)
+
+## Thursday, January 14, 2027
+
+- **The Daily Norm** · 21:30 · unknown · [info](https://www.instagram.com/thedailynorm1586?xtok=MXY0YnN2aWE0Mnp4Yg==) [spotify](https://open.spotify.com/artist/0BFq7UBq3Nqz3AlBTpRhCE)
+
+## Friday, January 15, 2027
+
+- **10:00pm** · time TBA · unknown · [info](https://331club.com/)
+
+## Saturday, January 16, 2027
+
+- **The Del-Viles w/ Robyn Jamner, Gill Weather** · 22:00 · unknown · [info](https://www.instagram.com/thedelviles?vrfl=MWRscTRmNnczYmt3eA==)
+
+## Sunday, January 17, 2027
 
 - **Robert Wilkinson** · 15:00 · unknown · [info](https://www.facebook.com/RobertWilkinsonMusic?mibextid=wwXIfr&mibextid=wwXIfr) [spotify](https://open.spotify.com/artist/3EsE6uFEqJlhl8X3Zh7T1o)
 - **Switchyard** · 19:00 · unknown · [info](https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt) [spotify](https://open.spotify.com/artist/14JC7ZFTnM4tbOOBiXhIjZ)
 - **eleven degenerates** · 22:30 · unknown · [info](https://331club.com/)
 
-## Monday, November 16, 2026
+## Monday, January 18, 2027
 
-- **“Womenfolk Presents” w/ Wren + Wilde** · 18:00 · country/folk/Americana · [info](https://331club.com/)
+- **“Womenfolk Presents” w/ Andrea Lynn** · 18:00 · country/folk/Americana · [info](https://www.instagram.com/andrealynmusic?evlk=eTVrNzFqN2cyaWFv)
 - **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
 
-## Tuesday, November 17, 2026
+## Tuesday, January 19, 2027
 
-- **Worker’s Playtime w/ David Huckfelt** · 18:00 · unknown · [info](https://www.instagram.com/david_huckfelt?srtk=ZHhjdWJrd2F1em5y)
-- **Cold Sweat w/ The Lavender Project+, Conor Lee** · 21:30 · unknown · [info](https://www.instagram.com/coldsweatnd?stkn=aWpsbmc1M2F3c3Fq)
+- **Worker’s Playtime w/ Jeff Ray** · 18:00 · unknown · [info](https://www.instagram.com/jeffraymusic1?knvt=MW1oNDhtZjdlZWhzdQ==)
 
-## Wednesday, November 18, 2026
+## Wednesday, January 20, 2027
 
-- **Harold’s House Party on KFAI w/ Connor McRae Trio** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **The Blues Shifters** · 21:30 · jazz/blues · [info](https://331club.com/)
+- **Harold’s House Party on KFAI w/ Tony Cuchetti** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
+- **The Matt Arthur Contraption** · 21:30 · unknown · [info](https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ==)
 
-## Thursday, November 19, 2026
+## Thursday, January 21, 2027
 
-- **Cross Pollination w/ Boudin Blanc, Hunny Bear** · 21:30 · unknown · [info](https://www.instagram.com/boudinblancband?obrf=MTl5NnZrNnpndDU4bQ==)
+- **Cross Pollination w/ Knife Emoj** · 21:30 · unknown · [info](https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5)
 
-## Friday, November 20, 2026
+## Friday, January 22, 2027
 
-- **Grim Lot w/ Battery Eyes, The Anesthetics** · 22:00 · metal/punk · [info](https://www.instagram.com/grim_lot?vrfl=MWJ1cDE3Z2p1ODJveg==) [spotify](https://open.spotify.com/artist/4PxeGPLqJf7QF6HBrQnvBV)
+- **Lettters w/ Deletist, The Mizar 5** · 22:00 · unknown · [info](https://www.instagram.com/letttersmusic?srtk=cDlqd3JmYjJzcmY0)
 
-## Saturday, November 21, 2026
+## Saturday, January 23, 2027
 
-- **Noslo w/ Fever Field** · 22:00 · unknown · [info](https://www.instagram.com/whatsnoslo?igsi=ZHkycWxhNmVwdzZu) [spotify](https://open.spotify.com/artist/35SsCmBu7KeK9n04BjdgPm)
+- **ditch pigeon w/ ShugE, Mississippi ïMosaic** · 22:00 · rock/indie · [info](https://www.instagram.com/ditchpigeon?psln=cjEwMG9lY2U5cjl3)
 
-## Sunday, November 22, 2026
+## Sunday, January 24, 2027
 
-- **Gabriella Sweet** · 15:00 · unknown · [info](https://331club.com/)
+- **The Beautiful Buffalo Dreamers** · 15:00 · unknown · [info](https://www.instagram.com/thebeautifulbuffalodreamers?gwpx=OW0xMHlodXVhZHA5)
 - **The Real Chuck NORAD** · 19:00 · unknown · [info](https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==) [spotify](https://open.spotify.com/artist/4MFh9xgWFLrVEFSt18J7MV)
 
-## Monday, November 23, 2026
+## Monday, January 25, 2027
 
 - **HonkyTonk Ranch** · 18:00 · country/folk/Americana · [info](https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d)
 - **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
 
-## Tuesday, November 24, 2026
+## Tuesday, January 26, 2027
 
-- **Worker’s Playtime w/ Steve Brantseg** · 18:00 · unknown · [info](https://331club.com/)
-- **Cold Sweat w/ GR3G, Socktopus** · 21:30 · unknown · [info](https://www.instagram.com/coldsweatnd?stkn=aWpsbmc1M2F3c3Fq)
-
-## Wednesday, November 25, 2026
-
-- **Harold’s House Party on KFAI w/ Nikki Matteso & Rich Rue + Friends** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **Tramps Like Us** · 21:30 · rock/indie · [info](https://www.facebook.com/share/1DGK46pfdM/?mibextid=wwXIfr) [spotify](https://open.spotify.com/artist/5xSNix7cBLfw6Zv4rRFt7W)
-
-## Saturday, November 28, 2026
-
-- **331 Club Rave Night! w/ Moonlight Affair, Hennepin County Disco Authority** · 22:00 · electronic · dj night · [info](https://331club.com/)
-
-## Sunday, November 29, 2026
-
-- **Tom Feldmann** · 15:00 · unknown · [info](https://www.instagram.com/playcountryblues?mdxt=MThvYTF0aXBvaTV2OQ==) [spotify](https://open.spotify.com/artist/75gvrQbCyMQ5J6CmPnQIQE)
-- **Becky Kapell and The Fat w/ 6** · 19:00 · unknown · [info](https://www.facebook.com/share/1D8SsoKp6Z/?mibextid=wwXIfr)
-
-## Monday, November 30, 2026
-
-- **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
-
-## Tuesday, December 1, 2026
-
-- **Worker’s Playtime** · 18:00 · unknown · [info](https://331club.com/)
-- **JoJo Green w/ Sweet Tease** · 21:30 · unknown · [info](https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5) [spotify](https://open.spotify.com/artist/2HeddibS8LprRJRLeZpzTG)
-
-## Wednesday, December 2, 2026
-
-- **Harold’s House Party on KFAI w/ Heat Dome** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-
-## Thursday, December 3, 2026
-
-- **Northeast Invitational** · 21:30 · unknown · [info](https://331club.com/)
-
-## Friday, December 4, 2026
-
-- **Mississippi Mosaic** · 22:00 · unknown · [info](https://www.instagram.com/mississippi_mosaic?stkn=MW1jMWRoc21nemp3eQ==)
-
-## Saturday, December 5, 2026
-
-- **Lords of the Universe** · 22:00 · rock/indie · [info](https://www.instagram.com/lordsoftheuniverse_mn?stkn=a2JhOWtiaWN2ZXFw) [spotify](https://open.spotify.com/artist/6rrP4pJPit5nxaTYOD1S0z)
-
-## Sunday, December 6, 2026
-
-- **Corpse Reviver** · 15:00 · metal/punk · [info](https://www.facebook.com/share/18HHs2ZLYc/?mibextid=wwXIfr) [spotify](https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu)
-- **Brass Messengers** · 19:00 · jazz/blues · [info](https://www.facebook.com/profile.php?id=100063684781557&mibextid=LQQJ4d)
-
-## Monday, December 7, 2026
-
-- **Soul Trouvère** · 18:00 · unknown · [info](https://www.facebook.com/share/1AFhiYvk34/?mibextid=wwXIfr)
-- **Roe Family Singers** · 20:00 · country/folk/Americana · [info](https://www.facebook.com/roefamilysingers/?fref=ts) [spotify](https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm)
-
-## Tuesday, December 8, 2026
-
-- **Worker’s Playtime** · 18:00 · unknown · [info](https://331club.com/)
-- **JoJo Green w/ Uff-Da** · 21:30 · unknown · [info](https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5) [spotify](https://open.spotify.com/artist/2HeddibS8LprRJRLeZpzTG)
-
-## Wednesday, December 9, 2026
-
-- **Harold’s House Party on KFAI w/ The Pistol Whippin’ Party Penguins** · 19:00 · unknown · [info](https://www.facebook.com/profile.php?id=100063582730118)
-- **John Magnuson Trio+** · 21:30 · jazz/blues · [info](https://331club.com/)
-
-## Thursday, December 10, 2026
-
-- **Dumpster Juice w/ Raspberry Tart, Gills** · 21:30 · unknown · [info](https://www.facebook.com/share/1Kkw9x5Rwt/?mibextid=wwXIfr)
-
-## Friday, December 11, 2026
-
-- **Social Cues** · 22:00 · unknown · [info](https://www.instagram.com/socialcues.music?stkn=MWkwYzU0cHprY2Y5bg==)
-
-## Saturday, December 12, 2026
-
-- **Holiday Sing A Long 2026** · 22:00 · pop · [info](https://331club.com/)
+- **9:00pmWorker’s Playtime w/ mike munson** · 18:00 · unknown · [info](https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg==)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

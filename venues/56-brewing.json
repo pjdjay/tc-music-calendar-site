@@ -1,63 +1,83 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "56 Brewing",
  "city": "Minneapolis",
- "count": 4,
+ "count": 5,
  "shows": [
   {
-   "id": "e7065431624b",
-   "headliner": "Young Man",
+   "id": "57524e1dc364",
+   "headliner": "Taproom Open 12:00-6:00",
    "openers": [],
-   "date": "2026-11-15",
+   "date": "2026-12-31",
    "start_time": "12:00",
    "venue": "56 Brewing",
    "venue_slug": "56-brewing",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://56brewing.com/event/young-man-9/2026-11-15/"
+   "source": "https://56brewing.com/event/taproom-open-1200-600-2/"
   },
   {
-   "id": "3cc2c78ee4cb",
-   "headliner": "Squid City Slingers",
+   "id": "1094894780d5",
+   "headliner": "PINT-O-METER Launch Party",
    "openers": [],
-   "date": "2026-11-20",
+   "date": "2027-01-02",
+   "start_time": "12:00",
+   "venue": "56 Brewing",
+   "venue_slug": "56-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://56brewing.com/event/pint-o-meter-launch-party/"
+  },
+  {
+   "id": "f713d5d9d588",
+   "headliner": "Vinyl Night",
+   "openers": [],
+   "date": "2027-01-21",
+   "start_time": "18:00",
+   "venue": "56 Brewing",
+   "venue_slug": "56-brewing",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every third Thursday",
+   "source": "https://56brewing.com/event/vinyl-night-4/2027-01-21/"
+  },
+  {
+   "id": "ca4e741718c5",
+   "headliner": "Winter Sol",
+   "openers": [
+    "Lost Island Society",
+    "Space Monkey Mafia",
+    "Linus",
+    "Haihli"
+   ],
+   "date": "2027-01-23",
    "start_time": "19:00",
    "venue": "56 Brewing",
    "venue_slug": "56-brewing",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://56brewing.com/event/live-music-squid-city-slingers-2/",
-   "spotify": "https://open.spotify.com/artist/2kglI0o7rM52XzTs1nNIvY"
+   "age": "18+",
+   "source": "https://56brewing.com/event/live-music-winter-sol-w-lost-island-society-space-monkey-mafia-linus-haihlai/"
   },
   {
-   "id": "aa4bdaac556f",
-   "headliner": "Parralily",
+   "id": "1268b53570cd",
+   "headliner": "Slush Social",
    "openers": [],
-   "date": "2026-11-25",
-   "start_time": "16:00",
+   "date": "2027-01-25",
+   "start_time": "18:00",
    "venue": "56 Brewing",
    "venue_slug": "56-brewing",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://56brewing.com/event/parralily-3/2026-11-25/"
-  },
-  {
-   "id": "029fbc5db053",
-   "headliner": "Extermination Day Album Release Party",
-   "openers": [],
-   "date": "2026-12-05",
-   "start_time": "19:00",
-   "venue": "56 Brewing",
-   "venue_slug": "56-brewing",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://56brewing.com/event/live-music-extermination-day-album-release-party/",
-   "spotify": "https://open.spotify.com/artist/2st1iswEKoPdxE3hxiRN0G"
+   "hidden_category": "residency",
+   "recurrence": "every fourth Monday",
+   "source": "https://56brewing.com/event/slush-social/2027-01-25/"
   }
  ]
 }

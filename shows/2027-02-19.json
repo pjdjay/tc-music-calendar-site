@@ -1,0 +1,168 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-19",
+ "count": 10,
+ "shows": [
+  {
+   "id": "4bf8202a745c",
+   "headliner": "Frank’s Sandbox Premiere",
+   "openers": [
+    "Mei-Ann Chen"
+   ],
+   "date": "2027-02-19",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/franks-sandbox-mei-ann-chen/"
+  },
+  {
+   "id": "f66c6dd2f855",
+   "headliner": "Meshuggah",
+   "openers": [
+    "Testament",
+    "Blood Incantation"
+   ],
+   "date": "2027-02-19",
+   "start_time": "19:00",
+   "venue": "Armory",
+   "venue_slug": "armory",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$77.60",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk44GkdFvHXa/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+   "source": "https://www.livenation.com/event/vv1AkZk44GkdFvHXa/meshuggah-the-forty-year-anomaly-w-testament-blood-incantation",
+   "spotify": "https://open.spotify.com/artist/3ggwAqZD3lyT2sbovlmfQY"
+  },
+  {
+   "id": "bb17cb6a657e",
+   "headliner": "Eluveitie",
+   "openers": [
+    "NiNi",
+    "Illumishade",
+    "nini music"
+   ],
+   "date": "2027-02-19",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$45",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_3GkiarD53/eluveitie",
+   "source": "https://www.livenation.com/event/vv17bZ_3GkiarD53/eluveitie",
+   "spotify": "https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT"
+  },
+  {
+   "id": "8884164fa9d0",
+   "headliner": "Whitney Cummings",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1704262/whitney-cummings-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-whitney-cummings/",
+   "spotify": "https://open.spotify.com/artist/5nrXNyP5XC1DIgN1CPycmy"
+  },
+  {
+   "id": "b81b5a23e286",
+   "headliner": "Buffalo Traffic Jam",
+   "openers": [
+    "Jack Van Cleaf"
+   ],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1659853/buffalo-traffic-jam-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-buffalo-traffic-jam/",
+   "spotify": "https://open.spotify.com/artist/22LEPYRDhoThnbpShy6fV7"
+  },
+  {
+   "id": "b9b0ce0fde18",
+   "headliner": "Legally Blonde",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/legally-blonde/"
+  },
+  {
+   "id": "d9824a464cfa",
+   "headliner": "James Marriott",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1617584/james-marriott-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-james-marriott/",
+   "spotify": "https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL"
+  },
+  {
+   "id": "f0f7d62684ba",
+   "headliner": "The Dark Horse Revue // 24th Annual Tribute to the Music of George Harrison",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$40 Advance / $45 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/83275873/the-dark-horse-review-24th-annual-tribute-to-the-music-of-george-harrison-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/dark-horse-revue-27"
+  },
+  {
+   "id": "8dee805ded0d",
+   "headliner": "The Price Is Right Live!",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "20:00",
+   "venue": "Mystic Lake Showroom",
+   "venue_slug": "mystic-lake-showroom",
+   "city": "Prior Lake",
+   "genre": "unknown",
+   "end_date": "2027-02-21",
+   "source": "https://mysticlake.com/shows-and-events/the-price-is-right-live/"
+  },
+  {
+   "id": "000ebb7c8cca",
+   "headliner": "Bommer 2027 @ The Loft at Skyway Theatre",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "21:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "end_date": "2027-02-20",
+   "source": "https://www.songkick.com/festivals/3814938-bommer/id/43572620-bommer-2027?utm_medium=organic&utm_source=microformat"
+  }
+ ]
+}

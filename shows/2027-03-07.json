@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-07",
+ "count": 5,
+ "shows": [
+  {
+   "id": "246842a8bc54",
+   "headliner": "Clutch",
+   "openers": [
+    "Corrosion of Conformity",
+    "Agnostic Front",
+    "Chuck Ragan"
+   ],
+   "date": "2027-03-07",
+   "start_time": "18:00",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1683722/clutch-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-clutch/",
+   "spotify": "https://open.spotify.com/artist/161AC1AVRkIGIMxyj5djFQ"
+  },
+  {
+   "id": "36d2963667e8",
+   "headliner": "Northlane",
+   "openers": [
+    "Allt",
+    "Aviana",
+    "Reliqa"
+   ],
+   "date": "2027-03-07",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$33.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1kbZ_KG0G7MBf_/northlane-the-anemoia-tour",
+   "source": "https://www.livenation.com/event/vv1kbZ_KG0G7MBf_/northlane-the-anemoia-tour",
+   "spotify": "https://open.spotify.com/artist/3qyg72RGnGdF521zMU02u9"
+  },
+  {
+   "id": "c080a0c17e52",
+   "headliner": "40 Fingers",
+   "openers": [],
+   "date": "2027-03-07",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$45 Advance / $50 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/Y5d274c91150",
+   "source": "https://theparkwaytheater.com/all-events/40-fingers",
+   "spotify": "https://open.spotify.com/artist/0wkTNkmBPmC5E2GITtqwAn"
+  },
+  {
+   "id": "92904ca2b51f",
+   "headliner": "Vacations",
+   "openers": [
+    "Twen"
+   ],
+   "date": "2027-03-07",
+   "start_time": "19:30",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1637963/vacations-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-vacations/",
+   "spotify": "https://open.spotify.com/artist/0U7iI0Dk4Ojvi17nZboNO4"
+  },
+  {
+   "id": "b042dd397ce5",
+   "headliner": "Noah Rinker",
+   "openers": [],
+   "date": "2027-03-07",
+   "start_time": "19:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1695038/noah-rinker-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-noah-rinker/",
+   "spotify": "https://open.spotify.com/artist/7Iz5t3KpNWPtB2uB2YyeN6"
+  }
+ ]
+}

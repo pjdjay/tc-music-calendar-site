@@ -1,35 +1,22 @@
 # Target Center (Minneapolis): upcoming shows
 
-8 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+4 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Sunday, January 10, 2027
 
-- **MercyMe w/ Jeremy Camp, Tim Timmons, Sam Wesley** · 19:00 · pop · [tickets](https://www.ticketmaster.com/event/Z7r9jZ1A70NZ6) [info](https://www.targetcenter.com/events/detail/mercyme2026) [spotify](https://open.spotify.com/artist/6APm8EjxOHSYM5B4i3vT3q)
-
-## Thursday, December 3, 2026
-
-- **Smith & Myers w/ Return to Dust** · 19:00 · rock/indie · [info](https://www.jambase.com/show/smith-myers-target-center-20261203) [spotify](https://open.spotify.com/artist/3L7yYf09MZWuZhZl5e92Xe)
-- **Unwrapped: An Acoustic Holiday** · 19:00 · pop · [info](https://www.targetcenter.com/events/detail/unwrappedanacousticholiday)
-
-## Friday, December 11, 2026
-
-- **Garth Brooks** · 19:00 · country/folk/Americana · [info](https://www.targetcenter.com/events/detail/garthbrooks) [spotify](https://open.spotify.com/artist/4BclNkZtAUq1YrYNzye3N7)
-
-## Saturday, December 12, 2026
-
-- **Garth Brooks** · 19:00 · country/folk/Americana · [tickets](https://www.ticketmaster.com/event/Z7r9jZ1AAAAGg) [info](https://www.ticketmaster.com/event/Z7r9jZ1AAAAGg) [spotify](https://open.spotify.com/artist/4BclNkZtAUq1YrYNzye3N7)
-
-## Sunday, December 20, 2026
-
-- **for KING & COUNTRY** · 19:00 · gospel/Christian · [tickets](https://www.ticketmaster.com/event/Z7r9jZ1AAZeqV) [info](https://www.targetcenter.com/events/detail/forkingandcountry2026) [spotify](https://open.spotify.com/artist/3sDbKMebVH2VYcRSl7u1VC)
-
-## Sunday, December 27, 2026
-
-- **Trans-Siberian Orchestra** · 15:00 · pop · [tickets](https://www.ticketmaster.com/transsiberian-orchestra-the-ghosts-of-christmas-minneapolis-minnesota-12-27-2026/event/06006518ABE7B1FE) [info](https://www.targetcenter.com/events/detail/transsiberianorchestra26) [spotify](https://open.spotify.com/artist/5OSQDUNmll299ldFIF1Dau)
+- **Katseye** · 20:00 · pop · $127.05 · POSTPONED · [tickets](https://www.ticketmaster.com/katseye-the-wildworld-tour-minneapolis-minnesota-01-10-2027/event/060064ACF981D91C) [info](https://www.targetcenter.com/events/detail/katseye) [spotify](https://open.spotify.com/artist/3c0gDdb9lhnHGFtP4prQpn)
 
 ## Saturday, January 30, 2027
 
 - **Dancing w/ the Stars: Live!, The Stars** · 19:30 · pop · [tickets](https://www.ticketmaster.com/dancing-with-the-stars-live-2027-minneapolis-minnesota-01-30-2027/event/06006538E6A9FCF7) [info](https://www.targetcenter.com/events/detail/dwts) [spotify](https://open.spotify.com/artist/2HW7qGJY01B4gdXKpPk3IB)
+
+## Monday, February 15, 2027
+
+- **Greta Van Fleet w/ Arc de Soleil, Edgehill** · 19:00 · pop · $50.05 · [tickets](https://www.ticketmaster.com/greta-van-fleet-into-the-beginning-minneapolis-minnesota-02-15-2027/event/0600653DA4808031) [info](https://www.targetcenter.com/events/detail/gretavanfleet) [spotify](https://open.spotify.com/artist/4NpFxQe2UvRCAjto3JqlSl)
+
+## Friday, March 12, 2027
+
+- **Jhené Aiko w/ Swae Lee, Karri** · 19:30 · hip-hop/R&B · $63.20 · [tickets](https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-minneapolis-minnesota-03-12-2027/event/0600656DD5BD1DD5) [info](https://www.targetcenter.com/events/detail/jhene-aiko) [spotify](https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

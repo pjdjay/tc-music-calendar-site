@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -10,53 +10,55 @@
  "count": 4,
  "shows": [
   {
-   "id": "cb5a492fab26",
-   "headliner": "Mac Hoffman",
+   "id": "4fc5b3fc6803",
+   "headliner": "Song Swap - Neal Dimick and Paul Vance",
    "openers": [],
-   "date": "2026-11-20",
+   "date": "2026-12-30",
    "start_time": "18:00",
    "venue": "Ginkgo",
    "venue_slug": "ginkgo",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/mac-hoffman/"
+   "source": "https://ginkgocoffee.com/event/song-swap-neal-dimick-and-paul-vance/"
   },
   {
-   "id": "b9e46a9425e2",
-   "headliner": "Nicholas Soden",
+   "id": "be3b56b9c23e",
+   "headliner": "Poor John Candy",
    "openers": [],
-   "date": "2026-11-27",
+   "date": "2027-01-08",
    "start_time": "18:00",
    "venue": "Ginkgo",
    "venue_slug": "ginkgo",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/nicholas-soden/"
+   "source": "https://ginkgocoffee.com/event/poor-john-candy/",
+   "spotify": "https://open.spotify.com/artist/3e5AAQ2ANDv3BzKW3WvZ9J"
   },
   {
-   "id": "b5f0c1c092fc",
-   "headliner": "Cathie English",
+   "id": "e7bbbf8da648",
+   "headliner": "Nancy Olson",
    "openers": [],
-   "date": "2026-12-04",
+   "date": "2027-01-15",
    "start_time": "18:00",
    "venue": "Ginkgo",
    "venue_slug": "ginkgo",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/cathie-english/"
+   "source": "https://ginkgocoffee.com/event/nancy-olson/",
+   "spotify": "https://open.spotify.com/artist/54ejqvsxRM6wDeHfgWma3Y"
   },
   {
-   "id": "471d8e305c24",
-   "headliner": "Miners and Gardeners",
+   "id": "8f508d97a0b2",
+   "headliner": "Matt Angeles",
    "openers": [],
-   "date": "2026-12-11",
+   "date": "2027-01-22",
    "start_time": "18:00",
    "venue": "Ginkgo",
    "venue_slug": "ginkgo",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://ginkgocoffee.com/event/miners-and-gardeners/",
-   "spotify": "https://open.spotify.com/artist/62HcBOzvFNSNgRj8lSJaih"
+   "source": "https://ginkgocoffee.com/event/matt-angeles/",
+   "spotify": "https://open.spotify.com/artist/0btC8o6BFQg3zxzSaLNVrQ"
   }
  ]
 }

@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-02",
+ "count": 1,
+ "shows": [
+  {
+   "id": "2eb919629013",
+   "headliner": "gabriel jacoby",
+   "openers": [
+    "Tiger Lewis"
+   ],
+   "date": "2027-03-02",
+   "start_time": "19:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1704184/gabriel-jacoby-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-gabriel-jacoby/",
+   "spotify": "https://open.spotify.com/artist/05pLxSVIyZiQTqQnR4QQ9H"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-08",
+ "count": 2,
+ "shows": [
+  {
+   "id": "12966de674f9",
+   "headliner": "John Achkar: Feena Nehke?",
+   "openers": [],
+   "date": "2027-03-08",
+   "start_time": null,
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$65 Advance / $75 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/33675932/john-achkarfeena-nehke-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/john-achkar"
+  },
+  {
+   "id": "4d4c295b0589",
+   "headliner": "Beast In Black",
+   "openers": [
+    "Gloryhammer"
+   ],
+   "date": "2027-03-08",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk4pGkdRJeqE/beast-in-black-north-american-tour-2027",
+   "source": "https://www.livenation.com/event/vv1AkZk4pGkdRJeqE/beast-in-black-north-american-tour-2027",
+   "spotify": "https://open.spotify.com/artist/0rEuaTPLMhlViNCJrg3NEH"
+  }
+ ]
+}

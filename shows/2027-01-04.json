@@ -1,0 +1,152 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-04",
+ "count": 10,
+ "shows": [
+  {
+   "id": "d7bcf25dbfda",
+   "headliner": "McCawley, Hurricane, and Otto",
+   "openers": [
+    "Tony Houle"
+   ],
+   "date": "2027-01-04",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/mccawley-hurricane-and-otto/"
+  },
+  {
+   "id": "690ad8963134",
+   "headliner": "Soul Trouvère",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/share/1AFhiYvk34/?mibextid=wwXIfr"
+  },
+  {
+   "id": "9cb37f20a21d",
+   "headliner": "Monday Night Square Dance",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "19:00",
+   "venue": "Celtic Junction",
+   "venue_slug": "celtic-junction",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://celticjunction.org/events/monday-night-square-dance/2027-01-04-1900/"
+  },
+  {
+   "id": "123cfdb00445",
+   "headliner": "Greengrass Collective",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "23ef298eb4e0",
+   "headliner": "Mondays@MetroNOME – Free Community Concerts",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "price": "Free Concert",
+   "is_free": true,
+   "source": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-04/"
+  },
+  {
+   "id": "926b1d782b69",
+   "headliner": "Music by Phil Berbig!",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "19:00",
+   "venue": "Troubadour",
+   "venue_slug": "troubadour",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://troubadourwinebar.com/events"
+  },
+  {
+   "id": "a08009033834",
+   "headliner": "The Cactus Blossoms",
+   "openers": [
+    "Rich Mattson",
+    "Germaine Gemberling"
+   ],
+   "date": "2027-01-04",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "hidden_category": "residency",
+   "recurrence": "every Monday",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1656985/the-cactus-blossoms-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-the-cactus-blossoms-wk1/",
+   "spotify": "https://open.spotify.com/artist/7kWwQAe9JnYNMk4kuEe73S"
+  },
+  {
+   "id": "585c8b75df9d",
+   "headliner": "L.A.’s Monday Nights",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "price": "$10",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://tix.gobo.show/events/event/tt-43268/dates/aV81kd4tpmV4yqfBlt75?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270104",
+   "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-28/"
+  },
+  {
+   "id": "8055998deab7",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "20:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
+   "id": "8506818da87f",
+   "headliner": "Metal Monday: Garf w.Telekinetic Overdrive, Microdeth",
+   "openers": [],
+   "date": "2027-01-04",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-05",
+   "source": "https://whitesquirrelbar.com/event/metal-mondays-7/"
+  }
+ ]
+}

@@ -1,105 +1,143 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Ordway Center",
  "city": "St. Paul",
- "count": 7,
+ "count": 10,
  "shows": [
   {
-   "id": "4c59aa92ab08",
-   "headliner": "It Wasn't Meant to be Perfect: An Evening",
-   "openers": [
-    "Gaelynn Lea",
-    "Kevin Kling",
-    "freaque"
-   ],
-   "date": "2026-11-15",
-   "start_time": "19:00",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://ordway.org/events/gaelynn-lea/"
-  },
-  {
-   "id": "b0d56ac0487d",
-   "headliner": "Williams’ Zodiac Suite",
-   "openers": [
-    "the Aaron Diehl Trio"
-   ],
-   "date": "2026-11-27",
-   "start_time": null,
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "jazz/blues",
-   "source": "https://ordway.org/events/williams-zodiac-diehl-trio/"
-  },
-  {
-   "id": "966b7e67ca58",
-   "headliner": "The Hot Sardines",
+   "id": "5d1b62beeff7",
+   "headliner": "Oh, Mary!",
    "openers": [],
-   "date": "2026-12-04",
+   "date": "2027-01-06",
    "start_time": "19:30",
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "jazz/blues",
-   "source": "https://ordway.org/events/hot-sardines/",
-   "spotify": "https://open.spotify.com/artist/7zIBiD6dJ7x0a6BPND2fIy"
+   "genre": "unknown",
+   "source": "https://ordway.org/events/oh-mary/"
   },
   {
-   "id": "8344b153d14f",
-   "headliner": "Leo Kottke",
+   "id": "debb1a6d0a39",
+   "headliner": "Duo Pleyel: Richard Egarr and Alexandra Nepomnyashchaya, piano",
    "openers": [],
-   "date": "2026-12-05",
-   "start_time": "19:00",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://ordway.org/events/leo-kottke/",
-   "spotify": "https://open.spotify.com/artist/6cjuHeJM6CHRUhIhApwFwx"
-  },
-  {
-   "id": "a4e26f11a405",
-   "headliner": "ACYC Annual Winter Concert",
-   "openers": [],
-   "date": "2026-12-06",
-   "start_time": "13:30",
-   "venue": "Ordway Center",
-   "venue_slug": "ordway-center",
-   "city": "St. Paul",
-   "genre": "classical",
-   "source": "https://ordway.org/events/angelica-cantanti-youth-choirs/"
-  },
-  {
-   "id": "6d7ea767e152",
-   "headliner": "Bach’s Brandenburg Concertos",
-   "openers": [],
-   "date": "2026-12-11",
+   "date": "2027-01-10",
    "start_time": null,
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "classical",
-   "source": "https://ordway.org/events/bachs-brandenburg/"
+   "genre": "unknown",
+   "source": "https://ordway.org/events/duo-pleyel-richard-egarr-and-alexandra-nepomnyashchaya-piano/"
   },
   {
-   "id": "bd21c0fddc9a",
-   "headliner": "Holiday Concerts: Handel’s Messiah",
+   "id": "1cf907a7a4bd",
+   "headliner": "41st Annual State of Minnesota Governor’s Council Martin Luther King, Jr. Day Celebration: Threads of Us",
    "openers": [],
-   "date": "2026-12-17",
+   "date": "2027-01-18",
+   "start_time": "10:00",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/mlk-celebration-threads-of-us/"
+  },
+  {
+   "id": "55436916e160",
+   "headliner": "Andrew Brady Plays Mozart’s Bassoon Concerto",
+   "openers": [],
+   "date": "2027-01-23",
    "start_time": null,
    "venue": "Ordway Center",
    "venue_slug": "ordway-center",
    "city": "St. Paul",
-   "genre": "classical",
-   "source": "https://ordway.org/events/handels-messiah/"
+   "genre": "unknown",
+   "source": "https://ordway.org/events/andrew-brady-bassoon/"
+  },
+  {
+   "id": "2b6b1ce18671",
+   "headliner": "Radu Ratoi Plays Enescu and Bach",
+   "openers": [],
+   "date": "2027-02-12",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/radu-ratoi/"
+  },
+  {
+   "id": "4bf8202a745c",
+   "headliner": "Frank’s Sandbox Premiere",
+   "openers": [
+    "Mei-Ann Chen"
+   ],
+   "date": "2027-02-19",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/franks-sandbox-mei-ann-chen/"
+  },
+  {
+   "id": "b9b0ce0fde18",
+   "headliner": "Legally Blonde",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:30",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/legally-blonde/"
+  },
+  {
+   "id": "c29fd0663a70",
+   "headliner": "Te amo. Te quiero. Te adoro.",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "16:00",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/border-crossing-te-amo/"
+  },
+  {
+   "id": "39c8a39dc6fd",
+   "headliner": "Trio Afiori: Anthony McGill",
+   "openers": [
+    "clarinet",
+    "Fleur Barron",
+    "mezzo-soprano",
+    "Gloria Chien",
+    "piano"
+   ],
+   "date": "2027-02-23",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/trio-afiori-anthony-mcgill-clarinet-fleur-barron-mezzo-soprano-and-gloria-chien-piano/"
+  },
+  {
+   "id": "4871d5ff7824",
+   "headliner": "Mozart’s Linz Symphony",
+   "openers": [
+    "Tabea Zimmermann"
+   ],
+   "date": "2027-03-12",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/linz-symphony-tabea-zimmermann/"
   }
  ]
 }

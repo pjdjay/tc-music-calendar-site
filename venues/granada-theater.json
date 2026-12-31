@@ -1,68 +1,110 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Granada Theater",
  "city": "Minneapolis",
- "count": 4,
+ "count": 7,
  "shows": [
   {
-   "id": "53481a94754d",
-   "headliner": "Candlelight: 90's Hip-Hop on Strings. Uptown Lobby Dining available.",
-   "openers": [],
-   "date": "2026-11-21",
+   "id": "7d6b2398f97d",
+   "headliner": "Candlelight: 90s Hip-Hop on Strings",
+   "openers": [
+    "Uptown Lobby Dining"
+   ],
+   "date": "2027-01-09",
    "start_time": "18:30",
    "venue": "Granada Theater",
    "venue_slug": "granada-theater",
    "city": "Minneapolis",
-   "genre": "classical",
-   "tickets": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-uptown-lobby-dining-available-tickets-2002892832378",
-   "source": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-uptown-lobby-dining-available-tickets-2002892832378"
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-with-uptown-lobby-dining-tickets-2003097151502",
+   "source": "https://www.eventbrite.com/e/candlelight-90s-hip-hop-on-strings-with-uptown-lobby-dining-tickets-2003097151502"
   },
   {
-   "id": "842a3a64b78c",
+   "id": "a5471ebfea93",
+   "headliner": "Candlelight: Tribute to Fleetwood Mac - Uptown Lobby Dining Available",
+   "openers": [],
+   "date": "2027-01-09",
+   "start_time": "20:45",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-uptown-lobby-dining-available-tickets-2004408197877",
+   "source": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-uptown-lobby-dining-available-tickets-2004408197877"
+  },
+  {
+   "id": "622cde0beba7",
+   "headliner": "FEVER Candlelight Vivaldi’s Four Seasons",
+   "openers": [
+    "Uptown Lobby dining available"
+   ],
+   "date": "2027-01-15",
+   "start_time": "18:30",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595",
+   "source": "https://www.eventbrite.com/e/fever-candlelight-vivaldis-four-seasons-with-uptown-lobby-dining-available-tickets-2005668874595"
+  },
+  {
+   "id": "8657ebcfac78",
    "headliner": "Candlelight: Tribute to Fleetwood Mac - Lobby Dining Available",
    "openers": [],
-   "date": "2026-11-21",
+   "date": "2027-01-15",
    "start_time": "20:45",
    "venue": "Granada Theater",
    "venue_slug": "granada-theater",
    "city": "Minneapolis",
    "genre": "classical",
-   "tickets": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-1990836309995",
-   "source": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-1990836309995"
+   "tickets": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-2005669063159",
+   "source": "https://www.eventbrite.com/e/candlelight-tribute-to-fleetwood-mac-lobby-dining-available-tickets-2005669063159"
   },
   {
-   "id": "9e95fffd0300",
-   "headliner": "Salsa del Soul",
+   "id": "f1b2a9f80051",
+   "headliner": "Candlelight: Queen vs. ABBA",
    "openers": [
-    "DJ William El Buenon",
-    "free lessons"
+    "Uptown Lobby dining available"
    ],
-   "date": "2026-11-25",
-   "start_time": "20:30",
+   "date": "2027-01-23",
+   "start_time": "18:30",
    "venue": "Granada Theater",
    "venue_slug": "granada-theater",
    "city": "Minneapolis",
-   "genre": "Latin",
-   "tickets": "https://www.eventbrite.com/e/salsa-del-soul-thanksgiving-eve-with-dj-william-el-buenon-and-free-lessons-tickets-2003357228399",
-   "source": "https://www.eventbrite.com/e/salsa-del-soul-thanksgiving-eve-with-dj-william-el-buenon-and-free-lessons-tickets-2003357228399"
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-queen-vs-abba-with-uptown-lobby-dining-available-tickets-2003636547851",
+   "source": "https://www.eventbrite.com/e/candlelight-queen-vs-abba-with-uptown-lobby-dining-available-tickets-2003636547851"
   },
   {
-   "id": "4f4570b11af6",
-   "headliner": "The Jazz Room: A Tribute to Frank Sinatra & Louis Armstrong 2 show times",
+   "id": "f3e6747352b0",
+   "headliner": "Candlelight: Favorite Anime Themes Lobby Dining open",
    "openers": [],
-   "date": "2026-11-28",
-   "start_time": "18:00",
+   "date": "2027-01-23",
+   "start_time": "20:45",
    "venue": "Granada Theater",
    "venue_slug": "granada-theater",
    "city": "Minneapolis",
-   "genre": "jazz/blues",
-   "tickets": "https://www.eventbrite.com/e/the-jazz-room-a-tribute-to-frank-sinatra-louis-armstrong-2-show-times-tickets-1997120892350",
-   "source": "https://www.eventbrite.com/e/the-jazz-room-a-tribute-to-frank-sinatra-louis-armstrong-2-show-times-tickets-1997120892350"
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984",
+   "source": "https://www.eventbrite.com/e/candlelight-favorite-anime-themes-lobby-dining-open-tickets-1997120769984"
+  },
+  {
+   "id": "a6d0c825d19a",
+   "headliner": "Candlelight: Coldplay vs. Imagine Dragons",
+   "openers": [],
+   "date": "2027-01-30",
+   "start_time": "18:30",
+   "venue": "Granada Theater",
+   "venue_slug": "granada-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.eventbrite.com/e/candlelight-coldplay-vs-imagine-dragons-tickets-1997120849221",
+   "source": "https://www.eventbrite.com/e/candlelight-coldplay-vs-imagine-dragons-tickets-1997120849221"
   }
  ]
 }

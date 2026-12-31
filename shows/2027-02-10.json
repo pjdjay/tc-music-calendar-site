@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-10",
+ "count": 1,
+ "shows": [
+  {
+   "id": "5197bda928ba",
+   "headliner": "La Roux",
+   "openers": [
+    "Kyle Dion"
+   ],
+   "date": "2027-02-10",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1597277/la-roux-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-la-roux/",
+   "spotify": "https://open.spotify.com/artist/3K2zB87GZv1krx031en5VA"
+  }
+ ]
+}

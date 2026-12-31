@@ -1,13 +1,128 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-18",
- "count": 1,
+ "count": 14,
  "shows": [
+  {
+   "id": "1cf907a7a4bd",
+   "headliner": "41st Annual State of Minnesota Governor’s Council Martin Luther King, Jr. Day Celebration: Threads of Us",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "10:00",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/mlk-celebration-threads-of-us/"
+  },
+  {
+   "id": "1bd5b8ad98f6",
+   "headliner": "Devil Dodger",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "metal/punk",
+   "source": "https://whitesquirrelbar.com/event/devil-dodger/",
+   "spotify": "https://open.spotify.com/artist/2D5VEHBsI887Cws9NjwXgG"
+  },
+  {
+   "id": "f7805cf900a1",
+   "headliner": "“Womenfolk Presents”",
+   "openers": [
+    "Andrea Lynn"
+   ],
+   "date": "2027-01-18",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.instagram.com/andrealynmusic?evlk=eTVrNzFqN2cyaWFv"
+  },
+  {
+   "id": "62157e5575b2",
+   "headliner": "Fleshpots of Egypt: Hymntap",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "18:30",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/fleshpots-of-egypt-hymntap/?lre_date=2027-01-18"
+  },
+  {
+   "id": "ef450599bd05",
+   "headliner": "Monday Night Square Dance",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "Celtic Junction",
+   "venue_slug": "celtic-junction",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://celticjunction.org/events/monday-night-square-dance/2027-01-18-1900/"
+  },
+  {
+   "id": "819cf99e0790",
+   "headliner": "Rebirth Brass Band",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$50.90",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/event/rebirth-brass-band-jan18-2027/2027-01-18/1/"
+  },
+  {
+   "id": "dcac9642b946",
+   "headliner": "Joe Nicola",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "0203951d7afc",
+   "headliner": "Mondays@MetroNOME – Free Community Concerts",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "price": "Free Concert",
+   "is_free": true,
+   "source": "https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-18/"
+  },
+  {
+   "id": "7d320762a58d",
+   "headliner": "Music by Phil Berbig!",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "Troubadour",
+   "venue_slug": "troubadour",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://troubadourwinebar.com/events"
+  },
   {
    "id": "b0ef73f29a56",
    "headliner": "Wolves in the Throne Room",
@@ -26,6 +141,65 @@
    "tickets": "https://www.axs.com/events/1638931/wolves-in-the-throne-room-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-wolves-in-the-throne-room/",
    "spotify": "https://open.spotify.com/artist/5lqyPWmAivV75tII5Vxpet"
+  },
+  {
+   "id": "f4a6b550a0da",
+   "headliner": "L.A.’s Monday Nights",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "price": "$10",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://tix.gobo.show/events/event/tt-43268/dates/79ry7cMEx6xrRAD74x2e?utm_source=icehousempls.com&utm_medium=website&utm_campaign=la-buckner-20270118",
+   "source": "https://www.icehousempls.com/shows/l-a-s-monday-nights-29/"
+  },
+  {
+   "id": "2fc724a7d6a9",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "20:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
+   "id": "ded2af9cf613",
+   "headliner": "Rebirth Brass Band",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "21:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "source": "https://www.dakotacooks.com/event/rebirth-brass-band-jan18-2027/2027-01-18/2/"
+  },
+  {
+   "id": "890a2ccdc6a3",
+   "headliner": "Storm Coffee",
+   "openers": [
+    "Yuya Mix",
+    "A Street Named Joy"
+   ],
+   "date": "2027-01-18",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-19",
+   "source": "https://whitesquirrelbar.com/event/storm-coffee/",
+   "spotify": "https://open.spotify.com/artist/4juJVZBqM3wW25HiE6epYr"
   }
  ]
 }

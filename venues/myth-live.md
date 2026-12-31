@@ -1,35 +1,30 @@
 # Myth Live (Maplewood): upcoming shows
 
-8 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+6 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Saturday, November 21, 2026
+## Saturday, January 16, 2027
 
-- **Beartooth w/ Don Broco, Magnolia Park, Windwaker** · 19:00 · rock/indie · $69.65 · [tickets](https://www.etix.com/ticket/p/38993015/beartoothpure-ecstasy-world-tour-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/beartooth-pure-ecstasy-world-tour/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/6vwjIs0tbIiseJMR3pqwiL)
-
-## Wednesday, November 25, 2026
-
-- **ROA** · 20:00 · hip-hop/R&B · [info](https://www.jambase.com/show/roa-myth-live-20261125) [spotify](https://open.spotify.com/artist/4cYbf45YbZptNISnhay0xH)
-
-## Friday, November 27, 2026
-
-- **El Gran Silencio w/ Foco de Atelier** · 21:00 · Latin · [info](https://www.songkick.com/concerts/43397076-el-gran-silencio-at-myth?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6pWTPhk1AtVfNmkaeXXVpD)
-- **El Tri** · 22:00 · Latin · [tickets](https://ticketon.com/events/TriGS_11-27) [info](https://mythlive.com/event/el-tri/) [spotify](https://open.spotify.com/artist/3HgZDevp7GspkLUAa5cKne)
-
-## Saturday, November 28, 2026
-
-- **NT One & Deathryme** · 21:00 · hip-hop/R&B · [tickets](https://www.zeffy.com/en-US/ticketing/nt-one-with-deathrhyme-hip-hop-heaven-and-edm-after-hours) [info](https://mythlive.com/event/nt-one-deathryme/)
-
-## Wednesday, December 2, 2026
-
-- **Suicide Silence w/ Emmure, AngelMaker, Synestia** · 19:00 · metal/punk · $49.56 · [tickets](https://www.etix.com/ticket/p/99306703/suicide-silencereminders-of-hell-tour-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/suicide-silence-reminders-of-hell-tour/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/6HZr7Fs2VfV1PYHIwo8Ylc)
-
-## Saturday, December 12, 2026
-
-- **Perreoland** · 22:00 · Latin · [tickets](https://www.eventbrite.com/e/perreoland-minneapolis-tickets-2003951563070?irclickid=zxSypRwqyxyZRFM1twwmOWpmUkr3LvVJRXm%3AUY0&sharedid=linktr.ee&irpid=10078&utm_source=impact&utm_medium=ebaf&utm_term=10078&utm_content=1818731__linktr.ee&irgwc=1&afsrc=1&utm_campaign=afsp_ceal_pmk_fpp_0_us_0_0_bau_0) [info](https://mythlive.com/event/perreoland/)
+- **Hoang w/ Free Entry 21+ Til 10:30Pm** · 22:00 · unknown · $26.33 · [tickets](https://www.etix.com/ticket/p/78213879/hoang-wtwlght-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/hoang-w-twlght/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/2KjxvxgJvbwweNVRMSuIRG)
 
 ## Friday, February 5, 2027
 
 - **Pancho Barraza w/ Zamora Live** · 21:00 · Latin · [tickets](https://ticketon.com/en/events/pancho-barraza-en-maplewood-maplewood-mn-2027-02-05-vwgcwlvcdsvd) [info](https://mythlive.com/event/pancho-barraza-2/) [spotify](https://open.spotify.com/artist/5dmU7FrmtbQaSzIvGsE4Jp)
+
+## Friday, February 12, 2027
+
+- **Arch Allies & Pop Rocks** · 20:00 · unknown · [tickets](https://www.etix.com/ticket/p/77087587/arch-allies-pop-rocks-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/arch-allies-pop-rocks/myth-live/st-paul-minnesota/)
+
+## Sunday, February 21, 2027
+
+- **102.1 K102 Secret Show #7** · 19:00 · unknown · [tickets](https://www.etix.com/ticket/p/71838635/1021-k102-secret-show-7-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/102-1-k102-secret-show-7/myth-live/st-paul-minnesota/)
+
+## Friday, February 26, 2027
+
+- **Jorge Medina** · 21:00 · unknown · [tickets](https://ticketon.com/events/jorge-medina-maplewood-mn-2027-02-26-q44odtvqkuqa?code=lnyeim&tk_tl=s7ydemo) [info](https://mythlive.com/event/jorge-medina/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/4uZP9vHYfFu3DW9ywwtLpf)
+
+## Sunday, March 14, 2027
+
+- **The Plot In You w/ The Devil Wears Prada, 156/Silence** · 19:00 · rock/indie · $57.82 · [tickets](https://www.etix.com/ticket/p/93301171/the-plot-in-youworld-tourpart-1-maplewood-myth-live?partner_id=100) [info](https://mythlive.com/event/the-plot-in-you-world-tour-part-1/myth-live/st-paul-minnesota/) [spotify](https://open.spotify.com/artist/1cJ5tVoeAEFcZBAwSZ0CtF)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

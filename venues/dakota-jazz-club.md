@@ -1,123 +1,115 @@
 # Dakota Jazz Club (Minneapolis): upcoming shows
 
-36 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+34 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, December 30, 2026
 
-- **Charles Lloyd w/ Bill Frisell, Larry Grenadier, Kweku Sumbry** · 17:00 · jazz/blues · $74.91+ · [info](https://www.dakotacooks.com/event/charles-lloyd-quartet-nov15-2026/2026-11-15/1/) [spotify](https://open.spotify.com/artist/0GC1oqEWpiAjfE7jm5LQO5)
-- **Cantus and We3** · 18:00 · jazz/blues · $47.10+ · [info](https://www.dakotacooks.com/event/an-evening-with-cantus-and-we3-nov15-2026/)
-- **Charles Lloyd** · 19:30 · jazz/blues · $74.91+ · [info](https://www.dakotacooks.com/event/charles-lloyd-quartet-nov15-2026/2026-11-15/2/) [spotify](https://open.spotify.com/artist/0GC1oqEWpiAjfE7jm5LQO5)
+- **The New Standards** · 19:00 · jazz/blues · $41.95+ · [tickets](https://www.etix.com/ticket/p/88661099/the-new-standards-preeners-eve-show-minneapolis-dakota) [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/1/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
+- **The New Standards** · 21:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/event/the-new-standards-preeners-eve-show-dec-2026/2026-12-30/2/) [spotify](https://open.spotify.com/artist/0gbCRVqosSmpx45VuO0gtI)
 
-## Monday, November 16, 2026
+## Thursday, December 31, 2026
 
-- **Lucinda Williams w/ Her Band** · 19:00 · country/folk/Americana · $108.90+ · [info](https://www.dakotacooks.com/event/a-quiet-night-with-lucinda-williams-her-band-nov-2026/2026-11-16/) [spotify](https://open.spotify.com/artist/60ht0hWRy1yjUDfNsLuHuP)
+- **Davina and The Vagabonds w/ New Year's Eve** · 18:00 · jazz/blues · $201.70 · [info](https://www.dakotacooks.com/event/new-years-eve-w-davina-and-the-vagabonds-dec31-2026/2026-12-31/1/) [spotify](https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd)
+- **New Year’s Eve at Quinlan Room w/ Andrew Walesch, His Orchestra** · 21:00 · jazz/blues · $108.90+ · [info](https://www.dakotacooks.com/series/andrew-walesch/new-years-eve-at-quinlan-room/2026-12-31/)
+- **Davina and The Vagabonds** · 23:00 · jazz/blues · [info](https://www.dakotacooks.com/event/new-years-eve-w-davina-and-the-vagabonds-dec31-2026/2026-12-31/3/) [spotify](https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd)
 
-## Tuesday, November 17, 2026
+## Friday, January 1, 2027
 
-- **Lucinda Williams w/ Her Band** · 19:00 · country/folk/Americana · $108.90+ · [info](https://www.dakotacooks.com/event/a-quiet-night-with-lucinda-williams-her-band-nov-2026/2026-11-17/) [spotify](https://open.spotify.com/artist/60ht0hWRy1yjUDfNsLuHuP)
+- **Davina and The Vagabonds** · 19:00 · jazz/blues · $47.10+ · [tickets](https://www.etix.com/ticket/p/78254668/davina-and-the-vagabonds-minneapolis-dakota) [info](https://www.dakotacooks.com/series/davina-and-the-vagabonds/new-years-day/2027-01-01/) [spotify](https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd)
 
-## Wednesday, November 18, 2026
+## Saturday, January 2, 2027
 
-- **Lucinda Williams** · 19:00 · country/folk/Americana · $108.90+ · [tickets](https://www.ticketmaster.com/event/Z7r9jZ1AAvA73) [info](https://www.dakotacooks.com/event/an-evening-with-lucinda-williams-her-band-nov-2026/2026-11-18/) [spotify](https://open.spotify.com/artist/60ht0hWRy1yjUDfNsLuHuP)
+- **Kindred the Family Soul** · 19:00 · hip-hop/R&B · $74.91+ · [info](https://www.dakotacooks.com/event/kindred-the-family-soul-jan2-2027/) [spotify](https://open.spotify.com/artist/3RDl7kNfhB72Ojsc2qiyfy)
 
-## Thursday, November 19, 2026
+## Sunday, January 3, 2027
 
-- **Nunnabove** · 19:00 · pop · $25.47+ · [info](https://www.dakotacooks.com/event/nunnabove-nov19-2026/) [spotify](https://open.spotify.com/artist/3kWr4bkn55HQlmJwPiKaXb)
+- **Steve Turre** · 19:00 · jazz/blues · $47.10+ · [info](https://www.dakotacooks.com/event/steve-turre-jan3-2027/)
 
-## Friday, November 20, 2026
+## Tuesday, January 5, 2027
 
-- **Benmont Tench** · 19:00 · country/folk/Americana · $52.25+ · [info](https://www.dakotacooks.com/event/benmont-tench-nov20-2026/) [spotify](https://open.spotify.com/artist/64BpBvN4VY7JdhV9GaEbiV)
+- **Brittany Davis w/ Black Thunder** · 19:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/event/brittany-davis-black-thunder-jan5-2026/)
 
-## Saturday, November 21, 2026
+## Wednesday, January 6, 2027
 
-- **Brother Ali** · 19:00 · hip-hop/R&B · $74.91+ · [info](https://www.dakotacooks.com/event/brother-ali/2026-11-21/1/) [spotify](https://open.spotify.com/artist/6CsleyOZtyt16saX8WhzDx)
-- **Brother Ali** · 21:30 · hip-hop/R&B · $74.91+ · [info](https://www.dakotacooks.com/event/brother-ali/2026-11-21/2/) [spotify](https://open.spotify.com/artist/6CsleyOZtyt16saX8WhzDx)
+- **Our House - The Music of Crosby, Stills, Nash, & Young** · 19:00 · unknown · $35.77 · [tickets](https://www.etix.com/ticket/p/74755306) [info](https://www.jambase.com/show/our-house-the-music-of-crosby-stills-nash-young-dakota-20270106)
+- **Our House: Tribute to Crosby, Stills, Nash & Young** · 19:00 · country/folk/Americana · $35.77+ · [info](https://www.dakotacooks.com/event/our-house-tribute-to-crosby-stills-nash-young-jan6-2027/)
 
-## Sunday, November 22, 2026
+## Thursday, January 7, 2027
 
-- **Lee Roy Parnell w/ Goldpine** · 19:00 · country/folk/Americana · $47.10+ · [info](https://www.dakotacooks.com/event/lee-roy-parnell-nov22-2026/) [spotify](https://open.spotify.com/artist/3bW6mQczkt1r8tnWIDeBVJ)
+- **Southside Aces** · 19:00 · jazz/blues · $25.47+ · [info](https://www.dakotacooks.com/series/southside-aces/a-night-in-new-orleans/2027-01-07/) [spotify](https://open.spotify.com/artist/50JseMNeq8nMjeqVCP20kQ)
 
-## Monday, November 23, 2026
+## Friday, January 8, 2027
 
-- **Irish Christmas in America** · 19:00 · Celtic/Irish · $52.25+ · [info](https://www.dakotacooks.com/event/irish-christmas-in-america-nov23-2026/) [spotify](https://open.spotify.com/artist/4EQPkHLXgPUHVPbGCICXrl)
+- **Earth, Wind & Fire** · 19:00 · hip-hop/R&B · $47.10+ · [info](https://www.dakotacooks.com/event/urban-classic-presents-earth-wind-fire-jan8-2027/)
+- **Urban Classic** · 19:00 · unknown · $47.10 · [tickets](https://www.etix.com/ticket/p/46324314) [info](https://www.jambase.com/show/urban-classic-dakota-20270108)
 
-## Tuesday, November 24, 2026
+## Saturday, January 9, 2027
 
-- **Boney James** · 18:30 · jazz/blues · $81.09+ · [info](https://www.dakotacooks.com/event/boney-james-nov24-2026/2026-11-24/1/)
-- **Boney James** · 21:00 · jazz/blues · $81.09+ · [info](https://www.dakotacooks.com/event/boney-james-nov24-2026/2026-11-24/2/)
+- **The Shabby Road Orchestra** · 18:00 · rock/indie · $30.62 · [tickets](https://www.etix.com/ticket/p/38129104/the-shabby-road-orchestra-minneapolis-dakota) [info](https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/1/)
+- **The Shabby Road Orchestra** · 20:30 · rock/indie · [info](https://www.dakotacooks.com/event/the-shabby-road-orchestra-jan9-2027/2027-01-09/2/)
 
-## Wednesday, November 25, 2026
+## Sunday, January 10, 2027
 
-- **The Belfast Cowboys** · 19:00 · country/folk/Americana · $35.77+ · [info](https://www.dakotacooks.com/event/the-belfast-cowboys-nov25-2026/) [spotify](https://open.spotify.com/artist/08TtJoCSiwqqoX89vz5Wyi)
+- **Bizhiki** · 19:00 · rock/indie · $35.77+ · [info](https://www.dakotacooks.com/event/bizhiki-jan10-2027/) [spotify](https://open.spotify.com/artist/7HkpufNaf4f69MkyBhUJ5d)
 
-## Thursday, November 26, 2026
+## Monday, January 11, 2027
 
-- **Davina and The Vagabonds** · 19:00 · jazz/blues · $47.10+ · [info](https://www.dakotacooks.com/event/thanksgiving-with-davina-and-the-vagabonds-nov26-2026/) [spotify](https://open.spotify.com/artist/3oLbVep4MpWVFfeLgdRVjd)
+- **George Maurer** · 19:00 · jazz/blues · $30.62+ · [tickets](https://www.etix.com/ticket/p/50885228/george-maurer-group-minneapolis-dakota) [info](https://www.dakotacooks.com/series/george-maurer-group/2027-01-11/) [spotify](https://open.spotify.com/artist/5SnKuxrkwavpZcIw5A6RPK)
 
-## Friday, November 27, 2026
+## Tuesday, January 12, 2027
 
-- **Rickie Lee Jones** · 20:00 · jazz/blues · $74.91+ · [info](https://www.dakotacooks.com/event/rickie-lee-jones-nov-2026/2026-11-27/) [spotify](https://open.spotify.com/artist/0dYkMe3wK29DulSa0uR8Rq)
+- **Toronzo Cannon** · 19:00 · jazz/blues · $30.62+ · [info](https://www.dakotacooks.com/event/toronzo-cannon-jan12-2027/) [spotify](https://open.spotify.com/artist/0zqygsU5SAxzfK5hop7As6)
 
-## Saturday, November 28, 2026
+## Wednesday, January 13, 2027
 
-- **Rickie Lee Jones** · 20:00 · jazz/blues · $74.91+ · [info](https://www.dakotacooks.com/event/rickie-lee-jones-nov-2026/2026-11-28/) [spotify](https://open.spotify.com/artist/0dYkMe3wK29DulSa0uR8Rq)
+- **One World** · 19:00 · rock/indie · $30.62+ · [tickets](https://www.etix.com/ticket/p/37678626) [info](https://www.dakotacooks.com/event/one-world-jan13-2027/)
 
-## Sunday, November 29, 2026
+## Thursday, January 14, 2027
 
-- **Rickie Lee Jones** · 20:00 · jazz/blues · $74.91+ · [info](https://www.dakotacooks.com/event/rickie-lee-jones-nov-2026/2026-11-29/) [spotify](https://open.spotify.com/artist/0dYkMe3wK29DulSa0uR8Rq)
+- **Those Medley Kids** · 19:00 · rock/indie · $35.77+ · [tickets](https://www.etix.com/ticket/p/55659799/those-medley-kidscomplete-album-series-minneapolis-dakota) [info](https://www.dakotacooks.com/event/those-medley-kids-perform-fragile-jan14-2027/)
 
-## Monday, November 30, 2026
+## Friday, January 15, 2027
 
-- **Rachael & Vilray** · 18:30 · jazz/blues · $61.90 · [tickets](https://www.etix.com/ticket/p/68183817/rachael-vilray-minneapolis-dakota) [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-11-30/1/)
-- **Rachael & Vilray** · 21:00 · jazz/blues · [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-11-30/2/)
+- **The Belfast Cowboys** · 19:00 · country/folk/Americana · $35.77+ · [info](https://www.dakotacooks.com/series/the-belfast-cowboys/2027-01-15/) [spotify](https://open.spotify.com/artist/08TtJoCSiwqqoX89vz5Wyi)
 
-## Tuesday, December 1, 2026
+## Saturday, January 16, 2027
 
-- **Rachael & Vilray** · 18:30 · jazz/blues · $61.90 · [tickets](https://www.etix.com/ticket/p/98677694/rachael-vilray-minneapolis-dakota) [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-12-01/1/)
-- **Rachael & Vilray** · 21:00 · jazz/blues · [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-12-01/2/)
+- **St. Paul Peterson w/ Jesse Johnson, The Mpls Funk All Stars** · 18:00 · jazz/blues · $41.95 · [tickets](https://www.etix.com/ticket/p/55166967/stpaul-perterson-mpls-funk-allstars-minneapolis-dakota) [info](https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/1/)
+- **St. Paul Peterson w/ Jesse Johnson, The Mpls Funk All Stars** · 20:30 · jazz/blues · [info](https://www.dakotacooks.com/series/st-paul-peterson-the-mpls-funk-all-stars/2027-01-16/2/)
 
-## Wednesday, December 2, 2026
+## Sunday, January 17, 2027
 
-- **Rachael & Vilray** · 18:30 · jazz/blues · $61.90 · [tickets](https://www.etix.com/ticket/p/31784651/rachael-vilray-minneapolis-dakota) [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-12-02/1/)
-- **Rachael & Vilray** · 21:00 · jazz/blues · [info](https://www.dakotacooks.com/event/rachael-vilray-2026/2026-12-02/2/)
+- **Martin Dosh w/ Jeremy Ylvisaker, Jake Baldwin Quartet, Chris Thomson, Bryan Nichols** · 17:30 · unknown · [info](https://www.songkick.com/concerts/43591543-martin-dosh-at-dakota?utm_medium=organic&utm_source=microformat)
+- **The Larry Schaefer Memorial Orchestra w/ Dosh (Martin Dosh)** · 19:00 · jazz/blues · $25.47+ · [tickets](https://www.dakotacooks.com/series/martin-dosh/presents-the-larry-schaefer-memorial-orchestra/2027-01-17/) [info](https://www.dakotacooks.com/series/martin-dosh/presents-the-larry-schaefer-memorial-orchestra/2027-01-17/)
 
-## Thursday, December 3, 2026
+## Monday, January 18, 2027
 
-- **Kurt Elling** · 19:00 · jazz/blues · $50.90 · [tickets](https://www.etix.com/ticket/p/41197086/the-beautiful-day-kurt-elling-sings-christmas-minneapolis-dakota) [info](https://www.dakotacooks.com/event/the-beautiful-day-kurt-elling-sings-christmas-dec3-2026/2026-12-03/1/)
-- **Kurt Elling** · 21:00 · jazz/blues · [info](https://www.dakotacooks.com/event/the-beautiful-day-kurt-elling-sings-christmas-dec3-2026/2026-12-03/2/)
+- **Rebirth Brass Band** · 19:00 · jazz/blues · $50.90 · [info](https://www.dakotacooks.com/event/rebirth-brass-band-jan18-2027/2027-01-18/1/)
+- **Rebirth Brass Band** · 21:00 · jazz/blues · [info](https://www.dakotacooks.com/event/rebirth-brass-band-jan18-2027/2027-01-18/2/)
 
-## Friday, December 4, 2026
+## Tuesday, January 19, 2027
 
-- **Turn Turn Turn** · 19:00 · country/folk/Americana · $30.62+ · [info](https://www.dakotacooks.com/event/turn-turn-turn-dec4-2026/) [spotify](https://open.spotify.com/artist/4TfxzvKmJxQJYyAI9pW9Nl)
+- **Peter Asher w/ Jeremy Clyde** · 19:00 · pop · $58.43+ · [info](https://www.dakotacooks.com/series/peter-asher-jeremy-clyde/2027-01-19/) [spotify](https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5)
 
-## Saturday, December 5, 2026
+## Wednesday, January 20, 2027
 
-- **Gunhild Carling** · 19:00 · jazz/blues · $52.25+ · [info](https://www.dakotacooks.com/event/gunhild-carling-dec5-2026/)
+- **Peter Asher w/ Jeremy Clyde** · 19:00 · pop · $58.43+ · [info](https://www.dakotacooks.com/series/peter-asher-jeremy-clyde/2027-01-20/) [spotify](https://open.spotify.com/artist/0ZR2JHPBbN0YHzXh5BKxi5)
 
-## Sunday, December 6, 2026
+## Thursday, January 21, 2027
 
-- **Mike Cooley** · 19:00 · country/folk/Americana · $54.47+ · [info](https://www.dakotacooks.com/event/mike-cooley-of-drive-by-truckers-dec6-2026/) [spotify](https://open.spotify.com/artist/2EWc9JObJEzv9ob1hRXU6M)
+- **The Infidels** · 19:00 · rock/indie · $30.62+ · [tickets](https://www.dakotacooks.com/series/infidels/a-bob-dylan-tribute/2027-01-21/) [info](https://www.dakotacooks.com/series/infidels/a-bob-dylan-tribute/2027-01-21/)
 
-## Monday, December 7, 2026
+## Saturday, January 23, 2027
 
-- **Asleep At the Wheel** · 19:00 · country/folk/Americana · $74.91+ · [info](https://www.dakotacooks.com/event/asleep-at-the-wheel-dec-2026/2026-12-07/)
+- **The Rolling Stoners** · 19:00 · rock/indie · $35.77+ · [info](https://www.dakotacooks.com/series/the-rolling-stoners/2027-01-23/)
 
-## Tuesday, December 8, 2026
+## Sunday, January 24, 2027
 
-- **Asleep At the Wheel** · 19:00 · country/folk/Americana · $74.91+ · [info](https://www.dakotacooks.com/event/asleep-at-the-wheel-dec-2026/2026-12-08/)
+- **Society of Chemists w/ Heyarlo** · 19:00 · jazz/blues · $30.62+ · [tickets](https://www.etix.com/ticket/p/85418675/society-of-chemists-heyarlo-minneapolis-dakota) [info](https://www.dakotacooks.com/series/society-of-chemists-heyarlo/2027-01-24/) [spotify](https://open.spotify.com/artist/06vtyMuggS4ebwf2L76nnk)
 
-## Wednesday, December 9, 2026
+## Tuesday, January 26, 2027
 
-- **Esera Tuaolo** · 19:00 · pop · $52.25+ · [info](https://www.dakotacooks.com/event/esera-tuaolo-act-of-kindness-holiday-show-dec9-2026/)
-
-## Friday, December 11, 2026
-
-- **Karrin Allyson** · 19:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/event/karrin-allyson-yuletide-hideaway-dec11-2026/)
-
-## Saturday, December 12, 2026
-
-- **Ladies of Soul, Vol 6: A Soulful Holiday** · 18:30 · hip-hop/R&B · [info](https://www.dakotacooks.com/event/ladies-of-soul-vol-6-a-soulful-holiday-dec12-2026/2026-12-12/1/)
-- **Ladies of Soul, Vol 6: A Soulful Holiday** · 21:00 · hip-hop/R&B · [info](https://www.dakotacooks.com/event/ladies-of-soul-vol-6-a-soulful-holiday-dec12-2026/2026-12-12/2/)
+- **Goldings - Bernstein - Stewart w/ Larry Goldings, Steven Bernstein, Bill Stewart** · 19:00 · jazz/blues · $41.95+ · [info](https://www.dakotacooks.com/series/goldings-bernstein-stewart-organ-trio/2027-01-26/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

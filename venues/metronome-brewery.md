@@ -1,68 +1,75 @@
 # MetroNOME Brewery (St. Paul): upcoming shows
 
-17 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+18 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Saturday, January 2, 2027
 
-- **Nolan Mancl-Saxon** · 18:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/nolan-mancl-saxon/) [spotify](https://open.spotify.com/artist/1Nk5ihRVSfp6rlOWW41VJg)
+- **Saturday Night Jazz – S1 Episode 1** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-s1-episode-1/)
 
-## Monday, November 16, 2026
+## Sunday, January 3, 2027
 
-- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-11-16/)
+- **Will Aldrich Quartet** · 18:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/will-aldrich-quartet-4/)
 
-## Tuesday, November 17, 2026
+## Monday, January 4, 2027
 
-- **Audrey Q** · 19:00 · pop · [info](https://metronomebrewery.com/live-music/audrey-q/) [spotify](https://open.spotify.com/artist/48PT8mpQTyGdb5NvVV7hA4)
+- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-04/)
 
-## Thursday, November 19, 2026
+## Tuesday, January 5, 2027
 
-- **The Genius of Bud Powell – Peter Kogan Jazz** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/the-genius-of-bud-powell-peter-kogan-jazz-presents/)
+- **Red Planet** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/red-planet-25/2027-01-05/)
 
-## Friday, November 20, 2026
+## Thursday, January 7, 2027
 
-- **MN Guitar Society Monthly FREE Concert – Fingerstyle and Blues Masters** · 18:00 · jazz/blues · FREE Concert · [info](https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-fingerstyle-and-blues-masters/)
+- **League Night – Free!** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/league-night-free-2/)
 
-## Saturday, November 21, 2026
+## Friday, January 8, 2027
 
-- **Beer Choir!** · 19:00 · classical · [info](https://metronomebrewery.com/live-music/beer-choir-13/)
+- **4 Low Pitches** · 19:30 · classical · [info](https://metronomebrewery.com/live-music/4-low-pitches-2/)
 
-## Sunday, November 22, 2026
+## Saturday, January 9, 2027
 
-- **Patti Cudd w/ Jeff Johnson, Maura Bosch — dreaming the world back into harmony** · 16:00 · classical · [info](https://metronomebrewery.com/live-music/patti-cudd-jeff-johnson-and-maura-bosch-dreaming-the-world-back-into-harmony/) [spotify](https://open.spotify.com/artist/4LiwSL9NdNlmrAY9gjABBG)
-- **CABARET! – JBB & Friends present BLOOD BROTHERS!** · 19:00 · unknown · [info](https://metronomebrewery.com/live-music/cabaret-jbb-friends-present-blood-brothers/)
+- **Saturday Night Jazz @ MEtroNOME – S1 E2** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e2/)
 
-## Monday, November 23, 2026
+## Monday, January 11, 2027
 
-- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-11-23/)
+- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-11/)
 
-## Friday, November 27, 2026
+## Tuesday, January 12, 2027
 
-- **Grady Cartony** · 19:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/grady-cartony-with-friends/) [spotify](https://open.spotify.com/artist/042BIf90v7pcQJD1ZCIobh)
+- **MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters** · 19:00 · unknown · FREE Concert · [info](https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/)
 
-## Monday, November 30, 2026
+## Thursday, January 14, 2027
 
-- **Marc Bellemare Quartet – Mondays@MetroNOME** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/marc-bellemare-quartet-mondaysmetronome/)
-- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-11-30/)
+- **32nd Street Jazz present Legends of Jazz Piano (minus the piano!)** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/)
 
-## Tuesday, December 1, 2026
+## Friday, January 15, 2027
 
-- **Red Planet** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/red-planet-25/2026-12-01/)
+- **Lost Golden Toads** · 19:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/lost-golden-toads-3/)
 
-## Friday, December 4, 2026
+## Saturday, January 16, 2027
 
-- **Trio Amigos** · 18:00 · country/folk/Americana · [info](https://metronomebrewery.com/live-music/trio-amigos/) [spotify](https://open.spotify.com/artist/7rTJOgrk6Qvdmt6U0gFBsr)
+- **Saturday Night Jazz – S1 E3 – Marianna Trench** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-s1-e3-marianna-trench/)
 
-## Monday, December 7, 2026
+## Monday, January 18, 2027
 
-- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2026-12-07/)
+- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-18/)
 
-## Tuesday, December 8, 2026
+## Thursday, January 21, 2027
 
-- **MN Guitar Society Monthly FREE Concert – American Tunes and International Traditions** · 18:00 · classical · FREE Concert · [info](https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-american-tunes-and-international-traditions/)
+- **The Peter Kogan Quintet** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/the-peter-kogan-quintet/)
 
-## Thursday, December 10, 2026
+## Friday, January 22, 2027
 
-- **Holiday Surprises** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/32nd-street-jazz-presents-holiday-surprises/)
+- **Tenfold** · 17:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/tenfold/2027-01-22/1/)
+- **Tenfold** · 19:30 · jazz/blues · [info](https://metronomebrewery.com/live-music/tenfold/2027-01-22/2/)
+
+## Saturday, January 23, 2027
+
+- **Saturday Night Jazz @ MetroNOME – S1 E4** · 19:00 · jazz/blues · [info](https://metronomebrewery.com/live-music/saturday-night-jazz-metronome-s1-e4/)
+
+## Monday, January 25, 2027
+
+- **Mondays@MetroNOME – Free Community Concerts** · 19:00 · jazz/blues · Free Concert · [info](https://metronomebrewery.com/live-music/mondaysmetronome-free-community-concerts/2027-01-25/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

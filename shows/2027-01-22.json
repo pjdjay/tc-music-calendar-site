@@ -1,44 +1,266 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-22",
- "count": 3,
+ "count": 25,
  "shows": [
   {
-   "id": "10b75769176f",
-   "headliner": "Minnesota Orchestra: Tchaikovsky Violin Concerto",
+   "id": "29dc8b8197bb",
+   "headliner": "FREE MUSIC FRIDAYS - Front Porch Swingin' Liquor Pigs, Farewell",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "17:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "FREE MUSIC",
+   "is_free": true,
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/free-music-fridays-front-porch-swingin-liquor-pigs-farewell-january-22-2027-823513"
+  },
+  {
+   "id": "b14cdd268f76",
+   "headliner": "Tenfold",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "17:30",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/1/"
+  },
+  {
+   "id": "4d13c1ca8efc",
+   "headliner": "MCCA State Cheerleading Competition",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
+   "venue": "Roy Wilkins Auditorium",
+   "venue_slug": "roy-wilkins-auditorium",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://www.rivercentre.org/events/detail/mcca-state-cheerleading-competition-4"
+  },
+  {
+   "id": "e0152bfe94db",
+   "headliner": "Irish Music Session",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/irish-music-session/?lre_date=2027-01-22"
+  },
+  {
+   "id": "8f508d97a0b2",
+   "headliner": "Matt Angeles",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
+   "venue": "Ginkgo",
+   "venue_slug": "ginkgo",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ginkgocoffee.com/event/matt-angeles/",
+   "spotify": "https://open.spotify.com/artist/0btC8o6BFQg3zxzSaLNVrQ"
+  },
+  {
+   "id": "76bf74294cb2",
+   "headliner": "Monica Livorsi",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
+   "spotify": "https://open.spotify.com/artist/30tFV17BTM4qh9BY0CKY4U"
+  },
+  {
+   "id": "3bf3b15c6616",
+   "headliner": "The Mary Cutrufello Band",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-5/"
+  },
+  {
+   "id": "ae3f97b91b22",
+   "headliner": "@ (At)",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "19:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/at-7th-street-entry-20270122",
+   "spotify": "https://open.spotify.com/artist/7rvpfhTy1xCFFEEtmBFc53"
+  },
+  {
+   "id": "9ad89459432b",
+   "headliner": "Phishin’ In THE DEAD OF WINTER",
    "openers": [
-    "Sergey Khachatryan"
+    "China Rider",
+    "About To Run"
+   ],
+   "date": "2027-01-22",
+   "start_time": "19:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220"
+  },
+  {
+   "id": "e672843e43c6",
+   "headliner": "Colton Warren",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "19:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/live-music-colton-warren-6/",
+   "spotify": "https://open.spotify.com/artist/6yfT2hvhdehQdSMOZz8ewf"
+  },
+  {
+   "id": "7293d26f5458",
+   "headliner": "Kung Fu Hippies present An Evening of The Grateful Dead",
+   "openers": [
+    "Jason Dixon Line"
+   ],
+   "date": "2027-01-22",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$20 Advance / $25 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/74375257/kung-fu-hippies-present-an-evening-of-the-grateful-dead-with-special-guest-jason-dixon-line-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/kung-fu-hippies-2027"
+  },
+  {
+   "id": "5391b96afb83",
+   "headliner": "Funk Friday",
+   "openers": [
+    "Big Fat Money"
+   ],
+   "date": "2027-01-22",
+   "start_time": "19:30",
+   "venue": "Animales Barbeque",
+   "venue_slug": "animales-barbeque",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://animalesbbq.com/calendar/funk-friday-big-fat-money-january-2027"
+  },
+  {
+   "id": "db129bd7302c",
+   "headliner": "Jeremy Ylvisaker & Laurels String Quartet",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "19:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$30",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/jeremy-ylvisaker-laurels-string-quartet"
+  },
+  {
+   "id": "08e6fcabf46f",
+   "headliner": "Tenfold",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "19:30",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/tenfold/2027-01-22/2/"
+  },
+  {
+   "id": "f57aeb91b23f",
+   "headliner": "@",
+   "openers": [
+    "Wendy Eisenberg"
    ],
    "date": "2027-01-22",
    "start_time": "20:00",
-   "venue": "Orchestra Hall",
-   "venue_slug": "orchestra-hall",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
    "city": "Minneapolis",
-   "genre": "classical",
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
-   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AAZpjE",
-   "spotify": "https://open.spotify.com/artist/3Kc4x6BFeZVfx0mAgnDykn"
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1587656/-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-atsign/",
+   "spotify": "https://open.spotify.com/artist/5HMQ8Ndq4fhuLwhealQFO3"
   },
   {
-   "id": "a887064e4ca2",
-   "headliner": "Ghengar",
+   "id": "a6e089f9823e",
+   "headliner": "Alela Diane",
    "openers": [
-    "yvm3",
-    "uSAYbFLOW"
+    "Shannon Lay"
    ],
    "date": "2027-01-22",
-   "start_time": "21:00",
-   "venue": "Skyway Theatre",
-   "venue_slug": "skyway-theatre",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
    "city": "Minneapolis",
-   "genre": "electronic",
-   "source": "https://www.songkick.com/concerts/43440912-ghengar-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
-   "spotify": "https://open.spotify.com/artist/6g6OqIpMMbEkhhtEODZaGf"
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/alela-diane-the-cedar-20270122",
+   "spotify": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
+  },
+  {
+   "id": "26ec2c9a4ed7",
+   "headliner": "China Rider",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "20:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://thehookmpls.com/shows/phishin-in-the-dead-of-winter-with-china-rider-about-to-run-january-22-2027-758220/",
+   "source": "https://www.jambase.com/show/china-rider-the-hook-and-ladder-theater-20270122"
+  },
+  {
+   "id": "849e5174cf01",
+   "headliner": "Sean Anonymous Birthday Show!",
+   "openers": [
+    "Nur-D",
+    "more"
+   ],
+   "date": "2027-01-22",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $20 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/I2p4I51Xuf8HMYDFoRnC/dates/RQ52NP1qn8mKg3yn0BtW?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sean-anonymous-20270122",
+   "source": "https://www.icehousempls.com/shows/sean-anonymous-birthday-show-feat-nur-d-more/"
   },
   {
    "id": "eadcbb438c7d",
@@ -55,6 +277,101 @@
    "age": "18+",
    "tickets": "https://www.axs.com/events/1671235/glee-night-tickets?skin=fineline",
    "source": "https://first-avenue.com/event/2027-01-glee-night/"
+  },
+  {
+   "id": "b5e58960e19b",
+   "headliner": "House of Heavy",
+   "openers": [
+    "Metalcore Night"
+   ],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "20:30",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1632181/house-of-heavy-nu-metal-metalcore-night-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-house-of-heavy/",
+   "spotify": "https://open.spotify.com/artist/2rhAt6ujpEoKucvM3CWxOZ"
+  },
+  {
+   "id": "acb8fb50e9c1",
+   "headliner": "PROMISCUOUS: A 2000's CLUB BANGERS THROWBACKS PARTY",
+   "openers": [
+    "Presented by PAUZ Presents"
+   ],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "21:00",
+   "age": "21+",
+   "tickets": "https://tickets.venuepilot.com/e/promiscuous-a-2000-s-club-bangers-throwbacks-party-2027-01-22-green-room-minneapolis-6145d1",
+   "source": "https://www.greenroommn.com/events#/events/203557"
+  },
+  {
+   "id": "99b50fe5f172",
+   "headliner": "Pelicant",
+   "openers": [
+    "The Balcony",
+    "Boxmaker"
+   ],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-23",
+   "source": "https://whitesquirrelbar.com/event/pelicant-2/",
+   "spotify": "https://open.spotify.com/artist/4NZ5MAGwuqkeXJKbzrMMO2"
+  },
+  {
+   "id": "053139e922a2",
+   "headliner": "Wild Colonial Bhoys",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "21:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/wild-colonial-bhoys/?lre_date=2027-01-22",
+   "spotify": "https://open.spotify.com/artist/0aLUSuJgvQUUPKOJb9F4n4"
+  },
+  {
+   "id": "f71e1011eb55",
+   "headliner": "Late Night Lounge: Drew Christopherson",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "21:30",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "dj_night",
+   "price": "NO COVER",
+   "is_free": true,
+   "source": "https://www.berlinmpls.com/calendar/late-night-lounge-drew-christopherson-january-2027"
+  },
+  {
+   "id": "936b0cad4482",
+   "headliner": "Lettters",
+   "openers": [
+    "Deletist",
+    "The Mizar 5"
+   ],
+   "date": "2027-01-22",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/letttersmusic?srtk=cDlqd3JmYjJzcmY0"
   }
  ]
 }

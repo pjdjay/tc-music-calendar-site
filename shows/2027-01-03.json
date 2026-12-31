@@ -1,0 +1,232 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-03",
+ "count": 16,
+ "shows": [
+  {
+   "id": "c96e0c828d49",
+   "headliner": "Charlie Parr",
+   "openers": [
+    "Bass"
+   ],
+   "date": "2027-01-03",
+   "start_time": "12:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43544284-bass-w-charlie-parr-at-turf-club?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "6d113d028eda",
+   "headliner": "Taproom Hours: 12pm-5pm",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "12:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://10kbrew.com/event/taproom-hours-12pm-5pm/"
+  },
+  {
+   "id": "7309d400c05c",
+   "headliner": "June Panic",
+   "openers": [
+    "Ex Superfloor",
+    "Party of One"
+   ],
+   "date": "2027-01-03",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "rock/indie",
+   "source": "https://whitesquirrelbar.com/event/june-panic-w-ex-superfloor-party-of-one/",
+   "spotify": "https://open.spotify.com/artist/2hJDOkpDX5T93m9D1XP0IU"
+  },
+  {
+   "id": "e936b416bf02",
+   "headliner": "Corpse Reviver",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "15:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "source": "https://www.facebook.com/share/18HHs2ZLYc/?mibextid=wwXIfr",
+   "spotify": "https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu"
+  },
+  {
+   "id": "e01b28975835",
+   "headliner": "Zachary Scot Johnson Residency",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "15:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every Sunday",
+   "source": "https://10kbrew.com/event/live-music-zachary-scot-johnson-residency/"
+  },
+  {
+   "id": "80b56b9f77dd",
+   "headliner": "Mary K & The Realistix",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "17:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/mary-k-the-realistix/?lre_date=2027-01-03"
+  },
+  {
+   "id": "02bba97830e3",
+   "headliner": "Sarah Morris and Lars-Erik Larson",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "a4d41de28301",
+   "headliner": "St. Rangers",
+   "openers": [
+    "The Donelan Boys"
+   ],
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/st-rangers-w-the-donelan-boys/",
+   "spotify": "https://open.spotify.com/artist/4K2ZNg8LBcpTg2Z3ZTd9MR"
+  },
+  {
+   "id": "b7671b6494c1",
+   "headliner": "Will Aldrich Quartet",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "18:30",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/will-aldrich-quartet-4/"
+  },
+  {
+   "id": "0c1ba1a75a66",
+   "headliner": "Larry Mcdonough",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43595939-larry-mcdonough-at-parkway-theater?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/3ZwkAKRa0qBaAKjff1gYId"
+  },
+  {
+   "id": "3515a96e4365",
+   "headliner": "Steve Turre",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$47.10+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/event/steve-turre-jan3-2027/"
+  },
+  {
+   "id": "395a68397e70",
+   "headliner": "BRAINGIVER: Life Is A Blessing That Ends (EP Release)",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$15",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-1"
+  },
+  {
+   "id": "603a5b9f055d",
+   "headliner": "Brass Messengers",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "source": "https://www.facebook.com/profile.php?id=100063684781557&mibextid=LQQJ4d"
+  },
+  {
+   "id": "bc49e76ee1dc",
+   "headliner": "Charlie Parr",
+   "openers": [
+    "Dave Simonett",
+    "Bass"
+   ],
+   "date": "2027-01-03",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1690383/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk1/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "f62a64300d2e",
+   "headliner": "Sunday Trad Session",
+   "openers": [],
+   "date": "2027-01-03",
+   "start_time": "20:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-03"
+  },
+  {
+   "id": "e399f7065ef9",
+   "headliner": "Ursa Minor",
+   "openers": [
+    "Moonshine Hollow"
+   ],
+   "date": "2027-01-03",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-04",
+   "source": "https://whitesquirrelbar.com/event/ursa-minor-2/"
+  }
+ ]
+}

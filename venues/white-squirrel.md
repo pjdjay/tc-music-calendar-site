@@ -1,145 +1,149 @@
 # White Squirrel (St. Paul): upcoming shows
 
-55 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+59 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Saturday, November 14, 2026
+## Wednesday, December 30, 2026
 
-- **Clog w/ JWAC, Ben Vogel And The Migration** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/clog/)
+- **Jesse Edward and the Drowners** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/)
+- **Chris’s 40th! w/ K.E.V.I.N., Woolly Mack, Dead On Board** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/)
 
-## Sunday, November 15, 2026
+## Thursday, December 31, 2026
 
-- **International Treasures w/ Wren, Wilde** · 13:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/international-treasures-w-wren-wilde/) [spotify](https://open.spotify.com/artist/1HNHyEYMYJqvYxlzA0RnSc)
+- **Fever Pitch** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/fever-pitch/)
+- **Circle Circle w/ Arrows At Dawn, The Handsome Traveler** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/circle-circle/)
 
-## Monday, November 16, 2026
+## Friday, January 1, 2027
 
-- **Devil Dodger** · 18:00 · metal/punk · [info](https://whitesquirrelbar.com/event/devil-dodger-3/) [spotify](https://open.spotify.com/artist/2D5VEHBsI887Cws9NjwXgG)
-- **Shelly Lynne & The Boys w/ Michael Sherwood, Sodalites** · 21:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/shelly-lynne/)
+- **Miners & Gardeners w/ Sam Ryden** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/miners-gardeners/) [spotify](https://open.spotify.com/artist/62HcBOzvFNSNgRj8lSJaih)
+- **TailSpin w/ Simple Motions, Dirty930** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/tailspin/)
 
-## Tuesday, November 17, 2026
+## Saturday, January 2, 2027
 
-- **The New Havoline Supremes** · 18:00 · rock/indie · [info](https://whitesquirrelbar.com/event/the-new-havoline-supremes-3/)
-- **Elour Tuesday Night Residency w/ Big Salt** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/elour-tuesday-night-residency/)
+- **Raw Flow Collective w/ Templs, Stank Theory** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/raw-flow-collective/) [spotify](https://open.spotify.com/artist/6IEIjaZwztd7gypVgH9ZP3)
+- **Tumbling Daisies w/ Jeffrey Robert Larson Duo** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/tumbling-daisies-w-jeffrey-roberty-larson-duo/)
+- **Through the Kitchen Hole w/ Gradience, Shadow Lake** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/through-the-kitchen-hole/) [spotify](https://open.spotify.com/artist/2nLis9wk36AJSOztIZabAR)
 
-## Wednesday, November 18, 2026
+## Sunday, January 3, 2027
 
-- **St Paul Mudsteppers** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/st-paul-mudsteppers-3/)
-- **Clash Minne Rockers w/ After The Party, Cretin Avenue Hop** · 21:00 · metal/punk · [info](https://whitesquirrelbar.com/event/clash-minne-rockers-w-after-the-party-cretin-avenue-hop/)
+- **June Panic w/ Ex Superfloor, Party of One** · 13:00 · rock/indie · [info](https://whitesquirrelbar.com/event/june-panic-w-ex-superfloor-party-of-one/) [spotify](https://open.spotify.com/artist/2hJDOkpDX5T93m9D1XP0IU)
+- **St. Rangers w/ The Donelan Boys** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/st-rangers-w-the-donelan-boys/) [spotify](https://open.spotify.com/artist/4K2ZNg8LBcpTg2Z3ZTd9MR)
+- **Ursa Minor w/ Moonshine Hollow** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/ursa-minor-2/)
 
-## Thursday, November 19, 2026
+## Monday, January 4, 2027
 
-- **Martin Devaney & Friends** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/martin-devaney-friends-w-tiki-barnsworth-and-the-barnburners/)
+- **McCawley, Hurricane, and Otto w/ Tony Houle** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/mccawley-hurricane-and-otto/)
+- **Metal Monday: Garf w.Telekinetic Overdrive, Microdeth** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/metal-mondays-7/)
 
-## Friday, November 20, 2026
+## Tuesday, January 5, 2027
 
-- **Chris Holm** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/chris-holm/)
-- **Jen’s Birthday Show! Ft: Plumstar w/ Sunsets Over Flowers, Ditch Pigeon** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/jens-birthday-show-ft-plumstar-sunsets-over-flowers-ditch-pigeon/)
+- **Thomas Sticha** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/thomas-sticha/) [spotify](https://open.spotify.com/artist/0l16reYqmLwCXePRrQKpf4)
+- **David Berman Tribute** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/david-berman-tribute/)
 
-## Saturday, November 21, 2026
+## Wednesday, January 6, 2027
 
-- **Freezerburn w/ Low Town Cowpunks, Ron Tracy, Niko, Al Bea** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/freezerburn-w-low-town-cowpunks-ron-tracy-niko-and-al-bea/)
-- **Coax From Chuckanut w/ Slaphazard** · 18:00 · rock/indie · [info](https://whitesquirrelbar.com/event/coax-from-chuckanut/) [spotify](https://open.spotify.com/artist/1A3PkOtDHmVCg4tfclG9im)
-- **The Dirty Pretty w/ The Hazy Daze, Lettters** · 21:00 · rock/indie · [info](https://whitesquirrelbar.com/event/the-dirty-pretty/) [spotify](https://open.spotify.com/artist/1uQXU3sLMPGUt8rnqQaQG4)
+- **The Second Stringers** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/the-second-stringers-w-special-guests-2/)
+- **Lilac Fortress w/ Glurge, Material** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/lilac-fortress-2/) [spotify](https://open.spotify.com/artist/4YH1TzyCv4X0fg1WTLRjWF)
 
-## Sunday, November 22, 2026
+## Thursday, January 7, 2027
 
-- **The Last Minute Jug Band plays Mother McCree’s Uptown Jug Champions w/ Kickafoot Stringband, Pete Meyer, Bill Finke Blues Duo** · 13:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/the-last-minute-jug-band/)
-- **Tapestry Road w/ Zoë Says Go** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/tapestry-road-w-zoe-says-go/)
-- **Dusk Rat w/ Bad Ives, Massive Green** · 21:00 · rock/indie · [info](https://whitesquirrelbar.com/event/dusk-rat-2/)
+- **A Emmy Woods Cuntry Club w/ Monica** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/a-emmy-woods-cuntry-club-w-monica/)
+- **Sela Runn w/ Nick Hensley, Shane Akers** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/sela-runn/) [spotify](https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB)
 
-## Monday, November 23, 2026
+## Friday, January 8, 2027
 
-- **The Dans** · 18:00 · rock/indie · [info](https://whitesquirrelbar.com/event/the-dans-3/)
-- **Sylvia May & The Maydays w/ SYFN, NONA** · 21:00 · rock/indie · [info](https://whitesquirrelbar.com/event/sylvia-may-the-maydays/) [spotify](https://open.spotify.com/artist/6wj4vXVRMMt024FeVx0U08)
+- **Railroad Island** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/railroad-island-2/)
+- **Steady Range** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/steady-range/) [spotify](https://open.spotify.com/artist/2YkjRKgDfYiI7Dt5oNhkUd)
 
-## Tuesday, November 24, 2026
+## Saturday, January 9, 2027
 
-- **Tribute To The Derailers w/ Trevor Mcspadden And The DL4** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/a-dan-l-rotation/)
-- **Elour Tuesday Night Residency w/ J-Mo On The Beat** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/elour-tuesday-night-residency-2/)
+- **The Falderals w/ Mother Banjo, Joe Soss** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/the-falderals/) [spotify](https://open.spotify.com/artist/0covrL0P8EKMHBtYk3Vejj)
+- **Mike Poot Band w/ Bella Poot Band** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/mike-poot-band-2/)
+- **Matthew Thomas & Wounded Wing w/ Queen Jeanne, Francis Emil Johnson** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/matthew-thomas-wounded-wing/) [spotify](https://open.spotify.com/artist/7GUYYXZ1NVNPA1jiDCxZ8f)
 
-## Wednesday, November 25, 2026
+## Sunday, January 10, 2027
 
-- **Family Dinner w/ Doug, Sarah** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-3/) [spotify](https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj)
-- **Kat & The Kodachromes w/ Do Not Crush, Mullet, Pure Shifter** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/kat-the-kodachromes-w-nato-coles-do-not-crush/)
+- **Frank Randall** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/frank-randall/) [spotify](https://open.spotify.com/artist/5OUCWbHRd9HwFBUF7dfl2g)
+- **The Squirez w/ Ben Vogel, The Migration** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/the-squirez/)
 
-## Friday, November 27, 2026
+## Monday, January 11, 2027
 
-- **The Mary Cutrufello Band** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/the-mary-cutrufello-band-3/)
-- **Dead On Board w/ Maggy, The Skanks, Muffstache** · 21:00 · metal/punk · [info](https://whitesquirrelbar.com/event/dead-on-board/)
+- **Mumblin’ Drew’s Oldfangled Orchestrators** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/mumblin-drews-oldfangled-orchestrators/) [spotify](https://open.spotify.com/artist/0XZmnDIU4LDF7w9D8AWdOY)
+- **Pyrmafrost** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/pyrmafrost/) [spotify](https://open.spotify.com/artist/4CGv4RIJTUH4VZcj1oUKR1)
 
-## Saturday, November 28, 2026
+## Tuesday, January 12, 2027
 
-- **AlienGodTheory w/ Paul Thomas Flynn, Disparity Bit, Cog Wheel** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/aliengodtheory-w/)
-- **Big Trouble** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/big-trouble-3/)
-- **Prophets of Mothra w/ The Confused, Whispered the Rabbit** · 21:00 · metal/punk · [info](https://whitesquirrelbar.com/event/prophets-of-mothra/)
+- **DL4** · 18:00 · unknown · every other Tuesday · residency · [info](https://whitesquirrelbar.com/event/dl4-2/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
+- **The Bite** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/the-bite/)
 
-## Sunday, November 29, 2026
+## Wednesday, January 13, 2027
 
-- **Of The Orchard w/ Bonder** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/of-the-orchard-w-bonder/) [spotify](https://open.spotify.com/artist/332eQYYG08Ioxq840aGs7R)
-- **Jeff Ray w/ Donald “Hye Pockets” Robertson** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/rr-sundays/) [spotify](https://open.spotify.com/artist/2m5aqsiS2njLOJo9WDqixO)
-- **Spectres of Desire w/ Ben Houge, Ait Ait** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/spectres-of-desire/) [spotify](https://open.spotify.com/artist/7duJkNq2THy0gHs0RV3e0G)
+- **Molly Maher** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/molly-maher-4/) [spotify](https://open.spotify.com/artist/4jHxwQTvQrNjyAnaIsWwtE)
+- **Rabbit By Owl Light w/ Alone-A, Paul Christian** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/rabbit-by-owl/)
 
-## Monday, November 30, 2026
+## Thursday, January 14, 2027
 
-- **Pop Wagner** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/pop-wagner/) [spotify](https://open.spotify.com/artist/1sFxQhVtg7yStQLFhS9OlY)
-- **Polem** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/polem/) [spotify](https://open.spotify.com/artist/1omEowkpCo5RWWaWj6l6aw)
+- **Fuzzy Math** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/fuzzy-math-3/)
+- **Jon Busker w/ Ski Club, Cain, Co.** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/jon-busker-w-ski-club-cain-co/)
 
-## Tuesday, December 1, 2026
+## Friday, January 15, 2027
 
-- **Thomas Sticha** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/thomas-sticha-3/) [spotify](https://open.spotify.com/artist/0l16reYqmLwCXePRrQKpf4)
-- **Dan Tanz & the Wildfire** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/dan-tanz-the-wildfire/)
+- **Nolan Mancl-Saxon Quintet w/ Any%** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/nolan-mancl/)
+- **Wvlves w/ Astronomy Town, Shadow Hex** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/wvlves-w-astronomy-town-shadow-hex/)
 
-## Wednesday, December 2, 2026
+## Saturday, January 16, 2027
 
-- **The Second Stringers** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/the-second-stringers-w-special-guests/)
-- **Raymnd w/ Dead North, Noah Schmitt** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/raymnd/) [spotify](https://open.spotify.com/artist/6M4kWzXgfMtSslMAGOZuio)
+- **Sammie Jean Cohen w/ Catfish Troy** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/sammie-jean-cohen/) [spotify](https://open.spotify.com/artist/2UEwAXDWJPq5HkliXuUD1e)
+- **Trellis w/ Searchlights** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/trellis/)
+- **ERRL w/ Witch Tree, Northern Hammer** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/)
 
-## Thursday, December 3, 2026
+## Sunday, January 17, 2027
 
-- **A Emmy Woods Cuntry Club w/ Boots, Needles** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/a-emmy-woods-cuntry-club-w-boots-needles/)
-- **Ex Rodeo** · 21:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/ex-rodeo-3/) [spotify](https://open.spotify.com/artist/3RfkDDhWZaHFplT5OQJ7Sl)
+- **Dive Bar Orchestra w/ Aurora Baer, Andra Suchy, the Cat Ladies** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/dive-bar-orchestra/)
 
-## Friday, December 4, 2026
+## Monday, January 18, 2027
 
-- **Andra Suchy w/ Bethany Larson** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/andra-suchy-w-bethany-larson/) [spotify](https://open.spotify.com/artist/0FfjG8aDWPy9FtMx5tym1E)
-- **Society Green w/ Smokdoubt, Jon Elconin Quartet** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/society-green-w-smokdoubt-jon-elconin-quartet/) [spotify](https://open.spotify.com/artist/3iepjYkGYI1UluAfMy3Nyw)
+- **Devil Dodger** · 18:00 · metal/punk · [info](https://whitesquirrelbar.com/event/devil-dodger/) [spotify](https://open.spotify.com/artist/2D5VEHBsI887Cws9NjwXgG)
+- **Storm Coffee w/ Yuya Mix, A Street Named Joy** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/storm-coffee/) [spotify](https://open.spotify.com/artist/4juJVZBqM3wW25HiE6epYr)
 
-## Saturday, December 5, 2026
+## Tuesday, January 19, 2027
 
-- **Jay Boys Family Band w/ Kaitlin Cassady, Jordy Vaughn** · 13:00 · rock/indie · [info](https://whitesquirrelbar.com/event/jay-boys-family-band-w-kaitlin-cassady-jordy-vaughn/) [spotify](https://open.spotify.com/artist/3OVZFFP15gHvtshgCMKEc0)
+- **The New Havoline Supremes** · 18:00 · rock/indie · [info](https://whitesquirrelbar.com/event/the-new-havoline-supremes-7/)
+- **Basement Heros** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/basement-heros/)
 
-## Sunday, December 6, 2026
+## Wednesday, January 20, 2027
 
-- **Frank Randall w/ Pete Hofmann, Chris Lynch** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/frank-randall-w-pete-hofmann-chris-lynch/) [spotify](https://open.spotify.com/artist/5OUCWbHRd9HwFBUF7dfl2g)
-- **Dowser w/ Vicki Dischler, the Eitel Brothers** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/dowser-w-vicki-dischler-the-eitel-brothers/)
-- **Scarlett Tangerines w/ Faux Pseudo, The Moby Dick Band** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/scarlett-tangerines-w-faux-pseudo-the-moby-dick-band/) [spotify](https://open.spotify.com/artist/4Ki1N5KcavZqRQavKyYNGz)
+- **Cole Diamond’s Whiskey Wednesday** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/cole-diamonds-whiskey-wednesday/)
+- **Lord Jeremy w/ Boudin Blanc, Railroad Island** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/lords-of-the-universe/)
 
-## Monday, December 7, 2026
+## Thursday, January 21, 2027
 
-- **Higher Ground w/ NOIR** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/higher-ground-w-noir/)
-- **Metal Mondays** · 21:00 · metal/punk · [info](https://whitesquirrelbar.com/event/metal-mondays-6/)
+- **Joe Weckwerth w/ Dead North** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/the-joe-weckwerth-trio-w-dead-north/) [spotify](https://open.spotify.com/artist/4iMTjmpFzKW5WiZWjP7ytD)
 
-## Tuesday, December 8, 2026
+## Friday, January 22, 2027
 
-- **DL4** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/dl4-7/) [spotify](https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j)
-- **The Dans** · 18:00 · rock/indie · [info](https://whitesquirrelbar.com/event/the-dans-w-special-guests-2/)
+- **The Mary Cutrufello Band** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/the-mary-cutrufello-band-5/)
+- **Pelicant w/ The Balcony, Boxmaker** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/pelicant-2/) [spotify](https://open.spotify.com/artist/4NZ5MAGwuqkeXJKbzrMMO2)
 
-## Wednesday, December 9, 2026
+## Saturday, January 23, 2027
 
-- **Cole Diamond’s Whiskey Wednesdays** · 21:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/cole-diamonds-whiskey-wednesdays-9/)
+- **Greenvale Manitou w/ Loop Th3ory, Landfilharmonik** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/tba-3/) [spotify](https://open.spotify.com/artist/4WaOTJ3sg1x1hOeSDfzdGk)
+- **Jesse Irwin w/ The Hip Shakers** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/jesse-irwin/) [spotify](https://open.spotify.com/artist/1N9TvtUbYIzrvOM8tqLruW)
+- **Venus Yevu w/ Merrick Henry, justHANO** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/venus-yevu-2/) [spotify](https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP)
 
-## Thursday, December 10, 2026
+## Sunday, January 24, 2027
 
-- **Fuzzy Math** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/fuzzy-math-2/)
-- **Seculants w/ Makeready, Matt Johnson** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/seculants-makeready-and-matt-johnson/)
+- **Peter Meyer** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/peter-meyer/)
+- **St Paul Mudsteppers** · 18:00 · country/folk/Americana · [info](https://whitesquirrelbar.com/event/st-paul-mudsteppers/)
+- **Benny w/ Edgar Gonzalez, nbn&k5** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/benny/)
 
-## Friday, December 11, 2026
+## Monday, January 25, 2027
 
-- **Harmony Arcade** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/harmony-arcade/)
-- **The Ike Reilly Impersonation w/ Ben Vogel, the Migration, Califeia Cowboyz** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/the-ike-reilly-impersonation-w-ben-vogel-the-migration-califeia-cowboyz/)
+- **The Midnight Movers** · 18:00 · unknown · [info](https://whitesquirrelbar.com/event/the-midnight-movers-3/)
+- **The Flying T’s w/ Lochtune, Maxine, the Mountain Men** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/tba-4/)
 
-## Saturday, December 12, 2026
+## Tuesday, January 26, 2027
 
-- **Arbor Moon & City Folk** · 13:00 · unknown · [info](https://whitesquirrelbar.com/event/arbor-moon-city-folk/)
+- **All The Above w/ Economic Headwinds, Sleepy Eye** · 21:00 · unknown · [info](https://whitesquirrelbar.com/event/all-the-above/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

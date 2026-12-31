@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-12",
+ "count": 6,
+ "shows": [
+  {
+   "id": "d1824b33a346",
+   "headliner": "DL4",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every other Tuesday",
+   "source": "https://whitesquirrelbar.com/event/dl4-2/",
+   "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
+  },
+  {
+   "id": "e863f6596ca1",
+   "headliner": "Worker’s Playtime",
+   "openers": [
+    "Mikkel’s Birthday Show"
+   ],
+   "date": "2027-01-12",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "be80bece1815",
+   "headliner": "Celtic Junction Round Table",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "18:30",
+   "venue": "Celtic Junction",
+   "venue_slug": "celtic-junction",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every second Tuesday",
+   "price": "Free",
+   "is_free": true,
+   "source": "https://celticjunction.org/classes/round-table-2027/2027-01-12-1830/"
+  },
+  {
+   "id": "3c1efa5c478e",
+   "headliner": "Toronzo Cannon",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$30.62+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/event/toronzo-cannon-jan12-2027/",
+   "spotify": "https://open.spotify.com/artist/0zqygsU5SAxzfK5hop7As6"
+  },
+  {
+   "id": "91bbe75a3464",
+   "headliner": "MN Guitar Society Monthly FREE Concert – World Music and Jazz Masters",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "price": "FREE Concert",
+   "is_free": true,
+   "source": "https://metronomebrewery.com/live-music/mn-guitar-society-monthly-free-concert-world-music-and-jazz-masters/"
+  },
+  {
+   "id": "f26baacd8812",
+   "headliner": "The Bite",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-13",
+   "source": "https://whitesquirrelbar.com/event/the-bite/"
+  }
+ ]
+}

@@ -1,25 +1,37 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Heart of the City",
  "city": "Anoka",
- "count": 1,
+ "count": 2,
  "shows": [
   {
-   "id": "e0733112f36a",
-   "headliner": "Heart of the City Band at All Nations Christian Assembly",
+   "id": "ccf3258de822",
+   "headliner": "Hornucopia - Tribute to Classic Horn Rock Greats",
    "openers": [],
-   "date": "2026-11-15",
-   "start_time": "10:30",
+   "date": "2027-01-08",
+   "start_time": "19:00",
    "venue": "Heart of the City",
    "venue_slug": "heart-of-the-city",
    "city": "Anoka",
    "genre": "unknown",
-   "source": "https://heartofthecity.org/go/events/6795320?feature_id=480644&occurrence_id=786449291&popup=1"
+   "source": "https://heartofthecity.org/go/events/6814068?feature_id=480644&occurrence_id=788396026&popup=1"
+  },
+  {
+   "id": "ef4f7c5f7fb6",
+   "headliner": "Ryan Stevenson and Presence Music",
+   "openers": [],
+   "date": "2027-01-16",
+   "start_time": "19:00",
+   "venue": "Heart of the City",
+   "venue_slug": "heart-of-the-city",
+   "city": "Anoka",
+   "genre": "unknown",
+   "source": "https://heartofthecity.org/go/events/6825175?feature_id=480644&occurrence_id=789689280&popup=1"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
@@ -10,106 +10,12 @@
  "count": 41,
  "shows": [
   {
-   "id": "404231bf5dc9",
-   "headliner": "Robert Wilkinson",
-   "openers": [],
-   "date": "2026-11-15",
-   "start_time": "15:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/RobertWilkinsonMusic?mibextid=wwXIfr&mibextid=wwXIfr",
-   "spotify": "https://open.spotify.com/artist/3EsE6uFEqJlhl8X3Zh7T1o"
-  },
-  {
-   "id": "b7936dd444bd",
-   "headliner": "Switchyard",
-   "openers": [],
-   "date": "2026-11-15",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt",
-   "spotify": "https://open.spotify.com/artist/14JC7ZFTnM4tbOOBiXhIjZ"
-  },
-  {
-   "id": "49c8df78208d",
-   "headliner": "eleven degenerates",
-   "openers": [],
-   "date": "2026-11-15",
-   "start_time": "22:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "d06839eee5b8",
-   "headliner": "“Womenfolk Presents”",
-   "openers": [
-    "Wren + Wilde"
-   ],
-   "date": "2026-11-16",
-   "start_time": "18:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "fccb0dc842f6",
-   "headliner": "Roe Family Singers",
-   "openers": [],
-   "date": "2026-11-16",
-   "start_time": "20:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
-   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
-  },
-  {
-   "id": "969f60edfd84",
-   "headliner": "Worker’s Playtime",
-   "openers": [
-    "David Huckfelt"
-   ],
-   "date": "2026-11-17",
-   "start_time": "18:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/david_huckfelt?srtk=ZHhjdWJrd2F1em5y"
-  },
-  {
-   "id": "c64aa6deb99d",
-   "headliner": "Cold Sweat",
-   "openers": [
-    "The Lavender Project+",
-    "Conor Lee"
-   ],
-   "date": "2026-11-17",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/coldsweatnd?stkn=aWpsbmc1M2F3c3Fq"
-  },
-  {
-   "id": "44d9ff4e84e5",
+   "id": "b561d4e642e7",
    "headliner": "Harold’s House Party on KFAI",
    "openers": [
-    "Connor McRae Trio"
+    "Mumblin’ Drew’s Old Fangled Orchestrators"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-30",
    "start_time": "19:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -118,308 +24,70 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
-   "id": "4111b4338a25",
-   "headliner": "The Blues Shifters",
+   "id": "84ed0ee7d089",
+   "headliner": "Lenz and Frenz",
    "openers": [],
-   "date": "2026-11-18",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "jazz/blues",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "eaece244f0a0",
-   "headliner": "Cross Pollination",
-   "openers": [
-    "Boudin Blanc",
-    "Hunny Bear"
-   ],
-   "date": "2026-11-19",
+   "date": "2026-12-30",
    "start_time": "21:30",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.instagram.com/boudinblancband?obrf=MTl5NnZrNnpndDU4bQ=="
+   "hidden_category": "residency",
+   "recurrence": "monthly on Wednesday",
+   "source": "https://www.facebook.com/pages/Lenz-and-Frenz/1515949742024571"
   },
   {
-   "id": "48f15e2922cc",
-   "headliner": "Grim Lot",
+   "id": "2479c95fc37e",
+   "headliner": "The Crimson Boys",
    "openers": [
-    "Battery Eyes",
-    "The Anesthetics"
+    "Jawkneevee",
+    "Lazy Scorsese"
    ],
-   "date": "2026-11-20",
-   "start_time": "22:00",
+   "date": "2026-12-31",
+   "start_time": "21:30",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
-   "genre": "metal/punk",
-   "source": "https://www.instagram.com/grim_lot?vrfl=MWJ1cDE3Z2p1ODJveg==",
-   "spotify": "https://open.spotify.com/artist/4PxeGPLqJf7QF6HBrQnvBV"
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thecrimsonboys?vrfl=YXRmeHJsMHpqeXI5",
+   "spotify": "https://open.spotify.com/artist/7nxEXf8TW2XAsCea5R0RKp"
   },
   {
-   "id": "44cb5b1d4355",
-   "headliner": "Noslo",
+   "id": "192104a230bc",
+   "headliner": "Piss",
    "openers": [
-    "Fever Field"
+    "Wish Wash",
+    "Safety Knife"
    ],
-   "date": "2026-11-21",
+   "date": "2027-01-01",
    "start_time": "22:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.instagram.com/whatsnoslo?igsi=ZHkycWxhNmVwdzZu",
-   "spotify": "https://open.spotify.com/artist/35SsCmBu7KeK9n04BjdgPm"
+   "source": "https://www.instagram.com/pisswithstyle?vrfl=MW11M2V4Mml2b3c5NA=="
   },
   {
-   "id": "9cf6f1e91b2f",
-   "headliner": "Gabriella Sweet",
-   "openers": [],
-   "date": "2026-11-22",
-   "start_time": "15:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "18ef75c2f0d2",
-   "headliner": "The Real Chuck NORAD",
-   "openers": [],
-   "date": "2026-11-22",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==",
-   "spotify": "https://open.spotify.com/artist/4MFh9xgWFLrVEFSt18J7MV"
-  },
-  {
-   "id": "4da280090ed4",
-   "headliner": "HonkyTonk Ranch",
-   "openers": [],
-   "date": "2026-11-23",
-   "start_time": "18:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d"
-  },
-  {
-   "id": "df4fcacee0a1",
-   "headliner": "Roe Family Singers",
-   "openers": [],
-   "date": "2026-11-23",
-   "start_time": "20:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
-   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
-  },
-  {
-   "id": "2649199b4252",
-   "headliner": "Worker’s Playtime",
+   "id": "e65a8c6fa06e",
+   "headliner": "Chongo Murdertrout",
    "openers": [
-    "Steve Brantseg"
+    "Ryan Traster",
+    "Danny Morrison"
    ],
-   "date": "2026-11-24",
-   "start_time": "18:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "e3d6b192b3ce",
-   "headliner": "Cold Sweat",
-   "openers": [
-    "GR3G",
-    "Socktopus"
-   ],
-   "date": "2026-11-24",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/coldsweatnd?stkn=aWpsbmc1M2F3c3Fq"
-  },
-  {
-   "id": "ece83d1dcf13",
-   "headliner": "Harold’s House Party on KFAI",
-   "openers": [
-    "Nikki Matteso & Rich Rue + Friends"
-   ],
-   "date": "2026-11-25",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/profile.php?id=100063582730118"
-  },
-  {
-   "id": "66403db67c9c",
-   "headliner": "Tramps Like Us",
-   "openers": [],
-   "date": "2026-11-25",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "source": "https://www.facebook.com/share/1DGK46pfdM/?mibextid=wwXIfr",
-   "spotify": "https://open.spotify.com/artist/5xSNix7cBLfw6Zv4rRFt7W"
-  },
-  {
-   "id": "ecc9373eef51",
-   "headliner": "331 Club Rave Night!",
-   "openers": [
-    "Moonlight Affair",
-    "Hennepin County Disco Authority"
-   ],
-   "date": "2026-11-28",
-   "start_time": "22:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "electronic",
-   "hidden_category": "dj_night",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "7fcaecee8ae0",
-   "headliner": "Tom Feldmann",
-   "openers": [],
-   "date": "2026-11-29",
-   "start_time": "15:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/playcountryblues?mdxt=MThvYTF0aXBvaTV2OQ==",
-   "spotify": "https://open.spotify.com/artist/75gvrQbCyMQ5J6CmPnQIQE"
-  },
-  {
-   "id": "4767af2a2a9b",
-   "headliner": "Becky Kapell and The Fat",
-   "openers": [
-    "6"
-   ],
-   "date": "2026-11-29",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/share/1D8SsoKp6Z/?mibextid=wwXIfr"
-  },
-  {
-   "id": "b77c78941485",
-   "headliner": "Roe Family Singers",
-   "openers": [],
-   "date": "2026-11-30",
-   "start_time": "20:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
-   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
-  },
-  {
-   "id": "855b48883b0d",
-   "headliner": "Worker’s Playtime",
-   "openers": [],
-   "date": "2026-12-01",
-   "start_time": "18:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "984c0ed665c2",
-   "headliner": "JoJo Green",
-   "openers": [
-    "Sweet Tease"
-   ],
-   "date": "2026-12-01",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5",
-   "spotify": "https://open.spotify.com/artist/2HeddibS8LprRJRLeZpzTG"
-  },
-  {
-   "id": "b2078a76ef6d",
-   "headliner": "Harold’s House Party on KFAI",
-   "openers": [
-    "Heat Dome"
-   ],
-   "date": "2026-12-02",
-   "start_time": "19:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://www.facebook.com/profile.php?id=100063582730118"
-  },
-  {
-   "id": "04d09f9da662",
-   "headliner": "Northeast Invitational",
-   "openers": [],
-   "date": "2026-12-03",
-   "start_time": "21:30",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "unknown",
-   "source": "https://331club.com/"
-  },
-  {
-   "id": "628c3ebbd355",
-   "headliner": "Mississippi Mosaic",
-   "openers": [],
-   "date": "2026-12-04",
+   "date": "2027-01-02",
    "start_time": "22:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.instagram.com/mississippi_mosaic?stkn=MW1jMWRoc21nemp3eQ=="
+   "source": "https://www.instagram.com/chongo_murdertrout?stkn=YnhnNWU1MjdiYnV4"
   },
   {
-   "id": "0e2fa757a465",
-   "headliner": "Lords of the Universe",
-   "openers": [],
-   "date": "2026-12-05",
-   "start_time": "22:00",
-   "venue": "331 Club",
-   "venue_slug": "331-club",
-   "city": "Minneapolis",
-   "genre": "rock/indie",
-   "source": "https://www.instagram.com/lordsoftheuniverse_mn?stkn=a2JhOWtiaWN2ZXFw",
-   "spotify": "https://open.spotify.com/artist/6rrP4pJPit5nxaTYOD1S0z"
-  },
-  {
-   "id": "bdca3313da47",
+   "id": "e936b416bf02",
    "headliner": "Corpse Reviver",
    "openers": [],
-   "date": "2026-12-06",
+   "date": "2027-01-03",
    "start_time": "15:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -429,10 +97,10 @@
    "spotify": "https://open.spotify.com/artist/6bACpsWWEk8ugKQ162Vqyu"
   },
   {
-   "id": "fb76c85ff1c5",
+   "id": "603a5b9f055d",
    "headliner": "Brass Messengers",
    "openers": [],
-   "date": "2026-12-06",
+   "date": "2027-01-03",
    "start_time": "19:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -441,10 +109,10 @@
    "source": "https://www.facebook.com/profile.php?id=100063684781557&mibextid=LQQJ4d"
   },
   {
-   "id": "472e26e6d953",
+   "id": "690ad8963134",
    "headliner": "Soul Trouvère",
    "openers": [],
-   "date": "2026-12-07",
+   "date": "2027-01-04",
    "start_time": "18:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -453,10 +121,10 @@
    "source": "https://www.facebook.com/share/1AFhiYvk34/?mibextid=wwXIfr"
   },
   {
-   "id": "dad947a4493a",
+   "id": "8055998deab7",
    "headliner": "Roe Family Singers",
    "openers": [],
-   "date": "2026-12-07",
+   "date": "2027-01-04",
    "start_time": "20:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -466,10 +134,12 @@
    "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
   },
   {
-   "id": "65f5dcdce8c0",
+   "id": "10222733ee5a",
    "headliner": "Worker’s Playtime",
-   "openers": [],
-   "date": "2026-12-08",
+   "openers": [
+    "Steve Brantseg"
+   ],
+   "date": "2027-01-05",
    "start_time": "18:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -478,27 +148,31 @@
    "source": "https://331club.com/"
   },
   {
-   "id": "90b779e07e63",
-   "headliner": "JoJo Green",
+   "id": "821623a1ccf8",
+   "headliner": "Red Eye Ruby",
    "openers": [
-    "Uff-Da"
+    "Sawtooth Witch",
+    "Caley Factoria",
+    "l and Friends"
    ],
-   "date": "2026-12-08",
-   "start_time": "21:30",
+   "date": "2027-01-05",
+   "start_time": "21:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.instagram.com/jojogreenmusic?stkn=M2hqeHMzbWo4azc5",
-   "spotify": "https://open.spotify.com/artist/2HeddibS8LprRJRLeZpzTG"
+   "hidden_category": "residency",
+   "recurrence": "every Tuesday",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
   },
   {
-   "id": "92fe7895ee41",
+   "id": "7700e53b44cf",
    "headliner": "Harold’s House Party on KFAI",
    "openers": [
-    "The Pistol Whippin’ Party Penguins"
+    "Luke Callen"
    ],
-   "date": "2026-12-09",
+   "date": "2027-01-06",
    "start_time": "19:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
@@ -507,55 +181,396 @@
    "source": "https://www.facebook.com/profile.php?id=100063582730118"
   },
   {
-   "id": "715769111cd8",
-   "headliner": "John Magnuson Trio+",
+   "id": "cc12247b74b4",
+   "headliner": "Northeast Invitational",
    "openers": [],
-   "date": "2026-12-09",
+   "date": "2027-01-07",
    "start_time": "21:30",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
-   "genre": "jazz/blues",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every first Thursday",
    "source": "https://331club.com/"
   },
   {
-   "id": "2f57f3c42819",
-   "headliner": "Dumpster Juice",
+   "id": "d043ca3a476a",
+   "headliner": "The Cameras",
    "openers": [
-    "Raspberry Tart",
-    "Gills"
+    "Hunny Bear",
+    "Joan of Profile"
    ],
-   "date": "2026-12-10",
+   "date": "2027-01-08",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/the_cameras_music?cplk=cXl5MHk0eHFpbTl1",
+   "spotify": "https://open.spotify.com/artist/1yMj8Yko10OKn2QJ5Jxas8"
+  },
+  {
+   "id": "d10acc5e942b",
+   "headliner": "Mike Gunther & the Total Crapshoot",
+   "openers": [
+    "Chemistry Set",
+    "Meg Ashling"
+   ],
+   "date": "2027-01-09",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/share/1HhHJ8Z31M/?mibextid=wwXIfr"
+  },
+  {
+   "id": "01c1fb228c6b",
+   "headliner": "Dr. Sketchy’s Anti-Art School",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "14:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every second Sunday",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "30b9a17809e1",
+   "headliner": "Emmy Woods and friends",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every second Sunday",
+   "source": "https://www.facebook.com/profile.php?id=100090071273380&mibextid=7cd5pb"
+  },
+  {
+   "id": "3797bf439df2",
+   "headliner": "The Get-Up Mondays",
+   "openers": [],
+   "date": "2027-01-11",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.instagram.com/thegetupmondays?cplk=bXN1c2diYjEyN2Zu",
+   "spotify": "https://open.spotify.com/artist/66peCpRR9BsiBFnLg8yOJr"
+  },
+  {
+   "id": "1ad97da150aa",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-11",
+   "start_time": "20:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
+   "id": "e863f6596ca1",
+   "headliner": "Worker’s Playtime",
+   "openers": [
+    "Mikkel’s Birthday Show"
+   ],
+   "date": "2027-01-12",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "cfef96311144",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Tom Pevear"
+   ],
+   "date": "2027-01-13",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "cd252cfaf8d4",
+   "headliner": "Tin Can Telephone",
+   "openers": [],
+   "date": "2027-01-13",
    "start_time": "21:30",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.facebook.com/share/1Kkw9x5Rwt/?mibextid=wwXIfr"
+   "source": "https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr"
   },
   {
-   "id": "1ad1fa3367a2",
-   "headliner": "Social Cues",
+   "id": "14736e4c2187",
+   "headliner": "The Daily Norm",
    "openers": [],
-   "date": "2026-12-11",
+   "date": "2027-01-14",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thedailynorm1586?xtok=MXY0YnN2aWE0Mnp4Yg==",
+   "spotify": "https://open.spotify.com/artist/0BFq7UBq3Nqz3AlBTpRhCE"
+  },
+  {
+   "id": "8a96769fcdbd",
+   "headliner": "10:00pm",
+   "openers": [],
+   "date": "2027-01-15",
+   "start_time": null,
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "e38d036bab1f",
+   "headliner": "The Del-Viles",
+   "openers": [
+    "Robyn Jamner",
+    "Gill Weather"
+   ],
+   "date": "2027-01-16",
    "start_time": "22:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
    "genre": "unknown",
-   "source": "https://www.instagram.com/socialcues.music?stkn=MWkwYzU0cHprY2Y5bg=="
+   "source": "https://www.instagram.com/thedelviles?vrfl=MWRscTRmNnczYmt3eA=="
   },
   {
-   "id": "0a36f4056b84",
-   "headliner": "Holiday Sing A Long 2026",
+   "id": "ad4f636537f9",
+   "headliner": "Robert Wilkinson",
    "openers": [],
-   "date": "2026-12-12",
+   "date": "2027-01-17",
+   "start_time": "15:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/RobertWilkinsonMusic?mibextid=wwXIfr&mibextid=wwXIfr",
+   "spotify": "https://open.spotify.com/artist/3EsE6uFEqJlhl8X3Zh7T1o"
+  },
+  {
+   "id": "4475eee5c8b2",
+   "headliner": "Switchyard",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/switchyard.band.mpls?igsh=eTJ6OTk2eXVubHZt",
+   "spotify": "https://open.spotify.com/artist/14JC7ZFTnM4tbOOBiXhIjZ"
+  },
+  {
+   "id": "17190a90791b",
+   "headliner": "eleven degenerates",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "22:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "f7805cf900a1",
+   "headliner": "“Womenfolk Presents”",
+   "openers": [
+    "Andrea Lynn"
+   ],
+   "date": "2027-01-18",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.instagram.com/andrealynmusic?evlk=eTVrNzFqN2cyaWFv"
+  },
+  {
+   "id": "2fc724a7d6a9",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "20:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
+   "id": "4e96c844824e",
+   "headliner": "Worker’s Playtime",
+   "openers": [
+    "Jeff Ray"
+   ],
+   "date": "2027-01-19",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/jeffraymusic1?knvt=MW1oNDhtZjdlZWhzdQ=="
+  },
+  {
+   "id": "48c7bcf9077a",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Tony Cuchetti"
+   ],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "360462767391",
+   "headliner": "The Matt Arthur Contraption",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/themattarthurcontraption?exln=MTVsMTN5MGw1a3dlOQ=="
+  },
+  {
+   "id": "09a9479a2da8",
+   "headliner": "Cross Pollination",
+   "openers": [
+    "Knife Emoj"
+   ],
+   "date": "2027-01-21",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/knifeemojiband?igsh=eDRteWM2aGx4Zmx5"
+  },
+  {
+   "id": "936b0cad4482",
+   "headliner": "Lettters",
+   "openers": [
+    "Deletist",
+    "The Mizar 5"
+   ],
+   "date": "2027-01-22",
    "start_time": "22:00",
    "venue": "331 Club",
    "venue_slug": "331-club",
    "city": "Minneapolis",
-   "genre": "pop",
-   "source": "https://331club.com/"
+   "genre": "unknown",
+   "source": "https://www.instagram.com/letttersmusic?srtk=cDlqd3JmYjJzcmY0"
+  },
+  {
+   "id": "15ee7aa3ee0c",
+   "headliner": "ditch pigeon",
+   "openers": [
+    "ShugE",
+    "Mississippi ïMosaic"
+   ],
+   "date": "2027-01-23",
+   "start_time": "22:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "source": "https://www.instagram.com/ditchpigeon?psln=cjEwMG9lY2U5cjl3"
+  },
+  {
+   "id": "bde8c612d89a",
+   "headliner": "The Beautiful Buffalo Dreamers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "15:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thebeautifulbuffalodreamers?gwpx=OW0xMHlodXVhZHA5"
+  },
+  {
+   "id": "251991a750d3",
+   "headliner": "The Real Chuck NORAD",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==",
+   "spotify": "https://open.spotify.com/artist/4MFh9xgWFLrVEFSt18J7MV"
+  },
+  {
+   "id": "a2c11ab9b598",
+   "headliner": "HonkyTonk Ranch",
+   "openers": [],
+   "date": "2027-01-25",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/profile.php?id=100094683949311&mibextid=LQQJ4d"
+  },
+  {
+   "id": "87fdac9357d5",
+   "headliner": "Roe Family Singers",
+   "openers": [],
+   "date": "2027-01-25",
+   "start_time": "20:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "source": "https://www.facebook.com/roefamilysingers/?fref=ts",
+   "spotify": "https://open.spotify.com/artist/4ZfMRIzLzK9OOGtr6m1TYm"
+  },
+  {
+   "id": "f95f6119c7a9",
+   "headliner": "9:00pmWorker’s Playtime",
+   "openers": [
+    "mike munson"
+   ],
+   "date": "2027-01-26",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg=="
   }
  ]
 }

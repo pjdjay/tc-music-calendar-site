@@ -1,91 +1,78 @@
 # Pilllar Forum (Minneapolis): upcoming shows
 
-22 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+18 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Sunday, November 15, 2026
+## Wednesday, December 30, 2026
 
-- **93Feetofsmoke w/ Fats'e, polearm, Meezy** · 18:30 · hip-hop/R&B · Advance $15 Day of Show $20 · [info](https://www.pilllar.com/collections/tickets/products/music-93feetofsmoke-11-15-2026)
+- **A New Years Eve Eve Evening** · 18:30 · unknown · Advance $15 Day of Show $5-20 · [info](https://www.pilllar.com/collections/tickets/products/music-a-new-years-eve-eve-evening-12-30-2026)
 
-## Monday, November 16, 2026
+## Thursday, December 31, 2026
 
-- **Sick Eagle** · 18:30 · rock/indie · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-sick-eagle-11-16-2026)
+- **Twin Peaks The Return** · 18:30 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-peephole-presents-twin-peaks-the-return-12-31-2026)
 
-## Tuesday, November 17, 2026
+## Friday, January 1, 2027
 
-- **Dogs On Shady Lane** · 19:00 · rock/indie · Advance $15 Day of Show $20 · [info](https://www.pilllar.com/collections/tickets/products/music-dogs-on-shady-lane-11-17-2026) [spotify](https://open.spotify.com/artist/3knt52q5hbmRnHDzllw8qO)
+- **Elijah** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-elijah-1-1-2027) [spotify](https://open.spotify.com/artist/2khsUR01VIAut0HXZUh5Gy)
 
-## Wednesday, November 18, 2026
+## Saturday, January 2, 2027
 
-- **Volk** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-volk-11-18-2026) [spotify](https://open.spotify.com/artist/7DC7DTFiH8DZXydAIOgABV)
+- **Happy 2 Year** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-happy-2-year-1-2-2027)
 
-## Thursday, November 19, 2026
+## Tuesday, January 5, 2027
 
-- **Maria And The Coins** · 18:30 · rock/indie · Advance $18 Day of Show $20 · [info](https://www.pilllar.com/collections/tickets/products/music-maria-and-the-coins-11-19-2026) [spotify](https://open.spotify.com/artist/2W0nmsVAw83oDzN3PpAzKi)
+- **Ira** · 06:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-ira-1-5-2027)
 
-## Friday, November 20, 2026
+## Wednesday, January 6, 2027
 
-- **Girl Town** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-girl-town-11-20-2026) [spotify](https://open.spotify.com/artist/47UlxSSWuMOvrsa68pH57Q)
+- **Tip Culture** · 18:30 · unknown · Advance $12 Day of Show $15 · [info](https://www.pilllar.com/collections/tickets/products/music-tip-culture-1-6-2027)
 
-## Saturday, November 21, 2026
+## Thursday, January 7, 2027
 
-- **Agony In The Living Room** · 19:30 · rock/indie · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-agony-in-the-living-room-11-21-2026) [spotify](https://open.spotify.com/artist/3cjjtlX68PEXM8NKRzX3Fi)
+- **Living Bloom** · 18:30 · unknown · Advance $12 Day of Show $15 · [info](https://www.pilllar.com/collections/tickets/products/music-living-bloom-1-7-2027)
 
-## Monday, November 23, 2026
+## Friday, January 8, 2027
 
-- **Hurtquake** · 18:30 · metal/punk · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-hurtquake-11-23-2026)
+- **Scallion Crew** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-scallion-crew-1-8-2027)
 
-## Tuesday, November 24, 2026
+## Saturday, January 9, 2027
 
-- **Knife Emoji** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-knife-emoji-11-24-2026) [spotify](https://open.spotify.com/artist/57ygb9sWpLedVl2jpdKKcb)
+- **Twin Level Events** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-twin-level-events-1-9-2027)
 
-## Wednesday, November 25, 2026
+## Sunday, January 10, 2027
 
-- **GMO** · 19:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-gmo-11-25-2026)
+- **Abstentions** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-abstentions-1-10-2027)
 
-## Friday, November 27, 2026
+## Wednesday, January 13, 2027
 
-- **Finick** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-finick-11-27-2026) [spotify](https://open.spotify.com/artist/7EQCItrLxgLASVvQuhgn0I)
+- **They Dead w/ Battery Eyes, Tender Comrade** · 18:30 · rock/indie · Advance $10 Day of Show $12 · [tickets](https://www.pilllar.com/collections/tickets/products/music-they-dead-1-13-2027) [info](https://www.pilllar.com/collections/tickets/products/music-they-dead-1-13-2027) [spotify](https://open.spotify.com/artist/7AibnKmSqPHRnP8L67H3nd)
 
-## Saturday, November 28, 2026
+## Thursday, January 14, 2027
 
-- **Storm Coffee** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-storm-coffee-11-28-2026) [spotify](https://open.spotify.com/artist/4juJVZBqM3wW25HiE6epYr)
+- **Iris Blue** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-iris-blue-1-14-2027)
 
-## Sunday, November 29, 2026
+## Friday, January 15, 2027
 
-- **Lovergirl** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-lovergirl-11-29-2026) [spotify](https://open.spotify.com/artist/2WvAJDzf2S3rPxPtL4EBKQ)
+- **Lyles Tree** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-lyles-tree-1-15-2027) [spotify](https://open.spotify.com/artist/2s9mHGmMIES3mXuUWkr36w)
 
-## Monday, November 30, 2026
+## Saturday, January 16, 2027
 
-- **Beulah Rue** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-beulah-rue-11-30-2026) [spotify](https://open.spotify.com/artist/265IuQAc01pAGfLDUTsBzb)
+- **Shuge** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-shuge-1-16-2027) [spotify](https://open.spotify.com/artist/6K0YGX255v474682p6eZnf)
 
-## Wednesday, December 2, 2026
+## Sunday, January 17, 2027
 
-- **Cains Co** · 18:00 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-cains-co-12-2-2026)
+- **January Heat Wave** · 18:00 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-january-heat-wave-1-17-2027)
 
-## Thursday, December 3, 2026
+## Tuesday, January 19, 2027
 
-- **Overbyte** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-overbyte-12-3-2026)
+- **Radical Blasphemy** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-radical-blasphemy-1-19-2027)
 
-## Friday, December 4, 2026
+## Wednesday, January 20, 2027
 
-- **My Kid Banana** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-my-kid-banana-12-4-2026) [spotify](https://open.spotify.com/artist/1tWdWRfAv8Zgf65bHMbwVv)
+- **Booster Pack** · 18:30 · unknown · Advance $12 Day of Show $15 · [info](https://www.pilllar.com/collections/tickets/products/music-booster-pack-1-20-2027)
 
-## Sunday, December 6, 2026
+## Saturday, January 23, 2027
 
-- **Skwhirl** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-skwhirl-12-6-2026)
-
-## Thursday, December 10, 2026
-
-- **Time Room w/ Rat Tally, Bathtub Cig** · 18:00 · unknown · [info](https://www.songkick.com/concerts/43494930-time-room-at-pilllar-forum-cafe-and-commodities?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/59l4L9BwsiVjYRmxCHw7Wn)
-- **Rat Tally** · 18:30 · unknown · Advance $10 Day of Show $12 · [info](https://www.pilllar.com/collections/tickets/products/music-rat-tally-12-10-2026) [spotify](https://open.spotify.com/artist/7kLaLiBdbGiIC6jYwcpZbb)
-
-## Friday, December 11, 2026
-
-- **Music Gully Boys12 11 2026** · 20:00 · unknown · Advance $20 Day of Show $25 · [info](https://www.pilllar.com/collections/tickets/products/music-gully-boys12-11-2026)
-
-## Saturday, December 12, 2026
-
-- **Cindy Lawson** · 19:00 · unknown · [info](https://www.pilllar.com/collections/tickets/products/music-cindy-lawson-12-12-2026)
+- **The Common Place** · 19:00 · unknown · Advance $15 Day of Show $17 · [info](https://www.pilllar.com/collections/tickets/products/music-the-common-place-1-23-2027) [spotify](https://open.spotify.com/artist/28yDeK3g1zxEV0hM7WXcc2)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

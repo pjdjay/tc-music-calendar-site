@@ -1,46 +1,14 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Fitzgerald Theater",
  "city": "St. Paul",
- "count": 5,
+ "count": 15,
  "shows": [
-  {
-   "id": "6ca8d16243fa",
-   "headliner": "Tell Me Lies — A Tribute to Fleetwood Mac",
-   "openers": [],
-   "date": "2026-11-15",
-   "start_time": "20:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1556166/tell-me-lies-a-tribute-to-fleetwood-mac-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2026-11-tell-me-lies-a-tribute-to-fleetwood-mac/"
-  },
-  {
-   "id": "4d645405be7f",
-   "headliner": "The 47th Annual John Lennon Tribute",
-   "openers": [
-    "Curtiss A with a little help from his friends"
-   ],
-   "date": "2026-12-08",
-   "start_time": "20:00",
-   "venue": "Fitzgerald Theater",
-   "venue_slug": "fitzgerald-theater",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "doors_time": "19:00",
-   "age": "all_ages",
-   "tickets": "https://www.axs.com/events/1617099/the-47th-annual-john-lennon-tribute-tickets?skin=fitzgeraldtheater",
-   "source": "https://first-avenue.com/event/2026-12-john-lennon-tribute/"
-  },
   {
    "id": "c422a4cba444",
    "headliner": "Happy Birthday Janis ⏤ The Final Celebration ⏤ A Tribute to the Life and Music of Janis Joplin",
@@ -57,8 +25,8 @@
    "source": "https://first-avenue.com/event/2027-01-happy-birthday-janis/"
   },
   {
-   "id": "6e8fd477cf5a",
-   "headliner": "The 22nd Annual The Last Waltz Tribute",
+   "id": "26a815765374",
+   "headliner": "The Last Waltz Tribute",
    "openers": [
     "Big Pink with The Northside Horns with The Belfast Cowboys"
    ],
@@ -72,6 +40,21 @@
    "age": "all_ages",
    "tickets": "https://www.axs.com/events/1664469/the-22nd-annual-the-last-waltz-tribute-tickets?skin=fitzgeraldtheater",
    "source": "https://first-avenue.com/event/2027-01-last-waltz-tribute/"
+  },
+  {
+   "id": "6fb4a9d61ae0",
+   "headliner": "Zauk Modern Qawwali Music",
+   "openers": [],
+   "date": "2027-01-30",
+   "start_time": "19:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1722464/zauk-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-01-zauk/"
   },
   {
    "id": "dbe243f7bd79",
@@ -91,6 +74,174 @@
    "tickets": "https://www.axs.com/events/1645249/richard-thompson-band-tickets?skin=fitzgeraldtheater",
    "source": "https://first-avenue.com/event/2027-02-richard-thompson-band/",
    "spotify": "https://open.spotify.com/artist/5w75MoT8FfcGOMgjgrj1cz"
+  },
+  {
+   "id": "1748fa158e2b",
+   "headliner": "Doc Meets World",
+   "openers": [],
+   "date": "2027-02-11",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1722309/doc-meets-world-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-doc-meets-world/"
+  },
+  {
+   "id": "8884164fa9d0",
+   "headliner": "Whitney Cummings",
+   "openers": [],
+   "date": "2027-02-19",
+   "start_time": "19:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1704262/whitney-cummings-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-whitney-cummings/",
+   "spotify": "https://open.spotify.com/artist/5nrXNyP5XC1DIgN1CPycmy"
+  },
+  {
+   "id": "76ce080108d1",
+   "headliner": "Leslie Jones",
+   "openers": [],
+   "date": "2027-02-20",
+   "start_time": "19:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1688933/leslie-jones-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-leslie-jones/",
+   "spotify": "https://open.spotify.com/artist/1HI4icFXjRwDcQnUpnLVPJ"
+  },
+  {
+   "id": "9263d6a05b24",
+   "headliner": "Blues Festival 2027 @ Fitzgerald Theater",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-02-26",
+   "source": "https://www.songkick.com/festivals/35296-blues/id/43462494-blues-festival-2027?utm_medium=organic&utm_source=microformat"
+  },
+  {
+   "id": "6c59d6f866ed",
+   "headliner": "The High Kings",
+   "openers": [],
+   "date": "2027-02-25",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1590993/the-high-kings-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-02-the-high-kings/",
+   "spotify": "https://open.spotify.com/artist/6wXjctGBzxkT0ghwfQ8FC0"
+  },
+  {
+   "id": "dfa34bae0fc5",
+   "headliner": "The Irish Tenors",
+   "openers": [],
+   "date": "2027-03-09",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1719080/the-irish-tenors-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-irish-tenors/",
+   "spotify": "https://open.spotify.com/artist/2QehFI9eDvwgtDxEharMPu"
+  },
+  {
+   "id": "e4e66d45de50",
+   "headliner": "The Brothers Allmanac ⏤ 10th Anniversary and Steeling Dan ⏤ 25th Anniversary Two Legendary Bands. Two Milestone Anniversaries.",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1752374/the-brothers-allmanac-10th-anniversary-and-steeling-dan-25th-anniversa-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-brothers-allmanac-and-steeling-dan/"
+  },
+  {
+   "id": "2b30823e4e65",
+   "headliner": "The Man In Black: A Tribute To Johnny Cash",
+   "openers": [],
+   "date": "2027-03-13",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1607997/the-man-in-black-a-tribute-to-johnny-cash-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-man-in-black-johnny-cash-tribute/",
+   "spotify": "https://open.spotify.com/artist/3QGgZsoDp1k9AsZx6oo7Ap"
+  },
+  {
+   "id": "b869aed5ae73",
+   "headliner": "The Man In Black: Tribute To Johnny Cash",
+   "openers": [],
+   "date": "2027-03-13",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-bd"
+  },
+  {
+   "id": "a5544b12370f",
+   "headliner": "Isaac Brock",
+   "openers": [
+    "Kevin Morby"
+   ],
+   "date": "2027-03-23",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/isaac-brock-fitzgerald-theater-20270323",
+   "spotify": "https://open.spotify.com/artist/5wELYBathlnqivJfG5ddWw"
+  },
+  {
+   "id": "3761080773e0",
+   "headliner": "Mr. Brock of Modest Mouse",
+   "openers": [
+    "Kevin Morby (solo)"
+   ],
+   "date": "2027-03-23",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1731194/mr-brock-of-modest-mouse-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-mr-brock-of-modest-mouse/"
   }
  ]
 }

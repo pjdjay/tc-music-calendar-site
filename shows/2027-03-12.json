@@ -1,0 +1,191 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-12",
+ "count": 11,
+ "shows": [
+  {
+   "id": "4871d5ff7824",
+   "headliner": "Mozart’s Linz Symphony",
+   "openers": [
+    "Tabea Zimmermann"
+   ],
+   "date": "2027-03-12",
+   "start_time": null,
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/linz-symphony-tabea-zimmermann/"
+  },
+  {
+   "id": "d433901f3296",
+   "headliner": "Tony Dabas // Voices in My Head Tour",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": null,
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25 Advance / $30 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/O478009fa90e",
+   "source": "https://theparkwaytheater.com/all-events/tony-dabas"
+  },
+  {
+   "id": "ba3856013036",
+   "headliner": "Chris Fleming",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "19:00",
+   "venue": "Pantages Theatre",
+   "venue_slug": "pantages-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43407625-chris-fleming-at-pantages-theatre?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/0Tv92hB86uTWkIjKKKWi2W"
+  },
+  {
+   "id": "40eb357cda34",
+   "headliner": "Yoke Lore",
+   "openers": [
+    "Fists Tour"
+   ],
+   "date": "2027-03-12",
+   "start_time": "19:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1719783/yoke-lore-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-yoke-lore/",
+   "spotify": "https://open.spotify.com/artist/7FU0xCgmSYQEiBeevUqQ4S"
+  },
+  {
+   "id": "bb151f1994a4",
+   "headliner": "Jhené Aiko",
+   "openers": [
+    "Swae Lee",
+    "Karri"
+   ],
+   "date": "2027-03-12",
+   "start_time": "19:30",
+   "venue": "Target Center",
+   "venue_slug": "target-center",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "price": "$63.20",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-minneapolis-minnesota-03-12-2027/event/0600656DD5BD1DD5",
+   "source": "https://www.targetcenter.com/events/detail/jhene-aiko",
+   "spotify": "https://open.spotify.com/artist/5ZS223C6JyBfXasXxrRqOk"
+  },
+  {
+   "id": "81b75215836e",
+   "headliner": "Remi Wolf",
+   "openers": [
+    "Emma Ogier"
+   ],
+   "date": "2027-03-12",
+   "start_time": "19:30",
+   "venue": "Armory",
+   "venue_slug": "armory",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "doors_time": "18:00",
+   "price": "$143.05",
+   "is_free": false,
+   "age": "all_ages",
+   "tickets": "https://www.livenation.com/event/vv1AkZk46GkdN_2lp/remi-wolf-the-mud-tour",
+   "source": "https://first-avenue.com/event/2027-03-remi-wolf/",
+   "spotify": "https://open.spotify.com/artist/0NB5HROxc8dDBXpkIi1v3d"
+  },
+  {
+   "id": "b2f53017a64b",
+   "headliner": "Greensky Bluegrass",
+   "openers": [
+    "Miles Miller"
+   ],
+   "date": "2027-03-12",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1669641/greensky-bluegrass-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-greensky-bluegrass/",
+   "spotify": "https://open.spotify.com/artist/33bzrYoIWLx5uox3y0VtHn"
+  },
+  {
+   "id": "546c1e2cde62",
+   "headliner": "Wasia Project",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "19:30",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1607321/wasia-project-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-wasia-project/",
+   "spotify": "https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0"
+  },
+  {
+   "id": "164086f5aeda",
+   "headliner": "The Strike",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1704421/the-strike-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-03-the-strike/",
+   "spotify": "https://open.spotify.com/artist/6VB4TqEl0yfaF88LYHH4wj"
+  },
+  {
+   "id": "e4e66d45de50",
+   "headliner": "The Brothers Allmanac ⏤ 10th Anniversary and Steeling Dan ⏤ 25th Anniversary Two Legendary Bands. Two Milestone Anniversaries.",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "20:00",
+   "venue": "Fitzgerald Theater",
+   "venue_slug": "fitzgerald-theater",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1752374/the-brothers-allmanac-10th-anniversary-and-steeling-dan-25th-anniversa-tickets?skin=fitzgeraldtheater",
+   "source": "https://first-avenue.com/event/2027-03-the-brothers-allmanac-and-steeling-dan/"
+  },
+  {
+   "id": "a30aa32fd44c",
+   "headliner": "Jay Jurden",
+   "openers": [],
+   "date": "2027-03-12",
+   "start_time": "18:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "status": "postponed",
+   "tickets": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
+   "source": "https://www.livenation.com/event/vv16kZk4IkdZA5567A/jay-jurden",
+   "spotify": "https://open.spotify.com/artist/1W8uQQhHG3AlkZoKn3O36f"
+  }
+ ]
+}

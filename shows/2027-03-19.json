@@ -1,0 +1,71 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-19",
+ "count": 4,
+ "shows": [
+  {
+   "id": "f3610902a907",
+   "headliner": "Matty Chymbor’s 30’s Farewell Tour",
+   "openers": [],
+   "date": "2027-03-19",
+   "start_time": null,
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25 Advance / $30 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/36444620/matty-chymbors-30s-farewell-tour-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/matty-chymbor"
+  },
+  {
+   "id": "8f90fffd1709",
+   "headliner": "Jeff Dunham",
+   "openers": [],
+   "date": "2027-03-19",
+   "start_time": "19:00",
+   "venue": "Orpheum Theatre",
+   "venue_slug": "orpheum-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43441349-jeff-dunham-at-orpheum-theatre?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/6LQTcsnz73GAgqVfdSx09o"
+  },
+  {
+   "id": "2e59e231bab6",
+   "headliner": "Death From Above 1979",
+   "openers": [
+    "Wine Lips"
+   ],
+   "date": "2027-03-19",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-03-death-from-above-1979/",
+   "spotify": "https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj"
+  },
+  {
+   "id": "2b582eda3230",
+   "headliner": "Maddy O'Neal",
+   "openers": [],
+   "date": "2027-03-19",
+   "start_time": "21:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/maddy-oneal-the-loft-at-skyway-theatre-20270319",
+   "spotify": "https://open.spotify.com/artist/2G4VZIbfdmr60dYUB0oIxF"
+  }
+ ]
+}

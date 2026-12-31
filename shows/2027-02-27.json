@@ -1,0 +1,123 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-27",
+ "count": 7,
+ "shows": [
+  {
+   "id": "731d0ed6bbf4",
+   "headliner": "Bethel Music",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "18:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "tickets": "https://www.ticketmaster.com/bethel-music-2027-tour-minneapolis-minnesota-02-27-2027/event/06006557AFFAD16D",
+   "source": "https://www.ticketmaster.com/bethel-music-2027-tour-minneapolis-minnesota-02-27-2027/event/06006557AFFAD16D",
+   "spotify": "https://open.spotify.com/artist/26T4yOaOoFJvUvxR87Y9HO"
+  },
+  {
+   "id": "5e4ad0f038ac",
+   "headliner": "Samara Joy",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "19:00",
+   "venue": "Orchestra Hall",
+   "venue_slug": "orchestra-hall",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
+   "source": "https://www.ticketmaster.com/event/Z7r9jZ1A70bON",
+   "spotify": "https://open.spotify.com/artist/5LkbTSqXfMBjFSGi9LOGjq"
+  },
+  {
+   "id": "c02aa9f7487a",
+   "headliner": "Jimbo's \"Joan! Can We Laugh?!\" Tour (A Parody)",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$35 Advance / $40 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/85758500/jimbos-joancan-we-laughtour-a-parody-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/jimbo-the-drag-clown"
+  },
+  {
+   "id": "13566bd0c7db",
+   "headliner": "Rare Americans",
+   "openers": [
+    "Naethan Apollo"
+   ],
+   "date": "2027-02-27",
+   "start_time": "19:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1639587/rare-americans-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-rare-americans/",
+   "spotify": "https://open.spotify.com/artist/0e5Rda7VQAY786739xp0Jt"
+  },
+  {
+   "id": "595da884951a",
+   "headliner": "Hippo Campus",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1746792/hippo-campus-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-02-hippo-campus-sat/",
+   "spotify": "https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A"
+  },
+  {
+   "id": "45b43c3ef4b7",
+   "headliner": "Vansire",
+   "openers": [
+    "Babehoven"
+   ],
+   "date": "2027-02-27",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1540153/vansire-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-vansire/",
+   "spotify": "https://open.spotify.com/artist/6ft7JnxMyZhp7N52qzHymY"
+  },
+  {
+   "id": "2a8005be483d",
+   "headliner": "Hot in Herre: 2000s Dance Party",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "21:00",
+   "venue": "First Avenue",
+   "venue_slug": "first-avenue",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "doors_time": "21:00",
+   "hidden_category": "dj_night",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1737210/hot-in-herre-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-hot-in-herre/"
+  }
+ ]
+}

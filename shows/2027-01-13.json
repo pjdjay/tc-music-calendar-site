@@ -1,0 +1,136 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-13",
+ "count": 8,
+ "shows": [
+  {
+   "id": "8a5c6d154c3d",
+   "headliner": "Molly Maher",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/molly-maher-4/",
+   "spotify": "https://open.spotify.com/artist/4jHxwQTvQrNjyAnaIsWwtE"
+  },
+  {
+   "id": "369c5b74decf",
+   "headliner": "They Dead",
+   "openers": [
+    "Battery Eyes",
+    "Tender Comrade"
+   ],
+   "date": "2027-01-13",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "doors_time": "18:00",
+   "price": "Advance $10 Day of Show $12",
+   "is_free": false,
+   "tickets": "https://www.pilllar.com/collections/tickets/products/music-they-dead-1-13-2027",
+   "source": "https://www.pilllar.com/collections/tickets/products/music-they-dead-1-13-2027",
+   "spotify": "https://open.spotify.com/artist/7AibnKmSqPHRnP8L67H3nd"
+  },
+  {
+   "id": "f5fba4fb9918",
+   "headliner": "One World",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$30.62+",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/37678626",
+   "source": "https://www.dakotacooks.com/event/one-world-jan13-2027/"
+  },
+  {
+   "id": "cfef96311144",
+   "headliner": "Harold’s House Party on KFAI",
+   "openers": [
+    "Tom Pevear"
+   ],
+   "date": "2027-01-13",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/profile.php?id=100063582730118"
+  },
+  {
+   "id": "e5122f96aa9f",
+   "headliner": "Tailgate",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "19:30",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25 Advance / $30 At The Door",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/88908205/party-of-8-presents-tailgate-minneapolis-the-parkway-theater-minneapolismn",
+   "source": "https://theparkwaytheater.com/all-events/tailgate"
+  },
+  {
+   "id": "a5812a267352",
+   "headliner": "Nü Müsiq: Lady Midnight",
+   "openers": [
+    "White Dune"
+   ],
+   "date": "2027-01-13",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/NZftenO8ktf7nhgEAlTd/dates/AdOPyQe6JCcGH8NKdv2U?utm_source=icehousempls.com&utm_medium=website&utm_campaign=lady-midnight-20270113",
+   "source": "https://www.icehousempls.com/shows/nu-musiq-lady-midnight-w-white-dune/"
+  },
+  {
+   "id": "1b83fb3f1f1d",
+   "headliner": "Rabbit By Owl Light",
+   "openers": [
+    "Alone-A",
+    "Paul Christian"
+   ],
+   "date": "2027-01-13",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-14",
+   "source": "https://whitesquirrelbar.com/event/rabbit-by-owl/"
+  },
+  {
+   "id": "cd252cfaf8d4",
+   "headliner": "Tin Can Telephone",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.facebook.com/share/19t5X2WSS5/?mibextid=wwXIfr"
+  }
+ ]
+}

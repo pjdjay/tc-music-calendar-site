@@ -1,0 +1,48 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-16",
+ "count": 2,
+ "shows": [
+  {
+   "id": "b24abbe37055",
+   "headliner": "Boundaries",
+   "openers": [
+    "Spite",
+    "The Callous Daoboys",
+    "Your Spirit Dies"
+   ],
+   "date": "2027-03-16",
+   "start_time": "18:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$37.65",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1kbZ_pfNG7MZcq/boundaries",
+   "source": "https://www.livenation.com/event/vv1kbZ_pfNG7MZcq/boundaries",
+   "spotify": "https://open.spotify.com/artist/7a29ko2je7GUMrbmwn4t3I"
+  },
+  {
+   "id": "8e0c371f5196",
+   "headliner": "Gaelic Storm",
+   "openers": [],
+   "date": "2027-03-16",
+   "start_time": "19:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "world/other",
+   "price": "$48.25",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/gaelic-storm-minneapolis-minnesota-03-16-2027/event/06006557B11DD3FE",
+   "source": "https://www.ticketmaster.com/gaelic-storm-minneapolis-minnesota-03-16-2027/event/06006557B11DD3FE",
+   "spotify": "https://open.spotify.com/artist/5dlzTgw97q5k5ws89Ww1UK"
+  }
+ ]
+}

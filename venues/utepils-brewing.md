@@ -1,43 +1,21 @@
 # Utepils Brewing (Minneapolis): upcoming shows
 
-10 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+6 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Tuesday, November 17, 2026
+## Thursday, December 31, 2026
 
-- **Young Man MSP** · 16:00 · rock/indie · [info](https://utepilsbrewing.com/events/young-man-msp/2026-11-17/)
+- **Utepils Brewing's European New Year's Eve** · 14:00 · unknown · [info](https://utepilsbrewing.com/events/utepils-brewings-european-new-years-eve/)
+- **Potters Pasties** · 16:00 · unknown · [info](https://utepilsbrewing.com/series/potters-pasties/)
 
-## Friday, November 20, 2026
+## Friday, January 1, 2027
 
-- **Friday Night Live - FNL** · 18:00 · unknown · FREE Live Music · all ages · [info](https://utepilsbrewing.com/events/friday-night-live-fnl/2026-11-20/)
+- **Twin Cities Tabletop & Board Game Festival** · 12:00 · unknown · [info](https://utepilsbrewing.com/events/twin-cities-tabletop-board-game-festival/)
+- **Kozak Corner** · 16:00 · unknown · [info](https://utepilsbrewing.com/series/kozak-corner/)
+- **Friday Night Live Fnl 3** · 18:00 · unknown · [info](https://utepilsbrewing.com/series/friday-night-live-fnl-3/)
 
-## Saturday, November 21, 2026
+## Saturday, January 2, 2027
 
-- **Cuchillo** · 12:00 · unknown · [info](https://utepilsbrewing.com/events/cuchillo/2026-11-21/)
-
-## Sunday, November 29, 2026
-
-- **Brown Chicken Brown Cow** · 12:00 · country/folk/Americana · [info](https://utepilsbrewing.com/events/brown-chicken-brown-cow/2026-11-29/)
-
-## Monday, November 30, 2026
-
-- **Sociable Circuit** · 17:00 · unknown · FREE SHOW · [info](https://utepilsbrewing.com/events/sociable-circuit-2/2026-11-30/)
-
-## Thursday, December 3, 2026
-
-- **Brown Chicken Brown Cow** · 16:00 · country/folk/Americana · [info](https://utepilsbrewing.com/events/brown-chicken-brown-cow/2026-12-03/)
-
-## Saturday, December 5, 2026
-
-- **Cuchillo** · 12:00 · unknown · [info](https://utepilsbrewing.com/events/cuchillo/2026-12-05/)
-- **Santa Rampage** · 12:00 · unknown · [info](https://utepilsbrewing.com/events/santa-rampage/)
-
-## Friday, December 11, 2026
-
-- **Friday Night Live - FNL** · 18:00 · unknown · FREE Live Music · all ages · [info](https://utepilsbrewing.com/events/friday-night-live-fnl/2026-12-11/)
-
-## Saturday, December 12, 2026
-
-- **Cuchillo** · 12:00 · unknown · [info](https://utepilsbrewing.com/events/cuchillo/2026-12-12/)
+- **Xstream Cuisine** · 12:00 · unknown · [info](https://utepilsbrewing.com/series/xstream-cuisine/)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

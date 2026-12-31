@@ -1,124 +1,107 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Excelsior Brewing",
  "city": "Excelsior",
- "count": 9,
+ "count": 7,
  "shows": [
   {
-   "id": "2877259b1a2e",
-   "headliner": "Grunge Unplugged",
+   "id": "85b4726ef221",
+   "headliner": "The Jake and Josie Show",
+   "openers": [
+    "Full Band!"
+   ],
+   "date": "2026-12-30",
+   "start_time": "19:30",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
+  },
+  {
+   "id": "84a5a185d2e6",
+   "headliner": "Bring in the New Year",
+   "openers": [
+    "a Cold Jump",
+    "Cold Beer!"
+   ],
+   "date": "2027-01-01",
+   "start_time": "09:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
+  },
+  {
+   "id": "dcbf42a05b20",
+   "headliner": "Warrior Dog Rescue Adoption Event",
    "openers": [],
-   "date": "2026-11-20",
+   "date": "2027-01-09",
+   "start_time": "13:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
+  },
+  {
+   "id": "e0d61b353c73",
+   "headliner": "Fresh Wax",
+   "openers": [
+    "John Klick"
+   ],
+   "date": "2027-01-09",
+   "start_time": "17:00",
+   "venue": "Excelsior Brewing",
+   "venue_slug": "excelsior-brewing",
+   "city": "Excelsior",
+   "genre": "unknown",
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
+   "spotify": "https://open.spotify.com/artist/02fFsYbfsLeys3lPhtf1wv"
+  },
+  {
+   "id": "fa88caf6a051",
+   "headliner": "Checkered Future",
+   "openers": [],
+   "date": "2027-01-15",
    "start_time": "19:00",
    "venue": "Excelsior Brewing",
    "venue_slug": "excelsior-brewing",
    "city": "Excelsior",
-   "genre": "rock/indie",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "13cec38e60ae",
-   "headliner": "The Whiskies",
-   "openers": [],
-   "date": "2026-11-21",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
    "genre": "unknown",
    "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
   },
   {
-   "id": "a7f88d57b8bc",
-   "headliner": "SWAG",
+   "id": "2caee23a0c05",
+   "headliner": "School of Rock",
    "openers": [],
-   "date": "2026-11-25",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "6b1e4e266a9e",
-   "headliner": "70's Magic Sunshine Band",
-   "openers": [],
-   "date": "2026-11-27",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "rock/indie",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "37cc0db6d37c",
-   "headliner": "Mike Poot Band",
-   "openers": [],
-   "date": "2026-11-28",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "0166450fa13e",
-   "headliner": "Treehorn",
-   "openers": [],
-   "date": "2026-12-04",
+   "date": "2027-01-16",
    "start_time": "19:30",
    "venue": "Excelsior Brewing",
    "venue_slug": "excelsior-brewing",
    "city": "Excelsior",
    "genre": "unknown",
    "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
-   "spotify": "https://open.spotify.com/artist/150ybCQCIv6ZyeW7iJSO50"
+   "spotify": "https://open.spotify.com/artist/7eyKwkXx17LSDi5WrrooGe"
   },
   {
-   "id": "69a06095a10b",
-   "headliner": "The Wreck",
+   "id": "76bf74294cb2",
+   "headliner": "Monica Livorsi",
    "openers": [],
-   "date": "2026-12-05",
-   "start_time": "19:30",
+   "date": "2027-01-22",
+   "start_time": "18:00",
    "venue": "Excelsior Brewing",
    "venue_slug": "excelsior-brewing",
    "city": "Excelsior",
    "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "e8a3afc69885",
-   "headliner": "Crash Crouse Christmas Party!",
-   "openers": [],
-   "date": "2026-12-11",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "price": "$5",
-   "is_free": false,
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
-  },
-  {
-   "id": "415b9c7efd12",
-   "headliner": "Rough House",
-   "openers": [],
-   "date": "2026-12-12",
-   "start_time": "19:30",
-   "venue": "Excelsior Brewing",
-   "venue_slug": "excelsior-brewing",
-   "city": "Excelsior",
-   "genre": "unknown",
-   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events"
+   "source": "https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events",
+   "spotify": "https://open.spotify.com/artist/30tFV17BTM4qh9BY0CKY4U"
   }
  ]
 }

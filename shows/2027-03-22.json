@@ -1,0 +1,30 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-03-22",
+ "count": 1,
+ "shows": [
+  {
+   "id": "e29c0839fc20",
+   "headliner": "Sasha Keable",
+   "openers": [
+    "EJ Ross"
+   ],
+   "date": "2027-03-22",
+   "start_time": "17:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "price": "$112.10",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour",
+   "source": "https://www.livenation.com/event/vv1AkZk4YGkeshMHF/sasha-keable-act-right-tour",
+   "spotify": "https://open.spotify.com/artist/7MxGWmiAbqjNOGmj23wbWf"
+  }
+ ]
+}

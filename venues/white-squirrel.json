@@ -1,815 +1,872 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "White Squirrel",
  "city": "St. Paul",
- "count": 55,
+ "count": 59,
  "shows": [
   {
-   "id": "059fbcab4a28",
-   "headliner": "Clog",
-   "openers": [
-    "JWAC",
-    "Ben Vogel And The Migration"
-   ],
-   "date": "2026-11-14",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-11-15",
-   "source": "https://whitesquirrelbar.com/event/clog/"
-  },
-  {
-   "id": "0cf45990f944",
-   "headliner": "International Treasures",
-   "openers": [
-    "Wren",
-    "Wilde"
-   ],
-   "date": "2026-11-15",
-   "start_time": "13:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/international-treasures-w-wren-wilde/",
-   "spotify": "https://open.spotify.com/artist/1HNHyEYMYJqvYxlzA0RnSc"
-  },
-  {
-   "id": "f12a1a17de89",
-   "headliner": "Devil Dodger",
+   "id": "16ca3a7e4260",
+   "headliner": "Jesse Edward and the Drowners",
    "openers": [],
-   "date": "2026-11-16",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "source": "https://whitesquirrelbar.com/event/devil-dodger-3/",
-   "spotify": "https://open.spotify.com/artist/2D5VEHBsI887Cws9NjwXgG"
-  },
-  {
-   "id": "2765e8f216cc",
-   "headliner": "Shelly Lynne & The Boys",
-   "openers": [
-    "Michael Sherwood",
-    "Sodalites"
-   ],
-   "date": "2026-11-16",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "end_date": "2026-11-17",
-   "source": "https://whitesquirrelbar.com/event/shelly-lynne/"
-  },
-  {
-   "id": "7e54f53d01b5",
-   "headliner": "The New Havoline Supremes",
-   "openers": [],
-   "date": "2026-11-17",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "source": "https://whitesquirrelbar.com/event/the-new-havoline-supremes-3/"
-  },
-  {
-   "id": "e0412e766bd6",
-   "headliner": "Elour Tuesday Night Residency",
-   "openers": [
-    "Big Salt"
-   ],
-   "date": "2026-11-17",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-11-18",
-   "source": "https://whitesquirrelbar.com/event/elour-tuesday-night-residency/"
-  },
-  {
-   "id": "fd7b9626adad",
-   "headliner": "St Paul Mudsteppers",
-   "openers": [],
-   "date": "2026-11-18",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/st-paul-mudsteppers-3/"
-  },
-  {
-   "id": "cdf48a9e18ea",
-   "headliner": "Clash Minne Rockers",
-   "openers": [
-    "After The Party",
-    "Cretin Avenue Hop"
-   ],
-   "date": "2026-11-18",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "end_date": "2026-11-19",
-   "source": "https://whitesquirrelbar.com/event/clash-minne-rockers-w-after-the-party-cretin-avenue-hop/"
-  },
-  {
-   "id": "1c480bd4d4b6",
-   "headliner": "Martin Devaney & Friends",
-   "openers": [],
-   "date": "2026-11-19",
+   "date": "2026-12-30",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/martin-devaney-friends-w-tiki-barnsworth-and-the-barnburners/"
+   "source": "https://whitesquirrelbar.com/event/jesse-edward-and-the-drowners/"
   },
   {
-   "id": "db0161c8622b",
-   "headliner": "Chris Holm",
-   "openers": [],
-   "date": "2026-11-20",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/chris-holm/"
-  },
-  {
-   "id": "d1d5dbdc02cb",
-   "headliner": "Jen’s Birthday Show! Ft: Plumstar",
+   "id": "d649c2f49a4e",
+   "headliner": "Chris’s 40th!",
    "openers": [
-    "Sunsets Over Flowers",
-    "Ditch Pigeon"
+    "K.E.V.I.N.",
+    "Woolly Mack",
+    "Dead On Board"
    ],
-   "date": "2026-11-20",
+   "date": "2026-12-30",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-11-21",
-   "source": "https://whitesquirrelbar.com/event/jens-birthday-show-ft-plumstar-sunsets-over-flowers-ditch-pigeon/"
+   "end_date": "2026-12-31",
+   "source": "https://whitesquirrelbar.com/event/chris-parrishs-40th-birthday-celebration/"
   },
   {
-   "id": "6eda0a978c1b",
-   "headliner": "Freezerburn",
+   "id": "d69aad4e2711",
+   "headliner": "Fever Pitch",
+   "openers": [],
+   "date": "2026-12-31",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/fever-pitch/"
+  },
+  {
+   "id": "e86577e1dac9",
+   "headliner": "Circle Circle",
    "openers": [
-    "Low Town Cowpunks",
-    "Ron Tracy",
-    "Niko",
-    "Al Bea"
+    "Arrows At Dawn",
+    "The Handsome Traveler"
    ],
-   "date": "2026-11-21",
+   "date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-01",
+   "source": "https://whitesquirrelbar.com/event/circle-circle/"
+  },
+  {
+   "id": "af0933e136e9",
+   "headliner": "Miners & Gardeners",
+   "openers": [
+    "Sam Ryden"
+   ],
+   "date": "2027-01-01",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/miners-gardeners/",
+   "spotify": "https://open.spotify.com/artist/62HcBOzvFNSNgRj8lSJaih"
+  },
+  {
+   "id": "88345820171d",
+   "headliner": "TailSpin",
+   "openers": [
+    "Simple Motions",
+    "Dirty930"
+   ],
+   "date": "2027-01-01",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-02",
+   "source": "https://whitesquirrelbar.com/event/tailspin/"
+  },
+  {
+   "id": "c32ee05e8a51",
+   "headliner": "Raw Flow Collective",
+   "openers": [
+    "Templs",
+    "Stank Theory"
+   ],
+   "date": "2027-01-02",
    "start_time": "13:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/freezerburn-w-low-town-cowpunks-ron-tracy-niko-and-al-bea/"
+   "source": "https://whitesquirrelbar.com/event/raw-flow-collective/",
+   "spotify": "https://open.spotify.com/artist/6IEIjaZwztd7gypVgH9ZP3"
   },
   {
-   "id": "e5113adc0227",
-   "headliner": "Coax From Chuckanut",
+   "id": "ef25d39496a3",
+   "headliner": "Tumbling Daisies",
    "openers": [
-    "Slaphazard"
+    "Jeffrey Robert Larson Duo"
    ],
-   "date": "2026-11-21",
+   "date": "2027-01-02",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "rock/indie",
-   "source": "https://whitesquirrelbar.com/event/coax-from-chuckanut/",
-   "spotify": "https://open.spotify.com/artist/1A3PkOtDHmVCg4tfclG9im"
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/tumbling-daisies-w-jeffrey-roberty-larson-duo/"
   },
   {
-   "id": "81477f4150bf",
-   "headliner": "The Dirty Pretty",
+   "id": "fa7cd360adb4",
+   "headliner": "Through the Kitchen Hole",
    "openers": [
-    "The Hazy Daze",
-    "Lettters"
+    "Gradience",
+    "Shadow Lake"
    ],
-   "date": "2026-11-21",
+   "date": "2027-01-02",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "rock/indie",
-   "end_date": "2026-11-22",
-   "source": "https://whitesquirrelbar.com/event/the-dirty-pretty/",
-   "spotify": "https://open.spotify.com/artist/1uQXU3sLMPGUt8rnqQaQG4"
+   "genre": "unknown",
+   "end_date": "2027-01-03",
+   "source": "https://whitesquirrelbar.com/event/through-the-kitchen-hole/",
+   "spotify": "https://open.spotify.com/artist/2nLis9wk36AJSOztIZabAR"
   },
   {
-   "id": "5ecfca8e39e0",
-   "headliner": "The Last Minute Jug Band plays Mother McCree’s Uptown Jug Champions",
+   "id": "7309d400c05c",
+   "headliner": "June Panic",
    "openers": [
-    "Kickafoot Stringband",
-    "Pete Meyer",
-    "Bill Finke Blues Duo"
+    "Ex Superfloor",
+    "Party of One"
    ],
-   "date": "2026-11-22",
+   "date": "2027-01-03",
    "start_time": "13:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/the-last-minute-jug-band/"
-  },
-  {
-   "id": "57f0c10a7b83",
-   "headliner": "Tapestry Road",
-   "openers": [
-    "Zoë Says Go"
-   ],
-   "date": "2026-11-22",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/tapestry-road-w-zoe-says-go/"
-  },
-  {
-   "id": "f456f296b313",
-   "headliner": "Dusk Rat",
-   "openers": [
-    "Bad Ives",
-    "Massive Green"
-   ],
-   "date": "2026-11-22",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
    "genre": "rock/indie",
-   "end_date": "2026-11-23",
-   "source": "https://whitesquirrelbar.com/event/dusk-rat-2/"
+   "source": "https://whitesquirrelbar.com/event/june-panic-w-ex-superfloor-party-of-one/",
+   "spotify": "https://open.spotify.com/artist/2hJDOkpDX5T93m9D1XP0IU"
   },
   {
-   "id": "9d21c1370000",
-   "headliner": "The Dans",
+   "id": "a4d41de28301",
+   "headliner": "St. Rangers",
+   "openers": [
+    "The Donelan Boys"
+   ],
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/st-rangers-w-the-donelan-boys/",
+   "spotify": "https://open.spotify.com/artist/4K2ZNg8LBcpTg2Z3ZTd9MR"
+  },
+  {
+   "id": "e399f7065ef9",
+   "headliner": "Ursa Minor",
+   "openers": [
+    "Moonshine Hollow"
+   ],
+   "date": "2027-01-03",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-04",
+   "source": "https://whitesquirrelbar.com/event/ursa-minor-2/"
+  },
+  {
+   "id": "d7bcf25dbfda",
+   "headliner": "McCawley, Hurricane, and Otto",
+   "openers": [
+    "Tony Houle"
+   ],
+   "date": "2027-01-04",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/mccawley-hurricane-and-otto/"
+  },
+  {
+   "id": "8506818da87f",
+   "headliner": "Metal Monday: Garf w.Telekinetic Overdrive, Microdeth",
    "openers": [],
-   "date": "2026-11-23",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "source": "https://whitesquirrelbar.com/event/the-dans-3/"
-  },
-  {
-   "id": "c5079cb2afb8",
-   "headliner": "Sylvia May & The Maydays",
-   "openers": [
-    "SYFN",
-    "NONA"
-   ],
-   "date": "2026-11-23",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "end_date": "2026-11-24",
-   "source": "https://whitesquirrelbar.com/event/sylvia-may-the-maydays/",
-   "spotify": "https://open.spotify.com/artist/6wj4vXVRMMt024FeVx0U08"
-  },
-  {
-   "id": "75470ce400ab",
-   "headliner": "Tribute To The Derailers",
-   "openers": [
-    "Trevor Mcspadden And The DL4"
-   ],
-   "date": "2026-11-24",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/a-dan-l-rotation/"
-  },
-  {
-   "id": "ec0ed01d4ed3",
-   "headliner": "Elour Tuesday Night Residency",
-   "openers": [
-    "J-Mo On The Beat"
-   ],
-   "date": "2026-11-24",
+   "date": "2027-01-04",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-11-25",
-   "source": "https://whitesquirrelbar.com/event/elour-tuesday-night-residency-2/"
+   "end_date": "2027-01-05",
+   "source": "https://whitesquirrelbar.com/event/metal-mondays-7/"
   },
   {
-   "id": "efba4630727f",
-   "headliner": "Family Dinner",
-   "openers": [
-    "Doug",
-    "Sarah"
-   ],
-   "date": "2026-11-25",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/family-dinner-w-doug-sarah-3/",
-   "spotify": "https://open.spotify.com/artist/7ztPkxDDDYp27ssoOB9sEj"
-  },
-  {
-   "id": "46e7db1a7d69",
-   "headliner": "Kat & The Kodachromes",
-   "openers": [
-    "Do Not Crush",
-    "Mullet",
-    "Pure Shifter"
-   ],
-   "date": "2026-11-25",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-11-26",
-   "source": "https://whitesquirrelbar.com/event/kat-the-kodachromes-w-nato-coles-do-not-crush/"
-  },
-  {
-   "id": "147dde7708ec",
-   "headliner": "The Mary Cutrufello Band",
-   "openers": [],
-   "date": "2026-11-27",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-3/"
-  },
-  {
-   "id": "161ae76d1f98",
-   "headliner": "Dead On Board",
-   "openers": [
-    "Maggy",
-    "The Skanks",
-    "Muffstache"
-   ],
-   "date": "2026-11-27",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "end_date": "2026-11-28",
-   "source": "https://whitesquirrelbar.com/event/dead-on-board/"
-  },
-  {
-   "id": "071c92048098",
-   "headliner": "AlienGodTheory",
-   "openers": [
-    "Paul Thomas Flynn",
-    "Disparity Bit",
-    "Cog Wheel"
-   ],
-   "date": "2026-11-28",
-   "start_time": "13:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/aliengodtheory-w/"
-  },
-  {
-   "id": "29d19c3feabe",
-   "headliner": "Big Trouble",
-   "openers": [],
-   "date": "2026-11-28",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/big-trouble-3/"
-  },
-  {
-   "id": "47827fe5431f",
-   "headliner": "Prophets of Mothra",
-   "openers": [
-    "The Confused",
-    "Whispered the Rabbit"
-   ],
-   "date": "2026-11-28",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "metal/punk",
-   "end_date": "2026-11-29",
-   "source": "https://whitesquirrelbar.com/event/prophets-of-mothra/"
-  },
-  {
-   "id": "a49ba49d9b36",
-   "headliner": "Of The Orchard",
-   "openers": [
-    "Bonder"
-   ],
-   "date": "2026-11-29",
-   "start_time": "13:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/of-the-orchard-w-bonder/",
-   "spotify": "https://open.spotify.com/artist/332eQYYG08Ioxq840aGs7R"
-  },
-  {
-   "id": "4be6944c4984",
-   "headliner": "Jeff Ray",
-   "openers": [
-    "Donald “Hye Pockets” Robertson"
-   ],
-   "date": "2026-11-29",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/rr-sundays/",
-   "spotify": "https://open.spotify.com/artist/2m5aqsiS2njLOJo9WDqixO"
-  },
-  {
-   "id": "013ca9273349",
-   "headliner": "Spectres of Desire",
-   "openers": [
-    "Ben Houge",
-    "Ait Ait"
-   ],
-   "date": "2026-11-29",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-11-30",
-   "source": "https://whitesquirrelbar.com/event/spectres-of-desire/",
-   "spotify": "https://open.spotify.com/artist/7duJkNq2THy0gHs0RV3e0G"
-  },
-  {
-   "id": "eafba5bf4e78",
-   "headliner": "Pop Wagner",
-   "openers": [],
-   "date": "2026-11-30",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/pop-wagner/",
-   "spotify": "https://open.spotify.com/artist/1sFxQhVtg7yStQLFhS9OlY"
-  },
-  {
-   "id": "decda4ece61a",
-   "headliner": "Polem",
-   "openers": [],
-   "date": "2026-11-30",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-12-01",
-   "source": "https://whitesquirrelbar.com/event/polem/",
-   "spotify": "https://open.spotify.com/artist/1omEowkpCo5RWWaWj6l6aw"
-  },
-  {
-   "id": "103200574eb3",
+   "id": "42281c690e48",
    "headliner": "Thomas Sticha",
    "openers": [],
-   "date": "2026-12-01",
+   "date": "2027-01-05",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/thomas-sticha-3/",
+   "source": "https://whitesquirrelbar.com/event/thomas-sticha/",
    "spotify": "https://open.spotify.com/artist/0l16reYqmLwCXePRrQKpf4"
   },
   {
-   "id": "670584fe219b",
-   "headliner": "Dan Tanz & the Wildfire",
+   "id": "2ab94f835b93",
+   "headliner": "David Berman Tribute",
    "openers": [],
-   "date": "2026-12-01",
+   "date": "2027-01-05",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-12-02",
-   "source": "https://whitesquirrelbar.com/event/dan-tanz-the-wildfire/"
+   "end_date": "2027-01-06",
+   "source": "https://whitesquirrelbar.com/event/david-berman-tribute/"
   },
   {
-   "id": "fd6d46cb6adb",
+   "id": "9c453795b81c",
    "headliner": "The Second Stringers",
    "openers": [],
-   "date": "2026-12-02",
+   "date": "2027-01-06",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/the-second-stringers-w-special-guests/"
+   "source": "https://whitesquirrelbar.com/event/the-second-stringers-w-special-guests-2/"
   },
   {
-   "id": "1b478239ad3e",
-   "headliner": "Raymnd",
+   "id": "ff16d0f0d455",
+   "headliner": "Lilac Fortress",
    "openers": [
-    "Dead North",
-    "Noah Schmitt"
+    "Glurge",
+    "Material"
    ],
-   "date": "2026-12-02",
+   "date": "2027-01-06",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-12-03",
-   "source": "https://whitesquirrelbar.com/event/raymnd/",
-   "spotify": "https://open.spotify.com/artist/6M4kWzXgfMtSslMAGOZuio"
+   "end_date": "2027-01-07",
+   "source": "https://whitesquirrelbar.com/event/lilac-fortress-2/",
+   "spotify": "https://open.spotify.com/artist/4YH1TzyCv4X0fg1WTLRjWF"
   },
   {
-   "id": "2de6e4356e1c",
+   "id": "8b50995f73d7",
    "headliner": "A Emmy Woods Cuntry Club",
    "openers": [
-    "Boots",
-    "Needles"
+    "Monica"
    ],
-   "date": "2026-12-03",
+   "date": "2027-01-07",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/a-emmy-woods-cuntry-club-w-boots-needles/"
+   "source": "https://whitesquirrelbar.com/event/a-emmy-woods-cuntry-club-w-monica/"
   },
   {
-   "id": "03fbcd2fd57e",
-   "headliner": "Ex Rodeo",
+   "id": "bbacbe850114",
+   "headliner": "Sela Runn",
+   "openers": [
+    "Nick Hensley",
+    "Shane Akers"
+   ],
+   "date": "2027-01-07",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-08",
+   "source": "https://whitesquirrelbar.com/event/sela-runn/",
+   "spotify": "https://open.spotify.com/artist/53KXWWWmym2Ni6a8ED2tnB"
+  },
+  {
+   "id": "b4dafbb9bfc2",
+   "headliner": "Railroad Island",
    "openers": [],
-   "date": "2026-12-03",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "end_date": "2026-12-04",
-   "source": "https://whitesquirrelbar.com/event/ex-rodeo-3/",
-   "spotify": "https://open.spotify.com/artist/3RfkDDhWZaHFplT5OQJ7Sl"
-  },
-  {
-   "id": "38591b9fa798",
-   "headliner": "Andra Suchy",
-   "openers": [
-    "Bethany Larson"
-   ],
-   "date": "2026-12-04",
+   "date": "2027-01-08",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/andra-suchy-w-bethany-larson/",
-   "spotify": "https://open.spotify.com/artist/0FfjG8aDWPy9FtMx5tym1E"
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/railroad-island-2/"
   },
   {
-   "id": "713f10015c3c",
-   "headliner": "Society Green",
-   "openers": [
-    "Smokdoubt",
-    "Jon Elconin Quartet"
-   ],
-   "date": "2026-12-04",
+   "id": "abeba2917b4c",
+   "headliner": "Steady Range",
+   "openers": [],
+   "date": "2027-01-08",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-12-05",
-   "source": "https://whitesquirrelbar.com/event/society-green-w-smokdoubt-jon-elconin-quartet/",
-   "spotify": "https://open.spotify.com/artist/3iepjYkGYI1UluAfMy3Nyw"
+   "end_date": "2027-01-09",
+   "source": "https://whitesquirrelbar.com/event/steady-range/",
+   "spotify": "https://open.spotify.com/artist/2YkjRKgDfYiI7Dt5oNhkUd"
   },
   {
-   "id": "fb483e301ae0",
-   "headliner": "Jay Boys Family Band",
+   "id": "e49ba9932f6b",
+   "headliner": "The Falderals",
    "openers": [
-    "Kaitlin Cassady",
-    "Jordy Vaughn"
+    "Mother Banjo",
+    "Joe Soss"
    ],
-   "date": "2026-12-05",
-   "start_time": "13:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "rock/indie",
-   "source": "https://whitesquirrelbar.com/event/jay-boys-family-band-w-kaitlin-cassady-jordy-vaughn/",
-   "spotify": "https://open.spotify.com/artist/3OVZFFP15gHvtshgCMKEc0"
-  },
-  {
-   "id": "9136cf61b890",
-   "headliner": "Frank Randall",
-   "openers": [
-    "Pete Hofmann",
-    "Chris Lynch"
-   ],
-   "date": "2026-12-06",
+   "date": "2027-01-09",
    "start_time": "13:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/frank-randall-w-pete-hofmann-chris-lynch/",
+   "source": "https://whitesquirrelbar.com/event/the-falderals/",
+   "spotify": "https://open.spotify.com/artist/0covrL0P8EKMHBtYk3Vejj"
+  },
+  {
+   "id": "2a3a44250872",
+   "headliner": "Mike Poot Band",
+   "openers": [
+    "Bella Poot Band"
+   ],
+   "date": "2027-01-09",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/mike-poot-band-2/"
+  },
+  {
+   "id": "4a0f1bcb988f",
+   "headliner": "Matthew Thomas & Wounded Wing",
+   "openers": [
+    "Queen Jeanne",
+    "Francis Emil Johnson"
+   ],
+   "date": "2027-01-09",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-10",
+   "source": "https://whitesquirrelbar.com/event/matthew-thomas-wounded-wing/",
+   "spotify": "https://open.spotify.com/artist/7GUYYXZ1NVNPA1jiDCxZ8f"
+  },
+  {
+   "id": "da99ec8a2a7e",
+   "headliner": "Frank Randall",
+   "openers": [],
+   "date": "2027-01-10",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/frank-randall/",
    "spotify": "https://open.spotify.com/artist/5OUCWbHRd9HwFBUF7dfl2g"
   },
   {
-   "id": "2d7d01c8c68a",
-   "headliner": "Dowser",
+   "id": "144e7b20cfa8",
+   "headliner": "The Squirez",
    "openers": [
-    "Vicki Dischler",
-    "the Eitel Brothers"
+    "Ben Vogel",
+    "The Migration"
    ],
-   "date": "2026-12-06",
+   "date": "2027-01-10",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/dowser-w-vicki-dischler-the-eitel-brothers/"
+   "source": "https://whitesquirrelbar.com/event/the-squirez/"
   },
   {
-   "id": "794dc197bd19",
-   "headliner": "Scarlett Tangerines",
-   "openers": [
-    "Faux Pseudo",
-    "The Moby Dick Band"
-   ],
-   "date": "2026-12-06",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-12-07",
-   "source": "https://whitesquirrelbar.com/event/scarlett-tangerines-w-faux-pseudo-the-moby-dick-band/",
-   "spotify": "https://open.spotify.com/artist/4Ki1N5KcavZqRQavKyYNGz"
-  },
-  {
-   "id": "bd2105562259",
-   "headliner": "Higher Ground",
-   "openers": [
-    "NOIR"
-   ],
-   "date": "2026-12-07",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/higher-ground-w-noir/"
-  },
-  {
-   "id": "84feb6ae986f",
-   "headliner": "Metal Mondays",
+   "id": "4debb25ba4fa",
+   "headliner": "Mumblin’ Drew’s Oldfangled Orchestrators",
    "openers": [],
-   "date": "2026-12-07",
+   "date": "2027-01-11",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/mumblin-drews-oldfangled-orchestrators/",
+   "spotify": "https://open.spotify.com/artist/0XZmnDIU4LDF7w9D8AWdOY"
+  },
+  {
+   "id": "7c21095c4109",
+   "headliner": "Pyrmafrost",
+   "openers": [],
+   "date": "2027-01-11",
    "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-12",
+   "source": "https://whitesquirrelbar.com/event/pyrmafrost/",
+   "spotify": "https://open.spotify.com/artist/4CGv4RIJTUH4VZcj1oUKR1"
+  },
+  {
+   "id": "d1824b33a346",
+   "headliner": "DL4",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every other Tuesday",
+   "source": "https://whitesquirrelbar.com/event/dl4-2/",
+   "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
+  },
+  {
+   "id": "f26baacd8812",
+   "headliner": "The Bite",
+   "openers": [],
+   "date": "2027-01-12",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-13",
+   "source": "https://whitesquirrelbar.com/event/the-bite/"
+  },
+  {
+   "id": "8a5c6d154c3d",
+   "headliner": "Molly Maher",
+   "openers": [],
+   "date": "2027-01-13",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/molly-maher-4/",
+   "spotify": "https://open.spotify.com/artist/4jHxwQTvQrNjyAnaIsWwtE"
+  },
+  {
+   "id": "1b83fb3f1f1d",
+   "headliner": "Rabbit By Owl Light",
+   "openers": [
+    "Alone-A",
+    "Paul Christian"
+   ],
+   "date": "2027-01-13",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-14",
+   "source": "https://whitesquirrelbar.com/event/rabbit-by-owl/"
+  },
+  {
+   "id": "11e8cf134396",
+   "headliner": "Fuzzy Math",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/fuzzy-math-3/"
+  },
+  {
+   "id": "f5a99e5b37e2",
+   "headliner": "Jon Busker",
+   "openers": [
+    "Ski Club",
+    "Cain",
+    "Co."
+   ],
+   "date": "2027-01-14",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-15",
+   "source": "https://whitesquirrelbar.com/event/jon-busker-w-ski-club-cain-co/"
+  },
+  {
+   "id": "e3994a93dbfa",
+   "headliner": "Nolan Mancl-Saxon Quintet",
+   "openers": [
+    "Any%"
+   ],
+   "date": "2027-01-15",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/nolan-mancl/"
+  },
+  {
+   "id": "fff0370043db",
+   "headliner": "Wvlves",
+   "openers": [
+    "Astronomy Town",
+    "Shadow Hex"
+   ],
+   "date": "2027-01-15",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-16",
+   "source": "https://whitesquirrelbar.com/event/wvlves-w-astronomy-town-shadow-hex/"
+  },
+  {
+   "id": "17adedfa12d8",
+   "headliner": "Sammie Jean Cohen",
+   "openers": [
+    "Catfish Troy"
+   ],
+   "date": "2027-01-16",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/sammie-jean-cohen/",
+   "spotify": "https://open.spotify.com/artist/2UEwAXDWJPq5HkliXuUD1e"
+  },
+  {
+   "id": "112ee2643484",
+   "headliner": "Trellis",
+   "openers": [
+    "Searchlights"
+   ],
+   "date": "2027-01-16",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/trellis/"
+  },
+  {
+   "id": "debcf2bcbd0b",
+   "headliner": "ERRL",
+   "openers": [
+    "Witch Tree",
+    "Northern Hammer"
+   ],
+   "date": "2027-01-16",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-17",
+   "source": "https://whitesquirrelbar.com/event/errl-w-witch-tree-northern-hammer/"
+  },
+  {
+   "id": "ca90bdb5ca22",
+   "headliner": "Dive Bar Orchestra",
+   "openers": [
+    "Aurora Baer",
+    "Andra Suchy",
+    "the Cat Ladies"
+   ],
+   "date": "2027-01-17",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/dive-bar-orchestra/"
+  },
+  {
+   "id": "1bd5b8ad98f6",
+   "headliner": "Devil Dodger",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "metal/punk",
-   "end_date": "2026-12-08",
-   "source": "https://whitesquirrelbar.com/event/metal-mondays-6/"
+   "source": "https://whitesquirrelbar.com/event/devil-dodger/",
+   "spotify": "https://open.spotify.com/artist/2D5VEHBsI887Cws9NjwXgG"
   },
   {
-   "id": "20df8908a2ed",
-   "headliner": "DL4",
-   "openers": [],
-   "date": "2026-12-08",
-   "start_time": "18:00",
+   "id": "890a2ccdc6a3",
+   "headliner": "Storm Coffee",
+   "openers": [
+    "Yuya Mix",
+    "A Street Named Joy"
+   ],
+   "date": "2027-01-18",
+   "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/dl4-7/",
-   "spotify": "https://open.spotify.com/artist/22nrPLTLV123fkQ95GdJ1j"
+   "end_date": "2027-01-19",
+   "source": "https://whitesquirrelbar.com/event/storm-coffee/",
+   "spotify": "https://open.spotify.com/artist/4juJVZBqM3wW25HiE6epYr"
   },
   {
-   "id": "3ba0f2e985c1",
-   "headliner": "The Dans",
+   "id": "a9f1c33386b6",
+   "headliner": "The New Havoline Supremes",
    "openers": [],
-   "date": "2026-12-08",
+   "date": "2027-01-19",
    "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "rock/indie",
-   "source": "https://whitesquirrelbar.com/event/the-dans-w-special-guests-2/"
+   "source": "https://whitesquirrelbar.com/event/the-new-havoline-supremes-7/"
   },
   {
-   "id": "fffb6c5b8889",
-   "headliner": "Cole Diamond’s Whiskey Wednesdays",
+   "id": "290d21218515",
+   "headliner": "Basement Heros",
    "openers": [],
-   "date": "2026-12-09",
+   "date": "2027-01-19",
    "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-20",
+   "source": "https://whitesquirrelbar.com/event/basement-heros/"
+  },
+  {
+   "id": "3782c8db962d",
+   "headliner": "Cole Diamond’s Whiskey Wednesday",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/cole-diamonds-whiskey-wednesday/"
+  },
+  {
+   "id": "5a7636a5ca35",
+   "headliner": "Lord Jeremy",
+   "openers": [
+    "Boudin Blanc",
+    "Railroad Island"
+   ],
+   "date": "2027-01-20",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-21",
+   "source": "https://whitesquirrelbar.com/event/lords-of-the-universe/"
+  },
+  {
+   "id": "2f4819f6633d",
+   "headliner": "Joe Weckwerth",
+   "openers": [
+    "Dead North"
+   ],
+   "date": "2027-01-21",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/the-joe-weckwerth-trio-w-dead-north/",
+   "spotify": "https://open.spotify.com/artist/4iMTjmpFzKW5WiZWjP7ytD"
+  },
+  {
+   "id": "3bf3b15c6616",
+   "headliner": "The Mary Cutrufello Band",
+   "openers": [],
+   "date": "2027-01-22",
+   "start_time": "18:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "country/folk/Americana",
-   "source": "https://whitesquirrelbar.com/event/cole-diamonds-whiskey-wednesdays-9/"
+   "source": "https://whitesquirrelbar.com/event/the-mary-cutrufello-band-5/"
   },
   {
-   "id": "05e62d490d82",
-   "headliner": "Fuzzy Math",
-   "openers": [],
-   "date": "2026-12-10",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/fuzzy-math-2/"
-  },
-  {
-   "id": "b138bb06f832",
-   "headliner": "Seculants",
+   "id": "99b50fe5f172",
+   "headliner": "Pelicant",
    "openers": [
-    "Makeready",
-    "Matt Johnson"
+    "The Balcony",
+    "Boxmaker"
    ],
-   "date": "2026-12-10",
+   "date": "2027-01-22",
    "start_time": "21:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "end_date": "2026-12-11",
-   "source": "https://whitesquirrelbar.com/event/seculants-makeready-and-matt-johnson/"
+   "end_date": "2027-01-23",
+   "source": "https://whitesquirrelbar.com/event/pelicant-2/",
+   "spotify": "https://open.spotify.com/artist/4NZ5MAGwuqkeXJKbzrMMO2"
   },
   {
-   "id": "a5b9927ff899",
-   "headliner": "Harmony Arcade",
-   "openers": [],
-   "date": "2026-12-11",
-   "start_time": "18:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/harmony-arcade/"
-  },
-  {
-   "id": "b4ffdb142861",
-   "headliner": "The Ike Reilly Impersonation",
+   "id": "21bb7b157fc2",
+   "headliner": "Greenvale Manitou",
    "openers": [
-    "Ben Vogel",
-    "the Migration",
-    "Califeia Cowboyz"
+    "Loop Th3ory",
+    "Landfilharmonik"
    ],
-   "date": "2026-12-11",
-   "start_time": "21:00",
-   "venue": "White Squirrel",
-   "venue_slug": "white-squirrel",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "end_date": "2026-12-12",
-   "source": "https://whitesquirrelbar.com/event/the-ike-reilly-impersonation-w-ben-vogel-the-migration-califeia-cowboyz/"
-  },
-  {
-   "id": "3c9fe642b2eb",
-   "headliner": "Arbor Moon & City Folk",
-   "openers": [],
-   "date": "2026-12-12",
+   "date": "2027-01-23",
    "start_time": "13:00",
    "venue": "White Squirrel",
    "venue_slug": "white-squirrel",
    "city": "St. Paul",
    "genre": "unknown",
-   "source": "https://whitesquirrelbar.com/event/arbor-moon-city-folk/"
+   "source": "https://whitesquirrelbar.com/event/tba-3/",
+   "spotify": "https://open.spotify.com/artist/4WaOTJ3sg1x1hOeSDfzdGk"
+  },
+  {
+   "id": "0011b11d8347",
+   "headliner": "Jesse Irwin",
+   "openers": [
+    "The Hip Shakers"
+   ],
+   "date": "2027-01-23",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/jesse-irwin/",
+   "spotify": "https://open.spotify.com/artist/1N9TvtUbYIzrvOM8tqLruW"
+  },
+  {
+   "id": "b4c824dd7a42",
+   "headliner": "Venus Yevu",
+   "openers": [
+    "Merrick Henry",
+    "justHANO"
+   ],
+   "date": "2027-01-23",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-24",
+   "source": "https://whitesquirrelbar.com/event/venus-yevu-2/",
+   "spotify": "https://open.spotify.com/artist/1yGdjhGWguTR7D2SmPPGXP"
+  },
+  {
+   "id": "2258d2dba48b",
+   "headliner": "Peter Meyer",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/peter-meyer/"
+  },
+  {
+   "id": "2a36f33cd7ff",
+   "headliner": "St Paul Mudsteppers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/st-paul-mudsteppers/"
+  },
+  {
+   "id": "9d169eb75a34",
+   "headliner": "Benny",
+   "openers": [
+    "Edgar Gonzalez",
+    "nbn&k5"
+   ],
+   "date": "2027-01-24",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-25",
+   "source": "https://whitesquirrelbar.com/event/benny/"
+  },
+  {
+   "id": "ca69eedd2a8b",
+   "headliner": "The Midnight Movers",
+   "openers": [],
+   "date": "2027-01-25",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/the-midnight-movers-3/"
+  },
+  {
+   "id": "70eaa378e460",
+   "headliner": "The Flying T’s",
+   "openers": [
+    "Lochtune",
+    "Maxine",
+    "the Mountain Men"
+   ],
+   "date": "2027-01-25",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-26",
+   "source": "https://whitesquirrelbar.com/event/tba-4/"
+  },
+  {
+   "id": "bba53c81fb56",
+   "headliner": "All The Above",
+   "openers": [
+    "Economic Headwinds",
+    "Sleepy Eye"
+   ],
+   "date": "2027-01-26",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-27",
+   "source": "https://whitesquirrelbar.com/event/all-the-above/"
   }
  ]
 }

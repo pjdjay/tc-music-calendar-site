@@ -1,79 +1,15 @@
 # Fine Line (Minneapolis): upcoming shows
 
-25 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+41 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
-
-## Monday, November 16, 2026
-
-- **Ethan Regan w/ Lily Kershaw** · 19:00 · country/folk/Americana · all ages · [tickets](https://www.axs.com/events/1468099/ethan-regan-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-ethan-regan/) [spotify](https://open.spotify.com/artist/3UNkRVGHGCrGCE0930Bt9e)
-
-## Wednesday, November 18, 2026
-
-- **Squirrel Flower w/ Sour Widows** · 20:00 · rock/indie · [info](https://www.jambase.com/show/squirrel-flower-fine-line-music-cafe-20261118) [spotify](https://open.spotify.com/artist/7bI1v9NGBBhq8iGfytctni)
-
-## Friday, November 20, 2026
-
-- **Michael Jackson Night** · 21:00 · pop · 18+ · dj night · [tickets](https://www.axs.com/events/1582231/michael-jackson-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-michael-jackson-night/)
-
-## Saturday, November 21, 2026
-
-- **Michigander w/ Wildermiss** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1432438/michigander-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-michigander/) [spotify](https://open.spotify.com/artist/0oL26Dn9y761yfJgNb3vfu)
-
-## Sunday, November 22, 2026
-
-- **Mountain Grass Unit** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1477906/mountain-grass-unit-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-mountain-grass-unit/) [spotify](https://open.spotify.com/artist/0FWlJ725NEZpxqxjZG3yGl)
-
-## Tuesday, November 24, 2026
-
-- **Venna w/ Khal!l** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1554719/venna-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-venna/) [spotify](https://open.spotify.com/artist/7qKJMpPZfyGHHwPgsjgFCP)
-
-## Friday, November 27, 2026
-
-- **The Underachievers w/ Lord Sko, 2Dead Boyz** · 20:00 · hip-hop/R&B · 18+ · [tickets](https://www.axs.com/events/1609206/2dead-boyz-x-the-underachievers-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-2dead-boyz-x-the-underachievers/) [spotify](https://open.spotify.com/artist/51Pn4gGnZuyOMDfIT1Zy3N)
-
-## Saturday, November 28, 2026
-
-- **Chrissy Chlapecka w/ D'Lourdes** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1511208/chrissy-chlapecka-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-chrissy-chlapecka/) [spotify](https://open.spotify.com/artist/7L5no8Dp7Y2Gk0L1JIWj9S)
-
-## Sunday, November 29, 2026
-
-- **Father Of Peace w/ Roe Kapara** · 19:30 · rock/indie · all ages · [tickets](https://www.axs.com/events/1493855/father-of-peace-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-father-of-peace/) [spotify](https://open.spotify.com/artist/27nYMwQ6QyHV76mzwXarkO)
-
-## Monday, November 30, 2026
-
-- **Yaelokre w/ Ben Caplan** · 19:00 · rock/indie · all ages · [tickets](https://www.axs.com/events/1489867/yaelokre-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-11-yaelokre/) [spotify](https://open.spotify.com/artist/3rRyfgGByetsaaujkjQ7rY)
-
-## Wednesday, December 2, 2026
-
-- **Tiny Habits w/ Marie Dresselhuis** · 19:00 · country/folk/Americana · all ages · [tickets](https://www.axs.com/events/1488198/tiny-habits-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-tiny-habits/) [spotify](https://open.spotify.com/artist/2QYdqWGgRorVkA8cJMMdrn)
-
-## Thursday, December 3, 2026
-
-- **Pokey LaFarge w/ Cicada Rhythm** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1436212/pokey-lafarge-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-pokey-lafarge/) [spotify](https://open.spotify.com/artist/6hAUCkzZpoYGObd8qFW5TT)
-
-## Friday, December 4, 2026
-
-- **DANCE… 4 U: Slayyyter X Charli XCX Night** · 21:00 · pop · 18+ · dj night · [tickets](https://www.axs.com/events/1644887/dance-4-u-slayyyter-x-charli-xcx-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-dance-4-u-slayyyter-x-charli-xcx-night/)
-
-## Thursday, December 10, 2026
-
-- **Amtrac w/ Leo Himself** · 20:00 · electronic · 18+ · [tickets](https://www.axs.com/events/1566076/amtrac-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-amtrac/) [spotify](https://open.spotify.com/artist/3ifxHfYz2pqHku0bwx8H5J)
-
-## Saturday, December 12, 2026
-
-- **bugsy w/ Anita Velveeta, Hey, ily!, Spiderlily** · 19:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1620041/bugsy-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-bugsy/) [spotify](https://open.spotify.com/artist/550HK4Z4yrcThhCm0An7NZ)
-
-## Friday, December 18, 2026
-
-- **House Party** · 21:00 · electronic · 18+ · dj night · [tickets](https://www.axs.com/events/1672931/house-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-house-party/) [spotify](https://open.spotify.com/artist/05zszvXo2QjcGv9bnNRKNm)
-
-## Saturday, December 19, 2026
-
-- **The Ugly Sweater ( Song ) Party w/ Flannel (90s Alt Rock, Grunge Tribute) • Pleezer (Weezer Tribute, playing Blue Album in full) • DJ Shane Kramer** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1678852/the-ugly-sweater-song-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-ugly-sweater-song-party/)
 
 ## Thursday, December 31, 2026
 
-- **FINAL DROP ⏤ House & Techno NYE Party** · 21:00 · electronic · 18+ · dj night · [tickets](https://www.axs.com/events/1690335/final-drop-house-techno-nye-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-final-drop-house-techno-nye-party/)
+- **FINAL DROP ⏤ House & Techno NYE Party w/ Lucky The Unfortunate • Ray Callahan • Just10 • Omeba** · 21:00 · electronic · 18+ · dj night · [tickets](https://www.axs.com/events/1690335/final-drop-house-techno-nye-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2026-12-final-drop-house-techno-nye-party/)
+
+## Saturday, January 9, 2027
+
+- **Drake Night ⏤ A DJay Mando Dedication Experience w/ dj izzie p** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1716326/drake-night-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-djay-mando/)
 
 ## Friday, January 15, 2027
 
@@ -95,6 +31,14 @@
 
 - **Jesse Williams w/ Riley Downing** · 20:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1640204/jess-williamson-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-jess-williamson/) [spotify](https://open.spotify.com/artist/4pTZeUJcsPHpo8wlPC0uLL)
 
+## Friday, January 29, 2027
+
+- **The TRL Party** · 21:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1727315/the-trl-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-the-trl-party/)
+
+## Sunday, January 31, 2027
+
+- **BabyTron w/ Kasher Quon** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1705103/babytron-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-01-babytron/) [spotify](https://open.spotify.com/artist/0sKsReKseslDlhxmbN6wLk)
+
 ## Tuesday, February 2, 2027
 
 - **Rayland Baxter w/ Dylan LeBlanc** · 20:00 · country/folk/Americana · 18+ · [tickets](https://www.axs.com/events/1611243/rayland-baxter-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-rayland-baxter/) [spotify](https://open.spotify.com/artist/251UrhgNbMr15NLzQ2KyKq)
@@ -102,5 +46,119 @@
 ## Wednesday, February 3, 2027
 
 - **The Hip Abduction w/ Moon Taxi (Acoustic)** · 19:30 · unknown · $30 · 18+ · [tickets](https://www.axs.com/events/1640744/the-hip-abduction-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-the-hip-abduction/) [spotify](https://open.spotify.com/artist/5V46QXboFTCK5MP40SwVRK)
+
+## Friday, February 5, 2027
+
+- **Slippery People ⏤ The Music of Talking Heads** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1705461/slippery-people-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-slippery-people/)
+
+## Saturday, February 6, 2027
+
+- **Dancing in the Moonlight ⏤ A Yacht Rock Party w/ DJ Jake Rudh, Private Oates** · 19:00 · unknown · 18+ · dj night · [tickets](https://www.axs.com/events/1726912/dancing-in-the-moonlight-a-yacht-rock-party-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-dancing-in-the-moonlight-yacht-rock-party/)
+
+## Wednesday, February 10, 2027
+
+- **La Roux w/ Kyle Dion** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1597277/la-roux-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-la-roux/) [spotify](https://open.spotify.com/artist/3K2zB87GZv1krx031en5VA)
+
+## Friday, February 12, 2027
+
+- **Marian Hill w/ Terror Jr** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1605466/marian-hill-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-marian-hill/) [spotify](https://open.spotify.com/artist/1xHQO9GJIW9OXHxGBISYc5)
+
+## Saturday, February 13, 2027
+
+- **Valley w/ Moody Joody** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1597776/valley-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-valley/) [spotify](https://open.spotify.com/artist/7blXVKBSxdFZsIqlhdViKc)
+
+## Sunday, February 14, 2027
+
+- **Hans Williams w/ phin** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1642791/hans-williams-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-hans-williams/) [spotify](https://open.spotify.com/artist/3SEkDN2vusR7CIyehzfJaj)
+
+## Wednesday, February 17, 2027
+
+- **Little Stranger w/ Shwayze, Damn Skippy** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1653826/little-stranger-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-little-stranger/) [spotify](https://open.spotify.com/artist/6nheJ1XoAkaKOLIgHzMbTq)
+
+## Thursday, February 18, 2027
+
+- **Pete Yorn** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1607399/pete-yorn-solo-acoustic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-pete-yorn-solo-acoustic/) [spotify](https://open.spotify.com/artist/5l2EAkfckNPYZbEDbQtEkO)
+
+## Friday, February 19, 2027
+
+- **James Marriott** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1617584/james-marriott-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-james-marriott/) [spotify](https://open.spotify.com/artist/14apS9tKI3K30GK92BNQUL)
+
+## Saturday, February 20, 2027
+
+- **Bo Staloch w/ Ryman** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1615889/bo-staloch-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-bo-staloch/) [spotify](https://open.spotify.com/artist/2EtiCherSxAKu7mnbU8Poh)
+
+## Sunday, February 21, 2027
+
+- **Dogpark w/ Never Ending Fall** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1671230/dogpark-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-dogpark/) [spotify](https://open.spotify.com/artist/2VlmDb05CPERyCZfmZI3x7)
+
+## Thursday, February 25, 2027
+
+- **Tate Butts** · 18:30 · gospel/Christian · all ages · [tickets](https://www.axs.com/events/1670875/tate-butts-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-tate-butts/) [spotify](https://open.spotify.com/artist/32BHM1azoYgb5hwKBDiOm3)
+
+## Friday, February 26, 2027
+
+- **Emo Nite** · 21:00 · rock/indie · 18+ · [tickets](https://www.axs.com/events/1737438/emo-nite-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-emo-nite/) [spotify](https://open.spotify.com/artist/5yLt3AwPEISSiNTpdDPbDU)
+
+## Saturday, February 27, 2027
+
+- **Vansire w/ Babehoven** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1540153/vansire-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-vansire/) [spotify](https://open.spotify.com/artist/6ft7JnxMyZhp7N52qzHymY)
+
+## Sunday, February 28, 2027
+
+- **Penelope Road w/ Arts Fishing Club** · 20:00 · pop · 18+ · [tickets](https://www.axs.com/events/1673435/penelope-road-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-02-penelope-road/) [spotify](https://open.spotify.com/artist/2BxNY82SWxJkGveOWm2oxH)
+
+## Tuesday, March 2, 2027
+
+- **gabriel jacoby w/ Tiger Lewis** · 19:30 · hip-hop/R&B · all ages · [tickets](https://www.axs.com/events/1704184/gabriel-jacoby-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-gabriel-jacoby/) [spotify](https://open.spotify.com/artist/05pLxSVIyZiQTqQnR4QQ9H)
+
+## Thursday, March 4, 2027
+
+- **Adrien Nunez** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1696812/adrien-nunez-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-adrien-nunez/) [spotify](https://open.spotify.com/artist/6R2UojZrKYDr0RiP9jROAJ)
+
+## Friday, March 5, 2027
+
+- **Lennon Stella w/ Kate Stephenson** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1728473/lennon-stella-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-lennon-stella/) [spotify](https://open.spotify.com/artist/1cZQSpDsxgKIX2yW5OR9Ot)
+
+## Saturday, March 6, 2027
+
+- **Crowe Boys w/ Gareth** · 18:45 · unknown · all ages · [tickets](https://www.axs.com/events/1676100/crowe-boys-gareth-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-crowe-boys-gareth/) [spotify](https://open.spotify.com/artist/5k7X7qq43uKpB09FSYS5id)
+
+## Sunday, March 7, 2027
+
+- **Noah Rinker** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1695038/noah-rinker-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-noah-rinker/) [spotify](https://open.spotify.com/artist/7Iz5t3KpNWPtB2uB2YyeN6)
+
+## Tuesday, March 9, 2027
+
+- **Jack Kays w/ Willowake, Dear Cincinnati** · 18:45 · unknown · all ages · [tickets](https://www.axs.com/events/1627864/jack-kays-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-jack-kays/) [spotify](https://open.spotify.com/artist/24qqDoA4BBXVnPOdHBjT54)
+
+## Wednesday, March 10, 2027
+
+- **Jayski w/ The Dawn** · 20:00 · unknown · [info](https://www.jambase.com/show/jayski-and-the-dawn-fine-line-music-cafe-20270310) [spotify](https://open.spotify.com/artist/33wG9ktVFFvNP2e0r73TtL)
+
+## Thursday, March 11, 2027
+
+- **Tropidelic w/ Beach Fly, The Palmer Squares, Brendan Clemente** · 19:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1716965/tropidelic-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tropidelic/) [spotify](https://open.spotify.com/artist/2SGFnb6c73UJd1vT6aGBMl)
+
+## Friday, March 12, 2027
+
+- **Wasia Project** · 19:30 · unknown · all ages · [tickets](https://www.axs.com/events/1607321/wasia-project-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-wasia-project/) [spotify](https://open.spotify.com/artist/7poQNrOwZoUcoqihg4Xex0)
+
+## Saturday, March 13, 2027
+
+- **Caroline Rose** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1663115/caroline-rose-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-caroline-rose/) [spotify](https://open.spotify.com/artist/06W84OT2eFUNVwG85UsxJw)
+
+## Wednesday, March 17, 2027
+
+- **Danielle Ponder** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1646482/danielle-ponder-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-danielle-ponder/) [spotify](https://open.spotify.com/artist/5rZUNweztKBI1Xy3XhYHoJ)
+
+## Thursday, March 18, 2027
+
+- **Týr w/ Dynazty** · 18:00 · unknown · [info](https://www.songkick.com/concerts/43570235-tyr-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6TmGNPW2oDM5uaXBILozGa)
+- **Midnight Tyrannosaurus** · 18:30 · unknown · [info](https://www.songkick.com/concerts/43573457-midnight-tyrannosaurus-at-fine-line?utm_medium=organic&utm_source=microformat) [spotify](https://open.spotify.com/artist/6Z8O8PugLuKyLFVkZLQDRZ)
+- **Týr and Dynazty w/ Dominum, Edge of Paradise** · 18:30 · unknown · 18+ · [tickets](https://www.axs.com/events/1737271/tyr-and-dynazty-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-tyr-dynazty/)
+
+## Friday, March 19, 2027
+
+- **Death From Above 1979 w/ Wine Lips** · 20:00 · unknown · 18+ · [tickets](https://www.axs.com/events/1413496/death-from-above-1979-tickets?skin=fineline) [info](https://first-avenue.com/event/2027-03-death-from-above-1979/) [spotify](https://open.spotify.com/artist/18H0sAptzdwid08XGg1Lcj)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

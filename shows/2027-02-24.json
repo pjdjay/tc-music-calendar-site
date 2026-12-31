@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-24",
+ "count": 3,
+ "shows": [
+  {
+   "id": "a1b7b71d3cb0",
+   "headliner": "B.K. Borison’s Longtime Listener",
+   "openers": [
+    "Lyla Sage"
+   ],
+   "date": "2027-02-24",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "status": "sold_out",
+   "price": "$31 Advance / $36 At The Door",
+   "is_free": false,
+   "source": "https://theparkwaytheater.com/all-events/longtime-listener"
+  },
+  {
+   "id": "a11d27262caf",
+   "headliner": "Twin Temple",
+   "openers": [
+    "Nuovo Testamento"
+   ],
+   "date": "2027-02-24",
+   "start_time": "19:00",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "price": "$39.85",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_KGkY1MxwQ/twin-temple-doomed-lovers-tour",
+   "source": "https://www.livenation.com/event/vv17bZ_KGkY1MxwQ/twin-temple-doomed-lovers-tour",
+   "spotify": "https://open.spotify.com/artist/5NYEE4kgrEZPlM3DxUsTyc"
+  },
+  {
+   "id": "30b3df685b8e",
+   "headliner": "MANIA: The ABBA Tribute",
+   "openers": [],
+   "date": "2027-02-24",
+   "start_time": "19:30",
+   "venue": "Ames Center",
+   "venue_slug": "ames-center",
+   "city": "Burnsville",
+   "genre": "unknown",
+   "price": "$49.45",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/mania-the-abba-tribute-burnsville-minnesota-02-24-2027/event/0600652EBB48A037",
+   "source": "https://www.ticketmaster.com/mania-the-abba-tribute-burnsville-minnesota-02-24-2027/event/0600652EBB48A037"
+  }
+ ]
+}

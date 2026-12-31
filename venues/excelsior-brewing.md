@@ -1,42 +1,31 @@
 # Excelsior Brewing (Excelsior): upcoming shows
 
-9 shows, 2026-11-15 to 2027-02-06. All shows: https://music.tcshows.org/shows.md
+7 shows, 2026-12-30 to 2027-03-23. All shows: https://music.tcshows.org/shows.md
 
 
-## Friday, November 20, 2026
+## Wednesday, December 30, 2026
 
-- **Grunge Unplugged** · 19:00 · rock/indie · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **The Jake and Josie Show w/ Full Band!** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 
-## Saturday, November 21, 2026
+## Friday, January 1, 2027
 
-- **The Whiskies** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **Bring in the New Year w/ a Cold Jump, Cold Beer!** · 09:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 
-## Wednesday, November 25, 2026
+## Saturday, January 9, 2027
 
-- **SWAG** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **Warrior Dog Rescue Adoption Event** · 13:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **Fresh Wax w/ John Klick** · 17:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events) [spotify](https://open.spotify.com/artist/02fFsYbfsLeys3lPhtf1wv)
 
-## Friday, November 27, 2026
+## Friday, January 15, 2027
 
-- **70's Magic Sunshine Band** · 19:30 · rock/indie · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **Checkered Future** · 19:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
 
-## Saturday, November 28, 2026
+## Saturday, January 16, 2027
 
-- **Mike Poot Band** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **School of Rock** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events) [spotify](https://open.spotify.com/artist/7eyKwkXx17LSDi5WrrooGe)
 
-## Friday, December 4, 2026
+## Friday, January 22, 2027
 
-- **Treehorn** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events) [spotify](https://open.spotify.com/artist/150ybCQCIv6ZyeW7iJSO50)
-
-## Saturday, December 5, 2026
-
-- **The Wreck** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
-
-## Friday, December 11, 2026
-
-- **Crash Crouse Christmas Party!** · 19:30 · unknown · $5 · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
-
-## Saturday, December 12, 2026
-
-- **Rough House** · 19:30 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events)
+- **Monica Livorsi** · 18:00 · unknown · [info](https://excelsiorbrew.com/excelsior-excelsior-brewing-co-events) [spotify](https://open.spotify.com/artist/30tFV17BTM4qh9BY0CKY4U)
 
 _Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go._

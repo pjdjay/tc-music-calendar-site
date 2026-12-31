@@ -1,0 +1,60 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-26",
+ "count": 3,
+ "shows": [
+  {
+   "id": "f95f6119c7a9",
+   "headliner": "9:00pmWorker’s Playtime",
+   "openers": [
+    "mike munson"
+   ],
+   "date": "2027-01-26",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/mikemunson_?fqnt=MWd1Y3doeDNzanRteg=="
+  },
+  {
+   "id": "93092d280a08",
+   "headliner": "Goldings - Bernstein - Stewart",
+   "openers": [
+    "Larry Goldings",
+    "Steven Bernstein",
+    "Bill Stewart"
+   ],
+   "date": "2027-01-26",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$41.95+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/series/goldings-bernstein-stewart-organ-trio/2027-01-26/"
+  },
+  {
+   "id": "bba53c81fb56",
+   "headliner": "All The Above",
+   "openers": [
+    "Economic Headwinds",
+    "Sleepy Eye"
+   ],
+   "date": "2027-01-26",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-27",
+   "source": "https://whitesquirrelbar.com/event/all-the-above/"
+  }
+ ]
+}

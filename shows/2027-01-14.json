@@ -1,13 +1,40 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-14",
- "count": 2,
+ "count": 14,
  "shows": [
+  {
+   "id": "11e8cf134396",
+   "headliner": "Fuzzy Math",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/fuzzy-math-3/"
+  },
+  {
+   "id": "65e681bf96a5",
+   "headliner": "Iris Blue",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "18:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "price": "Advance $10 Day of Show $12",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-iris-blue-1-14-2027"
+  },
   {
    "id": "bf4efa03a853",
    "headliner": "Braxton Keith",
@@ -27,6 +54,60 @@
    "spotify": "https://open.spotify.com/artist/5JHw4x1RYIlwNfCq6FNXxf"
   },
   {
+   "id": "5c5440a9e7e0",
+   "headliner": "RISING VOICES - Feet & Bones: Songs for Winter Nights Brethren Bones • Six Feet Deep",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "19:00",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/rising-voices-feet-bones-songs-for-winter-nights-brethren-bones-six-feet-deep-january-14-2027-803556"
+  },
+  {
+   "id": "a88d905e38ab",
+   "headliner": "Those Medley Kids",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "rock/indie",
+   "price": "$35.77+",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/55659799/those-medley-kidscomplete-album-series-minneapolis-dakota",
+   "source": "https://www.dakotacooks.com/event/those-medley-kids-perform-fragile-jan14-2027/"
+  },
+  {
+   "id": "84d401c1cb13",
+   "headliner": "32nd Street Jazz present Legends of Jazz Piano (minus the piano!)",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/32nd-street-jazz-present-legends-of-jazz-piano-minus-the-piano/"
+  },
+  {
+   "id": "694476dc0f87",
+   "headliner": "KayCyy",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$25 ADV / $30 DOS",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/kaycyy-january-2027"
+  },
+  {
    "id": "074af3b93706",
    "headliner": "Portugal. The Man",
    "openers": [
@@ -43,6 +124,108 @@
    "tickets": "https://www.axs.com/events/1676775/portugal-the-man-tickets?skin=firstavenue",
    "source": "https://first-avenue.com/event/2027-01-portugal-the-man/",
    "spotify": "https://open.spotify.com/artist/4kI8Ie27vjvonwaB2ePh8T"
+  },
+  {
+   "id": "ea79e34b3669",
+   "headliner": "Audrey Q",
+   "openers": [
+    "Ted Godbout’s Janus Ensemble"
+   ],
+   "date": "2027-01-14",
+   "start_time": "20:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "doors_time": "18:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13805/2027-01-14?utm_source=icehousempls.com&utm_medium=website&utm_campaign=audrey-q-ted-godbouts-janus-ensemble-20270114",
+   "source": "https://www.icehousempls.com/shows/audrey-q-ted-godbouts-janus-ensemble/",
+   "spotify": "https://open.spotify.com/artist/48PT8mpQTyGdb5NvVV7hA4"
+  },
+  {
+   "id": "b72e0a842871",
+   "headliner": "shrimp olympics LP Release",
+   "openers": [
+    "Muun Bato",
+    "MüLLET"
+   ],
+   "date": "2027-01-14",
+   "start_time": "20:00",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1695438/shrimp-olympics-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-shrimp-olympics/"
+  },
+  {
+   "id": "8f644eb389f4",
+   "headliner": "Toadstool",
+   "openers": [
+    "Yellow Roses",
+    "Aphid"
+   ],
+   "date": "2027-01-14",
+   "start_time": "20:00",
+   "venue": "7th St Entry",
+   "venue_slug": "7th-st-entry",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1730990/toadstool-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-01-toadstool/"
+  },
+  {
+   "id": "2ae0129b3110",
+   "headliner": "Late Night Irish",
+   "openers": [
+    "Dáithí Sproule",
+    "Danny Diamond",
+    "Norah Rendell!"
+   ],
+   "date": "2027-01-14",
+   "start_time": "20:30",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "f5a99e5b37e2",
+   "headliner": "Jon Busker",
+   "openers": [
+    "Ski Club",
+    "Cain",
+    "Co."
+   ],
+   "date": "2027-01-14",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-15",
+   "source": "https://whitesquirrelbar.com/event/jon-busker-w-ski-club-cain-co/"
+  },
+  {
+   "id": "14736e4c2187",
+   "headliner": "The Daily Norm",
+   "openers": [],
+   "date": "2027-01-14",
+   "start_time": "21:30",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thedailynorm1586?xtok=MXY0YnN2aWE0Mnp4Yg==",
+   "spotify": "https://open.spotify.com/artist/0BFq7UBq3Nqz3AlBTpRhCE"
   }
  ]
 }

@@ -1,0 +1,28 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-18",
+ "count": 1,
+ "shows": [
+  {
+   "id": "6515fc02a042",
+   "headliner": "Pete Yorn",
+   "openers": [],
+   "date": "2027-02-18",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1607399/pete-yorn-solo-acoustic-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-pete-yorn-solo-acoustic/",
+   "spotify": "https://open.spotify.com/artist/5l2EAkfckNPYZbEDbQtEkO"
+  }
+ ]
+}

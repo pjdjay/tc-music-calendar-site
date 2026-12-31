@@ -1,0 +1,204 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-01-05",
+ "count": 12,
+ "shows": [
+  {
+   "id": "1ce4994635b5",
+   "headliner": "Ira",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "06:30",
+   "venue": "Pilllar Forum",
+   "venue_slug": "pilllar-forum",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "06:00",
+   "price": "Advance $10 Day of Show $12",
+   "is_free": false,
+   "source": "https://www.pilllar.com/collections/tickets/products/music-ira-1-5-2027"
+  },
+  {
+   "id": "9b43c1a50ef0",
+   "headliner": "Old Fashioned Tuesday!",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "16:00",
+   "venue": "10K Brewing",
+   "venue_slug": "10k-brewing",
+   "city": "Anoka",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every Tuesday",
+   "price": "$6",
+   "is_free": false,
+   "source": "https://10kbrew.com/event/6-old-fashioned-tuesday-6/"
+  },
+  {
+   "id": "42281c690e48",
+   "headliner": "Thomas Sticha",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/thomas-sticha/",
+   "spotify": "https://open.spotify.com/artist/0l16reYqmLwCXePRrQKpf4"
+  },
+  {
+   "id": "10222733ee5a",
+   "headliner": "Worker’s Playtime",
+   "openers": [
+    "Steve Brantseg"
+   ],
+   "date": "2027-01-05",
+   "start_time": "18:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://331club.com/"
+  },
+  {
+   "id": "ba8d9edf2227",
+   "headliner": "Groovy Tuesday Dance Party",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "18:30",
+   "venue": "Hook and Ladder",
+   "venue_slug": "hook-and-ladder",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every first Tuesday",
+   "age": "21+",
+   "source": "https://thehookmpls.com/shows/groovy-tuesday-dance-party-january-05-2027-821384"
+  },
+  {
+   "id": "65ba87b61ac7",
+   "headliner": "Brittany Davis",
+   "openers": [
+    "Black Thunder"
+   ],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$41.95+",
+   "is_free": false,
+   "source": "https://www.dakotacooks.com/event/brittany-davis-black-thunder-jan5-2026/"
+  },
+  {
+   "id": "d4935a45358c",
+   "headliner": "New Band Night #45",
+   "openers": [
+    "Moneybones",
+    "Sigcell",
+    "Sodalites",
+    "23Watts"
+   ],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Green Room",
+   "venue_slug": "green-room",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://tickets.venuepilot.com/e/new-band-night-45-2027-01-05-green-room-minneapolis-72759f",
+   "source": "https://www.greenroommn.com/events#/events/194940"
+  },
+  {
+   "id": "0be687cad24e",
+   "headliner": "We Belong To Each Other: Sarah Morris",
+   "openers": [
+    "the Sometimes Guys",
+    "Live"
+   ],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "hidden_category": "residency",
+   "recurrence": "every Tuesday",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://icehouse.turntabletickets.com/shows/13918/2027-01-05?utm_source=icehousempls.com&utm_medium=website&utm_campaign=sarah-morris-the-sometimes-guys-20270105",
+   "source": "https://www.icehousempls.com/shows/we-belong-to-each-other-sarah-morris-the-sometimes-guys-live/"
+  },
+  {
+   "id": "c599d5074438",
+   "headliner": "Red Planet",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "MetroNOME Brewery",
+   "venue_slug": "metronome-brewery",
+   "city": "St. Paul",
+   "genre": "jazz/blues",
+   "source": "https://metronomebrewery.com/live-music/red-planet-25/2027-01-05/"
+  },
+  {
+   "id": "638b40e64d9f",
+   "headliner": "Tuesday Nights",
+   "openers": [
+    "Steven Stoehr"
+   ],
+   "date": "2027-01-05",
+   "start_time": "19:00",
+   "venue": "Troubadour",
+   "venue_slug": "troubadour",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every Tuesday",
+   "source": "https://troubadourwinebar.com/events",
+   "spotify": "https://open.spotify.com/artist/0rjG5Um5dZLaDogS8VWp9G"
+  },
+  {
+   "id": "2ab94f835b93",
+   "headliner": "David Berman Tribute",
+   "openers": [],
+   "date": "2027-01-05",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-06",
+   "source": "https://whitesquirrelbar.com/event/david-berman-tribute/"
+  },
+  {
+   "id": "821623a1ccf8",
+   "headliner": "Red Eye Ruby",
+   "openers": [
+    "Sawtooth Witch",
+    "Caley Factoria",
+    "l and Friends"
+   ],
+   "date": "2027-01-05",
+   "start_time": "21:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every Tuesday",
+   "source": "https://www.instagram.com/redeyerubymusic?vrfl=bzY0Nm55aXRyYWh5",
+   "spotify": "https://open.spotify.com/artist/6emFJU6iNJH3vhSnANsXiO"
+  }
+ ]
+}

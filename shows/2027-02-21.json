@@ -1,0 +1,124 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-21",
+ "count": 7,
+ "shows": [
+  {
+   "id": "c29fd0663a70",
+   "headliner": "Te amo. Te quiero. Te adoro.",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "16:00",
+   "venue": "Ordway Center",
+   "venue_slug": "ordway-center",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://ordway.org/events/border-crossing-te-amo/"
+  },
+  {
+   "id": "4849967f735b",
+   "headliner": "Caskets",
+   "openers": [
+    "Nerv",
+    "True North"
+   ],
+   "date": "2027-02-21",
+   "start_time": "18:30",
+   "venue": "Varsity Theater",
+   "venue_slug": "varsity-theater",
+   "city": "Minneapolis",
+   "genre": "metal/punk",
+   "price": "$33.15",
+   "is_free": false,
+   "tickets": "https://www.livenation.com/event/vv17bZ_4GkM9hi3L/caskets",
+   "source": "https://www.livenation.com/event/vv17bZ_4GkM9hi3L/caskets",
+   "spotify": "https://open.spotify.com/artist/2XIbOWDT5vZPW7jNyzdfcK"
+  },
+  {
+   "id": "7759bfe52aef",
+   "headliner": "102.1 K102 Secret Show #7",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "19:00",
+   "venue": "Myth Live",
+   "venue_slug": "myth-live",
+   "city": "Maplewood",
+   "genre": "unknown",
+   "doors_time": "17:30",
+   "tickets": "https://www.etix.com/ticket/p/71838635/1021-k102-secret-show-7-maplewood-myth-live?partner_id=100",
+   "source": "https://mythlive.com/event/102-1-k102-secret-show-7/myth-live/st-paul-minnesota/"
+  },
+  {
+   "id": "7b7f717bf725",
+   "headliner": "Robert Cray",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "19:00",
+   "venue": "Skyway Theatre",
+   "venue_slug": "skyway-theatre",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.songkick.com/concerts/43539476-robert-cray-at-skyway-theatre?utm_medium=organic&utm_source=microformat",
+   "spotify": "https://open.spotify.com/artist/6eMlKSBFAoXVJLoeHmwKEj"
+  },
+  {
+   "id": "1fb88f0b0bd3",
+   "headliner": "Solas",
+   "openers": [
+    "Moira Smiley",
+    "Winifred Horan",
+    "Seamus Egan",
+    "Alan G. Murray"
+   ],
+   "date": "2027-02-21",
+   "start_time": "19:00",
+   "venue": "Parkway Theater",
+   "venue_slug": "parkway-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$30 Advance / $35 At The Door",
+   "is_free": false,
+   "tickets": "https://link.dice.fm/z078efaa7ad6",
+   "source": "https://theparkwaytheater.com/all-events/solas-shamrock-city",
+   "spotify": "https://open.spotify.com/artist/2CGGUtRYybRjQmuUwXugeP"
+  },
+  {
+   "id": "18c08ed44725",
+   "headliner": "Dogpark",
+   "openers": [
+    "Never Ending Fall"
+   ],
+   "date": "2027-02-21",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1671230/dogpark-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-dogpark/",
+   "spotify": "https://open.spotify.com/artist/2VlmDb05CPERyCZfmZI3x7"
+  },
+  {
+   "id": "889d79389fa0",
+   "headliner": "Reality Gays",
+   "openers": [],
+   "date": "2027-02-21",
+   "start_time": "20:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1695540/reality-gays-tickets?skin=firstavenue",
+   "source": "https://first-avenue.com/event/2027-02-reality-gays/"
+  }
+ ]
+}

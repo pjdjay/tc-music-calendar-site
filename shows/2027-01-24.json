@@ -1,24 +1,226 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "date": "2027-01-24",
- "count": 1,
+ "count": 15,
  "shows": [
   {
-   "id": "ed0fbac3fbf9",
-   "headliner": "Chamber Music in the Hall",
+   "id": "2258d2dba48b",
+   "headliner": "Peter Meyer",
    "openers": [],
    "date": "2027-01-24",
-   "start_time": null,
-   "venue": "Orchestra Hall",
-   "venue_slug": "orchestra-hall",
+   "start_time": "13:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://whitesquirrelbar.com/event/peter-meyer/"
+  },
+  {
+   "id": "bde8c612d89a",
+   "headliner": "The Beautiful Buffalo Dreamers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "15:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
    "city": "Minneapolis",
-   "genre": "classical",
-   "source": "https://www.minnesotaorchestra.org/tickets/calendar"
+   "genre": "unknown",
+   "source": "https://www.instagram.com/thebeautifulbuffalodreamers?gwpx=OW0xMHlodXVhZHA5"
+  },
+  {
+   "id": "b2c1fb5e4bcb",
+   "headliner": "The Ladies Music Club",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "15:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/the-ladies-music-club/?lre_date=2027-01-24"
+  },
+  {
+   "id": "0f7db01a6768",
+   "headliner": "Cameron Wright",
+   "openers": [
+    "Ozone Creations"
+   ],
+   "date": "2027-01-24",
+   "start_time": "17:00",
+   "venue": "Icehouse",
+   "venue_slug": "icehouse",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "16:00",
+   "price": "$15 adv / $22 door",
+   "is_free": false,
+   "age": "21+",
+   "tickets": "https://tix.gobo.show/events/event/kqWp6oWH07Vlq5tN93Yq/dates/KNkOHItd51opZyAfmlmj?utm_source=icehousempls.com&utm_medium=website&utm_campaign=cameron-wright-20270124",
+   "source": "https://www.icehousempls.com/shows/cameron-wright-with-ozone-creations/"
+  },
+  {
+   "id": "1eee74626e41",
+   "headliner": "Hurricane Harold Trio",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "17:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://thedublinerpub.com/show/hurricane-harold-trio/?lre_date=2027-01-24"
+  },
+  {
+   "id": "fbd5029cc397",
+   "headliner": "Dan Rumsey",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "2a36f33cd7ff",
+   "headliner": "St Paul Mudsteppers",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://whitesquirrelbar.com/event/st-paul-mudsteppers/"
+  },
+  {
+   "id": "456b313e98e4",
+   "headliner": "Humbletown and Friends",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:30",
+   "venue": "Celtic Junction",
+   "venue_slug": "celtic-junction",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "price": "$20.00",
+   "is_free": false,
+   "source": "https://celticjunction.org/events/hunbletown-2027/"
+  },
+  {
+   "id": "da4adb170bca",
+   "headliner": "Society of Chemists",
+   "openers": [
+    "Heyarlo"
+   ],
+   "date": "2027-01-24",
+   "start_time": "19:00",
+   "venue": "Dakota Jazz Club",
+   "venue_slug": "dakota-jazz-club",
+   "city": "Minneapolis",
+   "genre": "jazz/blues",
+   "price": "$30.62+",
+   "is_free": false,
+   "tickets": "https://www.etix.com/ticket/p/85418675/society-of-chemists-heyarlo-minneapolis-dakota",
+   "source": "https://www.dakotacooks.com/series/society-of-chemists-heyarlo/2027-01-24/",
+   "spotify": "https://open.spotify.com/artist/06vtyMuggS4ebwf2L76nnk"
+  },
+  {
+   "id": "cbd204217b10",
+   "headliner": "BRAINGIVER: Life Is A Blessing That Ends (feat. Dustin Zahn)",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "19:00",
+   "venue": "Berlin",
+   "venue_slug": "berlin",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$15",
+   "is_free": false,
+   "source": "https://www.berlinmpls.com/calendar/braingiver-2027-residency-week-4"
+  },
+  {
+   "id": "251991a750d3",
+   "headliner": "The Real Chuck NORAD",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "19:00",
+   "venue": "331 Club",
+   "venue_slug": "331-club",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.instagram.com/the_real_chuck_norad?igsh=MWM1amt4bnVyYmh4Zw==",
+   "spotify": "https://open.spotify.com/artist/4MFh9xgWFLrVEFSt18J7MV"
+  },
+  {
+   "id": "46280a081fdb",
+   "headliner": "Charlie Parr",
+   "openers": [
+    "The Spine Stealers"
+   ],
+   "date": "2027-01-24",
+   "start_time": "19:30",
+   "venue": "Turf Club",
+   "venue_slug": "turf-club",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "age": "21+",
+   "tickets": "https://www.axs.com/events/1690428/charlie-parr-tickets?skin=turfclub",
+   "source": "https://first-avenue.com/event/2027-01-charlie-parr-wk4/",
+   "spotify": "https://open.spotify.com/artist/2OOAWkt15smEKXtNNLtaNG"
+  },
+  {
+   "id": "a5c1391db59a",
+   "headliner": "Colin Hay",
+   "openers": [
+    "Chris Trapper",
+    "DJ Jake Rudh - Night 1",
+    "DJ Jake Rudh"
+   ],
+   "date": "2027-01-24",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "source": "https://www.thecedar.org/events/colin-hay-night-1",
+   "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
+  },
+  {
+   "id": "4bde26ed9f7d",
+   "headliner": "Sunday Trad Session",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "20:00",
+   "venue": "Dubliner Pub",
+   "venue_slug": "dubliner-pub",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://thedublinerpub.com/show/sunday-trad-session/?lre_date=2027-01-24"
+  },
+  {
+   "id": "9d169eb75a34",
+   "headliner": "Benny",
+   "openers": [
+    "Edgar Gonzalez",
+    "nbn&k5"
+   ],
+   "date": "2027-01-24",
+   "start_time": "21:00",
+   "venue": "White Squirrel",
+   "venue_slug": "white-squirrel",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "end_date": "2027-01-25",
+   "source": "https://whitesquirrelbar.com/event/benny/"
   }
  ]
 }

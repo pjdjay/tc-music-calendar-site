@@ -1,19 +1,31 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Waldmann Brewery",
  "city": "St. Paul",
- "count": 8,
+ "count": 14,
  "shows": [
   {
-   "id": "4b12a1ed233f",
-   "headliner": "Joe Nicola",
+   "id": "02bba97830e3",
+   "headliner": "Sarah Morris and Lars-Erik Larson",
    "openers": [],
-   "date": "2026-11-16",
+   "date": "2027-01-03",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "123cfdb00445",
+   "headliner": "Greengrass Collective",
+   "openers": [],
+   "date": "2027-01-04",
    "start_time": "19:00",
    "venue": "Waldmann Brewery",
    "venue_slug": "waldmann-brewery",
@@ -22,50 +34,10 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
-   "id": "376d3ed34e1a",
-   "headliner": "Pop Wagner & Mumblin' Drew",
-   "openers": [],
-   "date": "2026-11-18",
-   "start_time": "19:00",
-   "venue": "Waldmann Brewery",
-   "venue_slug": "waldmann-brewery",
-   "city": "St. Paul",
-   "genre": "country/folk/Americana",
-   "source": "https://waldmannbrewery.com/news-events/"
-  },
-  {
-   "id": "3e20e30cc055",
-   "headliner": "Late Night Irish",
-   "openers": [
-    "Smack Walser",
-    "Brian Miller",
-    "William Cramer!"
-   ],
-   "date": "2026-11-19",
-   "start_time": "20:30",
-   "venue": "Waldmann Brewery",
-   "venue_slug": "waldmann-brewery",
-   "city": "St. Paul",
-   "genre": "Celtic/Irish",
-   "source": "https://waldmannbrewery.com/news-events/"
-  },
-  {
-   "id": "e288eab21495",
-   "headliner": "Dan Newton",
-   "openers": [],
-   "date": "2026-11-23",
-   "start_time": "19:00",
-   "venue": "Waldmann Brewery",
-   "venue_slug": "waldmann-brewery",
-   "city": "St. Paul",
-   "genre": "unknown",
-   "source": "https://waldmannbrewery.com/news-events/"
-  },
-  {
-   "id": "522a54df3175",
+   "id": "4caafba699d7",
    "headliner": "Three On A Match",
    "openers": [],
-   "date": "2026-11-25",
+   "date": "2027-01-06",
    "start_time": "19:00",
    "venue": "Waldmann Brewery",
    "venue_slug": "waldmann-brewery",
@@ -75,14 +47,14 @@
    "spotify": "https://open.spotify.com/artist/12LSOoE9FJpHhA1e7F8bH2"
   },
   {
-   "id": "a527d91e01c1",
+   "id": "f973bf01d6c4",
    "headliner": "Late Night Irish",
    "openers": [
-    "Gavin Strappe",
-    "Danny Diamond",
-    "Dáithí Sproule!"
+    "Laura MacKenzie",
+    "Ben Yats",
+    "Brian Miller!"
    ],
-   "date": "2026-12-03",
+   "date": "2027-01-07",
    "start_time": "20:30",
    "venue": "Waldmann Brewery",
    "venue_slug": "waldmann-brewery",
@@ -91,10 +63,10 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
-   "id": "2cce38ad2203",
-   "headliner": "Sarah Morris and Lars-Erik Larson",
+   "id": "bcc6ff844b8d",
+   "headliner": "Nick Jordan & Dick Danaher",
    "openers": [],
-   "date": "2026-12-06",
+   "date": "2027-01-10",
    "start_time": "18:00",
    "venue": "Waldmann Brewery",
    "venue_slug": "waldmann-brewery",
@@ -103,10 +75,120 @@
    "source": "https://waldmannbrewery.com/news-events/"
   },
   {
-   "id": "3834cc8150b6",
-   "headliner": "Zak Stelter & friends",
+   "id": "9e5f051f7d6b",
+   "headliner": "Matt Yetter",
    "openers": [],
-   "date": "2026-12-07",
+   "date": "2027-01-11",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/",
+   "spotify": "https://open.spotify.com/artist/0qd4Twx6bbXWO1cgORWkmb"
+  },
+  {
+   "id": "2ae0129b3110",
+   "headliner": "Late Night Irish",
+   "openers": [
+    "Dáithí Sproule",
+    "Danny Diamond",
+    "Norah Rendell!"
+   ],
+   "date": "2027-01-14",
+   "start_time": "20:30",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "c51e28d894fb",
+   "headliner": "Friday",
+   "openers": [
+    "January 15th- Allina/United Family Residents Gathering: 20-24 guests",
+    "6:30pm-8:30pm"
+   ],
+   "date": "2027-01-15",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "hidden_category": "residency",
+   "recurrence": "every Friday",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "afde67cd5843",
+   "headliner": "Dan Schwartz and Nick Salisbury",
+   "openers": [],
+   "date": "2027-01-17",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "dcac9642b946",
+   "headliner": "Joe Nicola",
+   "openers": [],
+   "date": "2027-01-18",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "57c11b6d5ce2",
+   "headliner": "Pop Wagner & Mumblin' Drew",
+   "openers": [],
+   "date": "2027-01-20",
+   "start_time": "19:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "country/folk/Americana",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "fa7bc5eb4f45",
+   "headliner": "Late Night Irish",
+   "openers": [
+    "Mary Vanorny",
+    "Brian Miller",
+    "John McCormick!"
+   ],
+   "date": "2027-01-21",
+   "start_time": "20:30",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "Celtic/Irish",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "fbd5029cc397",
+   "headliner": "Dan Rumsey",
+   "openers": [],
+   "date": "2027-01-24",
+   "start_time": "18:00",
+   "venue": "Waldmann Brewery",
+   "venue_slug": "waldmann-brewery",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "source": "https://waldmannbrewery.com/news-events/"
+  },
+  {
+   "id": "8d18ca7cb89c",
+   "headliner": "Dan Newton",
+   "openers": [],
+   "date": "2027-01-25",
    "start_time": "19:00",
    "venue": "Waldmann Brewery",
    "venue_slug": "waldmann-brewery",

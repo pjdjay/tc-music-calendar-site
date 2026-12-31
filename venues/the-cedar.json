@@ -1,199 +1,120 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "The Cedar",
  "city": "Minneapolis",
- "count": 12,
+ "count": 6,
  "shows": [
   {
-   "id": "2af0174a3e8c",
-   "headliner": "Duo Andalus",
-   "openers": [],
-   "date": "2026-11-15",
-   "start_time": "19:30",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "Latin",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/an-evening-with-duo-andalus"
-  },
-  {
-   "id": "aeaa4a4469ca",
-   "headliner": "Jake Blount",
+   "id": "0460857eec84",
+   "headliner": "Kelley Smith",
    "openers": [
-    "Sprig of That"
+    "the Mike Munson Trio",
+    "The Laplants",
+    "Mike Munson"
    ],
-   "date": "2026-11-19",
-   "start_time": "19:30",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "price": "$10",
-   "is_free": false,
-   "source": "https://www.thecedar.org/events/the-cedar-presents-jake-blount-with-sprig-of-that",
-   "spotify": "https://open.spotify.com/artist/63yfJDmaBbifNzvWUUdpv1"
-  },
-  {
-   "id": "cea332acca26",
-   "headliner": "Origins to Ovation",
-   "openers": [],
-   "date": "2026-11-20",
-   "start_time": "18:00",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "classical",
-   "doors_time": "17:30",
-   "source": "https://www.thecedar.org/events/orgins-to-ovation"
-  },
-  {
-   "id": "03906d9c13eb",
-   "headliner": "John Gorka",
-   "openers": [],
-   "date": "2026-11-21",
-   "start_time": "20:00",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "price": "$10",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZdjs",
-   "source": "https://www.thecedar.org/events/an-evening-with-john-gorka-2026",
-   "spotify": "https://open.spotify.com/artist/2MWKhzU2iggdtLs4xLTqrP"
-  },
-  {
-   "id": "70918b9bf243",
-   "headliner": "Alla Boara",
-   "openers": [],
-   "date": "2026-11-22",
-   "start_time": "19:30",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "world/other",
-   "doors_time": "19:00",
-   "price": "$10",
-   "is_free": false,
-   "tickets": "https://www.ticketmaster.com/event/Z7r9jZ1AAZa-f",
-   "source": "https://www.thecedar.org/events/the-cedar-presents-an-evening-with-alla-boara",
-   "spotify": "https://open.spotify.com/artist/3Jt42I8z4pf1ZnaJBpwTGZ"
-  },
-  {
-   "id": "ee0e1a969868",
-   "headliner": "Pieta Brown",
-   "openers": [
-    "Courtney Hartman"
-   ],
-   "date": "2026-11-28",
-   "start_time": "20:00",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/pieta-brown"
-  },
-  {
-   "id": "3035163b32c0",
-   "headliner": "The Wildwoods",
-   "openers": [
-    "LaPlant Road"
-   ],
-   "date": "2026-12-02",
-   "start_time": "19:30",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/the-wildwoods-2026"
-  },
-  {
-   "id": "1aa117cbbd47",
-   "headliner": "Peter Mulvey",
-   "openers": [],
-   "date": "2026-12-03",
-   "start_time": "19:30",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "country/folk/Americana",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/an-evening-with-peter-mulvey-and-friends"
-  },
-  {
-   "id": "88122b6c0cdd",
-   "headliner": "Dos Santos",
-   "openers": [
-    "KG4",
-    "DJ Miguel Vargas"
-   ],
-   "date": "2026-12-04",
-   "start_time": "20:00",
-   "venue": "The Cedar",
-   "venue_slug": "the-cedar",
-   "city": "Minneapolis",
-   "genre": "Latin",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/dos-santos"
-  },
-  {
-   "id": "4589a4f10711",
-   "headliner": "Arlen",
-   "openers": [
-    "Abby Webster"
-   ],
-   "date": "2026-12-05",
+   "date": "2027-01-08",
    "start_time": "20:00",
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/arlen-with-abby-webster",
-   "spotify": "https://open.spotify.com/artist/5O6aSojwSiK1j8hOm6Akph"
+   "price": "$12.90",
+   "is_free": false,
+   "source": "https://www.thecedar.org/events/kelley-smith-and-the-laplants",
+   "spotify": "https://open.spotify.com/artist/4xaPr27HXJdahEuyBk0EVt"
   },
   {
-   "id": "f4b608572468",
-   "headliner": "Maddie Thies",
+   "id": "b8851f546753",
+   "headliner": "Antje Duvekot",
    "openers": [
-    "Squinny",
-    "The Nunnery",
-    "Sachi Keiko"
+    "David Berkeley"
    ],
-   "date": "2026-12-11",
-   "start_time": "19:30",
+   "date": "2027-01-16",
+   "start_time": "20:00",
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
    "genre": "unknown",
-   "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/maddie-thies",
-   "spotify": "https://open.spotify.com/artist/6uFMSAtb6jrFk9n4SkDIPC"
+   "price": "$15.40",
+   "is_free": false,
+   "source": "https://www.jambase.com/show/antje-duvekot-the-cedar-20270116",
+   "spotify": "https://open.spotify.com/artist/31XQG7XFy8NkgA1ZLPZM3S"
   },
   {
-   "id": "a49c136ab8c0",
-   "headliner": "Nathan Graham and Good Company",
+   "id": "a6e089f9823e",
+   "headliner": "Alela Diane",
    "openers": [
-    "Molly Dean"
+    "Shannon Lay"
    ],
-   "date": "2026-12-12",
+   "date": "2027-01-22",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "source": "https://www.jambase.com/show/alela-diane-the-cedar-20270122",
+   "spotify": "https://open.spotify.com/artist/2QIHd0B2VIKlmLyoq4lUr7"
+  },
+  {
+   "id": "7f81a6d2530f",
+   "headliner": "On A Winter's Night",
+   "openers": [
+    "Cliff Eberhardt",
+    "John Gorka",
+    "Lucy Kaplansky",
+    "Patty Larkin"
+   ],
+   "date": "2027-01-23",
    "start_time": "20:00",
    "venue": "The Cedar",
    "venue_slug": "the-cedar",
    "city": "Minneapolis",
    "genre": "unknown",
    "doors_time": "19:00",
-   "source": "https://www.thecedar.org/events/nathan-graham"
+   "tickets": "https://www.etix.com/ticket/p/91295465/on-a-winters-night-featuring-cliff-eberhardtjohn-gorkalucy-kaplanskypatty-larkin-minneapolis-the-cedar",
+   "source": "https://www.thecedar.org/events/on-a-winters-night"
+  },
+  {
+   "id": "a5c1391db59a",
+   "headliner": "Colin Hay",
+   "openers": [
+    "Chris Trapper",
+    "DJ Jake Rudh - Night 1",
+    "DJ Jake Rudh"
+   ],
+   "date": "2027-01-24",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "source": "https://www.thecedar.org/events/colin-hay-night-1",
+   "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
+  },
+  {
+   "id": "c7569696969a",
+   "headliner": "Colin Hay",
+   "openers": [
+    "Chris Trapper",
+    "DJ Jake Rudh - Night 2",
+    "DJ Jake Rudh"
+   ],
+   "date": "2027-01-25",
+   "start_time": "20:00",
+   "venue": "The Cedar",
+   "venue_slug": "the-cedar",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "doors_time": "19:00",
+   "source": "https://www.thecedar.org/events/colin-hay-night-2",
+   "spotify": "https://open.spotify.com/artist/5mxB08ktCukEhGMg2YZeEv"
   }
  ]
 }

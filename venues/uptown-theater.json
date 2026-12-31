@@ -1,48 +1,121 @@
 {
- "generated_at": "2026-11-15T11:38:46+00:00",
- "window_start": "2026-11-15",
- "window_end": "2027-02-06",
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
  "timezone": "America/Chicago",
  "source": "https://music.tcshows.org/",
  "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
  "venue": "Uptown Theater",
  "city": "Minneapolis",
- "count": 2,
+ "count": 6,
  "shows": [
   {
-   "id": "9f4577f47f3f",
-   "headliner": "Shaun Cassidy",
-   "openers": [],
-   "date": "2026-11-21",
+   "id": "15295e4a3c9b",
+   "headliner": "Space Laces",
+   "openers": [
+    "Moody Good",
+    "Automhate"
+   ],
+   "date": "2027-01-29",
+   "start_time": "20:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "electronic",
+   "price": "$36.25",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://www.livenation.com/event/vv1AkZkpdGkeN4_ba/space-laces-18",
+   "source": "https://www.livenation.com/event/vv1AkZkpdGkeN4_ba/space-laces-18",
+   "spotify": "https://open.spotify.com/artist/37PZXblQTqpEWGdjctNcGP"
+  },
+  {
+   "id": "29d74306c717",
+   "headliner": "Houndmouth",
+   "openers": [
+    "Oliver Hazard"
+   ],
+   "date": "2027-02-13",
    "start_time": "19:00",
    "venue": "Uptown Theater",
    "venue_slug": "uptown-theater",
    "city": "Minneapolis",
-   "genre": "pop",
-   "price": "$71",
+   "genre": "rock/indie",
+   "price": "$41.25",
    "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_CXTIV4v/shaun-cassidy-unwrapped-songs-stories-for-the-holidays",
-   "source": "https://www.livenation.com/event/vvG1bZ_CXTIV4v/shaun-cassidy-unwrapped-songs-stories-for-the-holidays",
-   "spotify": "https://open.spotify.com/artist/6XJ5IHDtW2OkjtwVllkANt"
+   "tickets": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
+   "source": "https://www.livenation.com/event/vv1AkZkpeGkd_ArOL/houndmouth",
+   "spotify": "https://open.spotify.com/artist/7EGwUS3c5dXduO4sMyLWC5"
   },
   {
-   "id": "df3035d01146",
-   "headliner": "Turnover",
+   "id": "a277da71b696",
+   "headliner": "Electric Helix",
+   "openers": [],
+   "date": "2027-02-20",
+   "start_time": "21:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "age": "18+",
+   "tickets": "https://www.livenation.com/event/vv17bZ_4GkDF2Wo5/liquid-stranger-presents-electric-helix-18",
+   "source": "https://www.livenation.com/event/vv17bZ_4GkDF2Wo5/liquid-stranger-presents-electric-helix-18"
+  },
+  {
+   "id": "b0e9e68e7963",
+   "headliner": "Liquid Stranger",
    "openers": [
-    "Nothing",
-    "Trauma Ray"
+    "Sully",
+    "Twopercent",
+    "Chozen"
    ],
-   "date": "2026-11-24",
+   "date": "2027-02-20",
+   "start_time": "21:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "electronic",
+   "price": "$50.35",
+   "is_free": false,
+   "age": "18+",
+   "tickets": "https://www.ticketmaster.com/liquid-stranger-presents-electric-helix-18-minneapolis-minnesota-02-20-2027/event/0600655EC83FD44B",
+   "source": "https://www.ticketmaster.com/liquid-stranger-presents-electric-helix-18-minneapolis-minnesota-02-20-2027/event/0600655EC83FD44B",
+   "spotify": "https://open.spotify.com/artist/4YJsSCuag8W1TFTgSeEc2k"
+  },
+  {
+   "id": "cfaf62b3c865",
+   "headliner": "Polyphia",
+   "openers": [
+    "Ladrones",
+    "RJ Pasin"
+   ],
+   "date": "2027-02-23",
    "start_time": "18:30",
    "venue": "Uptown Theater",
    "venue_slug": "uptown-theater",
    "city": "Minneapolis",
    "genre": "rock/indie",
-   "price": "$45.75",
+   "price": "$64",
    "is_free": false,
-   "tickets": "https://www.livenation.com/event/vvG1bZ_ukU-reR/turnover-down-on-earth-tour-15",
-   "source": "https://www.livenation.com/event/vvG1bZ_ukU-reR/turnover-down-on-earth-tour-15",
-   "spotify": "https://open.spotify.com/artist/0gLjJuczGWhqKVMmVpIT52"
+   "tickets": "https://www.livenation.com/event/vv16kZkfbfAZACG5v8/polyphia-be-not-afraid-world-tour",
+   "source": "https://www.livenation.com/event/vv16kZkfbfAZACG5v8/polyphia-be-not-afraid-world-tour",
+   "spotify": "https://open.spotify.com/artist/4vGrte8FDu062Ntj0RsPiZ"
+  },
+  {
+   "id": "71d25d7c2818",
+   "headliner": "comehelpglo",
+   "openers": [],
+   "date": "2027-02-26",
+   "start_time": "19:00",
+   "venue": "Uptown Theater",
+   "venue_slug": "uptown-theater",
+   "city": "Minneapolis",
+   "genre": "hip-hop/R&B",
+   "price": "$149.85",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/comehelpglo-minneapolis-minnesota-02-26-2027/event/0600656EB869C2E3",
+   "source": "https://www.livenation.com/event/vv17bZ_pGkBzQj5N/comehelpglo",
+   "spotify": "https://open.spotify.com/artist/5Z9nWuFMEQ97O7ixur2c8l"
   }
  ]
 }

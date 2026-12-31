@@ -1,0 +1,136 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "venue": "Palace Theatre",
+ "city": "St. Paul",
+ "count": 7,
+ "shows": [
+  {
+   "id": "56767c1ea3c2",
+   "headliner": "Grace Potter",
+   "openers": [
+    "Pokey LaFarge",
+    "The Trespassers"
+   ],
+   "date": "2027-02-12",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "rock/indie",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1695020/grace-potter-the-trespassers-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-02-grace-potter-the-trespassers/",
+   "spotify": "https://open.spotify.com/artist/1PJVVIeS5Wu0wbZDhtC0Ht"
+  },
+  {
+   "id": "5b759a50f3b8",
+   "headliner": "Hippo Campus",
+   "openers": [],
+   "date": "2027-02-26",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1746030/hippo-campus-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-02-hippo-campus-fri/",
+   "spotify": "https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A"
+  },
+  {
+   "id": "595da884951a",
+   "headliner": "Hippo Campus",
+   "openers": [],
+   "date": "2027-02-27",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1746792/hippo-campus-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-02-hippo-campus-sat/",
+   "spotify": "https://open.spotify.com/artist/1btWGBz4Uu1HozTwb2Lm8A"
+  },
+  {
+   "id": "9060e1769c09",
+   "headliner": "Ashe",
+   "openers": [
+    "Claire Rosinkranz"
+   ],
+   "date": "2027-03-05",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1665547/ashe-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-ashe/",
+   "spotify": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
+  },
+  {
+   "id": "246842a8bc54",
+   "headliner": "Clutch",
+   "openers": [
+    "Corrosion of Conformity",
+    "Agnostic Front",
+    "Chuck Ragan"
+   ],
+   "date": "2027-03-07",
+   "start_time": "18:00",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "17:00",
+   "age": "all_ages",
+   "tickets": "https://www.axs.com/events/1683722/clutch-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-clutch/",
+   "spotify": "https://open.spotify.com/artist/161AC1AVRkIGIMxyj5djFQ"
+  },
+  {
+   "id": "b2f53017a64b",
+   "headliner": "Greensky Bluegrass",
+   "openers": [
+    "Miles Miller"
+   ],
+   "date": "2027-03-12",
+   "start_time": "19:30",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "unknown",
+   "doors_time": "18:30",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1669641/greensky-bluegrass-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-greensky-bluegrass/",
+   "spotify": "https://open.spotify.com/artist/33bzrYoIWLx5uox3y0VtHn"
+  },
+  {
+   "id": "1abd94d1ad2d",
+   "headliner": "Semisonic",
+   "openers": [],
+   "date": "2027-03-13",
+   "start_time": "20:00",
+   "venue": "Palace Theatre",
+   "venue_slug": "palace-theatre",
+   "city": "St. Paul",
+   "genre": "rock/indie",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1658001/semisonic-tickets?skin=palacetheatre",
+   "source": "https://first-avenue.com/event/2027-03-semisonic/",
+   "spotify": "https://open.spotify.com/artist/1TqQi97nqeiuOJrIFv5Sw0"
+  }
+ ]
+}

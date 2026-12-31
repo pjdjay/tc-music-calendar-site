@@ -1,0 +1,88 @@
+{
+ "generated_at": "2026-12-31T00:07:09+00:00",
+ "window_start": "2026-12-30",
+ "window_end": "2027-03-23",
+ "timezone": "America/Chicago",
+ "source": "https://music.tcshows.org/",
+ "note": "Listings are collected from venue calendars and public listings each week and may be incomplete or out of date; check the venue before you go.",
+ "date": "2027-02-28",
+ "count": 4,
+ "shows": [
+  {
+   "id": "6631208ca65b",
+   "headliner": "Currents",
+   "openers": [
+    "Vana",
+    "Stick to Your Guns",
+    "Dreamwake"
+   ],
+   "date": "2027-02-28",
+   "start_time": "18:00",
+   "venue": "Fillmore Minneapolis",
+   "venue_slug": "fillmore-minneapolis",
+   "city": "Minneapolis",
+   "genre": "unknown",
+   "price": "$38.75",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/currents-our-fates-lie-in-tandem-minneapolis-minnesota-02-28-2027/event/0600655DBBD29CC9",
+   "source": "https://www.ticketmaster.com/currents-our-fates-lie-in-tandem-minneapolis-minnesota-02-28-2027/event/0600655DBBD29CC9",
+   "spotify": "https://open.spotify.com/artist/5pqvAI85RMxL9K0xHvSwGu"
+  },
+  {
+   "id": "e7465221f1f7",
+   "headliner": "The East Pointers",
+   "openers": [
+    "Lúnasa"
+   ],
+   "date": "2027-02-28",
+   "start_time": "18:30",
+   "venue": "Pantages Theatre",
+   "venue_slug": "pantages-theatre",
+   "city": "Minneapolis",
+   "genre": "country/folk/Americana",
+   "price": "$25.15",
+   "is_free": false,
+   "tickets": "https://www.ticketmaster.com/the-east-pointers-and-lunasa-minneapolis-minnesota-02-28-2027/event/06006570F8A81330",
+   "source": "https://www.ticketmaster.com/the-east-pointers-and-lunasa-minneapolis-minnesota-02-28-2027/event/06006570F8A81330",
+   "spotify": "https://open.spotify.com/artist/0YAZ2nVxNnOeiGmNOxe8U3"
+  },
+  {
+   "id": "7caf0fb39071",
+   "headliner": "Coey Redd",
+   "openers": [
+    "Isaak Presley"
+   ],
+   "date": "2027-02-28",
+   "start_time": "19:00",
+   "venue": "Amsterdam Bar & Hall",
+   "venue_slug": "amsterdam-bar-hall",
+   "city": "St. Paul",
+   "genre": "hip-hop/R&B",
+   "doors_time": "18:00",
+   "price": "$31.50",
+   "is_free": false,
+   "age": "all_ages",
+   "tickets": "https://www.ticketmaster.com/event/0600653DDBCAF71C",
+   "source": "https://events.amsterdambarandhall.com/event/coey-redd/amsterdam-bar-hall/saint-paul-minnesota/",
+   "spotify": "https://open.spotify.com/artist/7ivQNXAy0u5K5Aucy4AMEy"
+  },
+  {
+   "id": "c8d6ef59257c",
+   "headliner": "Penelope Road",
+   "openers": [
+    "Arts Fishing Club"
+   ],
+   "date": "2027-02-28",
+   "start_time": "20:00",
+   "venue": "Fine Line",
+   "venue_slug": "fine-line",
+   "city": "Minneapolis",
+   "genre": "pop",
+   "doors_time": "19:00",
+   "age": "18+",
+   "tickets": "https://www.axs.com/events/1673435/penelope-road-tickets?skin=fineline",
+   "source": "https://first-avenue.com/event/2027-02-penelope-road/",
+   "spotify": "https://open.spotify.com/artist/2BxNY82SWxJkGveOWm2oxH"
+  }
+ ]
+}
